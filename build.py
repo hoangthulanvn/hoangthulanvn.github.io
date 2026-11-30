@@ -1,0 +1,519 @@
+#!/usr/bin/env python3
+"""
+Build website tĩnh hoangthulan.vn
+- Dữ liệu (cơ sở dữ liệu) nằm trong src/data và src/content
+- Chạy:  python build.py      → tạo thư mục public/ sẵn sàng đưa lên hosting
+"""
+import json, os, re, shutil, html, datetime, glob
+import markdown
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+SRC = os.path.join(ROOT, "src")
+OUT = os.path.join(ROOT, "public")
+BASE = os.environ.get("BASE_PATH", "").rstrip("/")  # để trống khi dùng tên miền riêng
+
+SITE = json.load(open(os.path.join(SRC, "data/site.json"), encoding="utf-8"))
+CATS = json.load(open(os.path.join(SRC, "data/categories.json"), encoding="utf-8"))
+CAT = {c["slug"]: c for c in CATS}
+TODAY = datetime.date.today()
+e = html.escape
+
+
+def u(path):
+    return BASE + path
+
+
+def fix_links(s):
+    if not BASE:
+        return s
+    return re.sub(r'(href|src)="/(?!/)', lambda m: f'{m.group(1)}="{BASE}/', s)
+
+
+def vn_date(d):
+    return d.strftime("%d/%m/%Y")
+
+
+# ---------------------------------------------------------------- bài viết
+def load_posts():
+    posts = []
+    for f in glob.glob(os.path.join(SRC, "content/bai-viet/*.md")):
+        raw = open(f, encoding="utf-8").read()
+        head, body = raw.split("\n---\n", 1)
+        meta = {}
+        for line in head.strip().splitlines():
+            k, v = line.split(":", 1)
+            meta[k.strip()] = v.strip()
+        meta["slug"] = os.path.basename(f)[:-3]
+        meta["date"] = datetime.date.fromisoformat(meta["ngay"])
+        if meta["date"] > TODAY:  # bài hẹn giờ: chưa tới ngày thì chưa đăng
+            continue
+        md = markdown.Markdown(extensions=["tables", "toc", "sane_lists"])
+        meta["html"] = md.convert(body)
+        meta["toc"] = md.toc_tokens
+        words = len(re.sub(r"<[^>]+>", " ", meta["html"]).split())
+        meta["phut_doc"] = max(2, round(words / 220))
+        meta["noi_bat"] = meta.get("noi_bat") == "true"
+        meta["doc_nhieu"] = int(meta.get("doc_nhieu", 0) or 0)
+        meta["url"] = f"/bai-viet/{meta['slug']}/"
+        posts.append(meta)
+    posts.sort(key=lambda p: p["date"], reverse=True)
+    return posts
+
+
+POSTS = load_posts()
+
+
+# ---------------------------------------------------------------- khung trang
+def icon(name):
+    paths = {
+        "phone": '<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>',
+        "arrow": '<path d="M5 12h14M13 6l6 6-6 6"/>',
+        "clock": '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+        "menu": '<path d="M4 7h16M4 12h16M4 17h16"/>',
+        "calc": '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M8 18h2M12 18h4"/>',
+        "doc": '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>',
+        "compass": '<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',
+        "news": '<path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5"/>',
+        "home": '<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/>',
+        "key": '<circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3"/>',
+        "check": '<path d="m5 12 5 5 9-10"/>',
+    }
+    return f'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{paths[name]}</svg>'
+
+
+def header(active=""):
+    cats = "".join(f'<a href="/chuyen-muc/{c["slug"]}/">{e(c["ten"])}</a>' for c in CATS)
+    def a(href, label, key):
+        cls = ' class="active"' if key == active else ""
+        return f'<a href="{href}"{cls}>{label}</a>'
+    return f"""
+<header class="site-header" id="top">
+  <div class="wrap nav">
+    <a class="logo" href="/" aria-label="{e(SITE['thuong_hieu'])} – Trang chủ">
+      <span class="logo-mark">{icon('home')}</span>
+      <span><b>Thu Lan</b> Homes<small>Kiến thức căn hộ chung cư</small></span>
+    </a>
+    <button class="menu-btn" aria-label="Mở menu" aria-expanded="false">{icon('menu')}</button>
+    <nav class="menu">
+      {a('/gioi-thieu/', 'Giới thiệu', 'about')}
+      <div class="dd"><button class="dd-btn{' active' if active=='cat' else ''}">Kiến thức</button><div class="dd-menu">{cats}<a href="/bai-viet/">Tất cả bài viết</a></div></div>
+      <div class="dd"><button class="dd-btn{' active' if active=='tool' else ''}">Tiện ích</button><div class="dd-menu">
+        <a href="/tien-ich/tinh-lai-vay/">Tính lãi vay mua nhà</a>
+        <a href="/tien-ich/thue-phi-sang-ten/">Ước tính thuế phí sang tên</a>
+        <a href="/tien-ich/huong-nha-theo-tuoi/">Xem hướng nhà theo tuổi</a>
+        <a href="/ban-tin/">Bản tin chung cư sáng nay</a>
+        <a href="/tien-ich/">Tất cả tiện ích</a></div></div>
+      {a('/ban-tin/', 'Bản tin', 'news')}
+      {a('/lien-he/', 'Liên hệ', 'contact')}
+      <a class="btn btn-sm" href="/#tu-van">Tư vấn miễn phí</a>
+    </nav>
+  </div>
+</header>"""
+
+
+def footer():
+    cats = "".join(f'<li><a href="/chuyen-muc/{c["slug"]}/">{e(c["ten"])}</a></li>' for c in CATS)
+    return f"""
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <a class="logo logo-light" href="/"><span class="logo-mark">{icon('home')}</span><span><b>Thu Lan</b> Homes<small>Kiến thức căn hộ chung cư</small></span></a>
+      <p>{e(SITE['mo_ta'])}</p>
+      <p class="disclaimer">Nội dung trên website chỉ mang tính tham khảo, không thay thế tư vấn pháp lý hoặc tài chính chuyên nghiệp và không cam kết lợi nhuận đầu tư.</p>
+    </div>
+    <div><h4>Chuyên mục</h4><ul>{cats}</ul></div>
+    <div><h4>Tiện ích</h4><ul>
+      <li><a href="/tien-ich/tinh-lai-vay/">Tính lãi vay</a></li>
+      <li><a href="/tien-ich/thue-phi-sang-ten/">Thuế phí sang tên</a></li>
+      <li><a href="/tien-ich/huong-nha-theo-tuoi/">Hướng nhà theo tuổi</a></li>
+      <li><a href="/ban-tin/">Bản tin sáng nay</a></li></ul></div>
+    <div><h4>Liên hệ</h4><ul>
+      <li>Hotline/Zalo: <a href="tel:{SITE['zalo']}">{e(SITE['dien_thoai'])}</a></li>
+      <li>Email: <a href="mailto:{SITE['email']}">{e(SITE['email'])}</a></li>
+      <li class="socials"><a href="{SITE['facebook']}" target="_blank" rel="noopener">Facebook</a> · <a href="{SITE['youtube']}" target="_blank" rel="noopener">YouTube</a> · <a href="{SITE['tiktok']}" target="_blank" rel="noopener">TikTok</a></li></ul></div>
+  </div>
+  <div class="wrap copy">© {TODAY.year} {e(SITE['ten'])} · {e(SITE['ten_mien'])}</div>
+</footer>
+<a class="float-zalo" href="https://zalo.me/{SITE['zalo']}" target="_blank" rel="noopener" aria-label="Chat Zalo">Zalo</a>
+<a class="float-call" href="tel:{SITE['zalo']}" aria-label="Gọi điện">{icon('phone')}</a>"""
+
+
+def page(path, title, body, desc=None, active="", image="og-image.jpg", noindex=False, extra_head=""):
+    desc = desc or SITE["mo_ta"]
+    full_title = title if title.endswith(SITE["ten"]) else f"{title} | {SITE['ten']}"
+    canonical = SITE["url"] + path
+    doc = f"""<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(full_title)}</title>
+<meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{canonical}">
+{'<meta name="robots" content="noindex,nofollow">' if noindex else ''}
+<meta property="og:type" content="website">
+<meta property="og:title" content="{e(full_title)}">
+<meta property="og:description" content="{e(desc)}">
+<meta property="og:image" content="{SITE['url']}/assets/img/{image}">
+<meta property="og:url" content="{canonical}">
+<meta name="theme-color" content="#16425b">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+{extra_head}
+</head>
+<body>
+{header(active)}
+<main>{body}</main>
+{footer()}
+<script>window.SITE={json.dumps({k: SITE[k] for k in ['form_endpoint','zalo','dien_thoai']}, ensure_ascii=False)};</script>
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>"""
+    write(path, fix_links(doc))
+
+
+def write(path, content):
+    fp = os.path.join(OUT, path.lstrip("/"))
+    if path.endswith("/"):
+        fp = os.path.join(fp, "index.html")
+    os.makedirs(os.path.dirname(fp), exist_ok=True)
+    open(fp, "w", encoding="utf-8").write(content)
+
+
+# ---------------------------------------------------------------- thành phần
+def meta_line(p):
+    return f'<span class="meta">{vn_date(p["date"])} · {icon("clock")} {p["phut_doc"]} phút đọc</span>'
+
+
+def card(p, big=False):
+    c = CAT[p["chuyen_muc"]]
+    return f"""<article class="card{' card-big' if big else ''}" data-cat="{p['chuyen_muc']}">
+  <a class="card-img" href="{p['url']}"><img src="/assets/img/{p['anh']}" alt="{e(p['tieu_de'])}" loading="lazy"></a>
+  <div class="card-body">
+    <a class="tag" href="/chuyen-muc/{c['slug']}/">{e(c['ten'])}</a>
+    <h3><a href="{p['url']}">{e(p['tieu_de'])}</a></h3>
+    <p>{e(p['tom_tat'])}</p>
+    {meta_line(p)}
+  </div>
+</article>"""
+
+
+def lead_form(title="Để lại thông tin, Thu Lan sẽ gọi lại"):
+    kv = "".join(f"<option>{e(k)}</option>" for k in SITE["khu_vuc"])
+    ns = "".join(f"<option>{e(k)}</option>" for k in SITE["ngan_sach"])
+    return f"""
+<section class="section lead" id="tu-van">
+  <div class="wrap lead-grid">
+    <div>
+      <span class="eyebrow">Tư vấn 1-1 miễn phí</span>
+      <h2>{title}</h2>
+      <ul class="checks">
+        <li>{icon('check')} Gọi lại trong ngày làm việc</li>
+        <li>{icon('check')} Bảo mật tuyệt đối thông tin của bạn</li>
+        <li>{icon('check')} Nhận xét thẳng thắn: căn đó đắt hay rẻ, nên hay không</li>
+        <li>{icon('check')} Gửi bạn ảnh, video thực tế các căn phù hợp</li>
+      </ul>
+    </div>
+    <form class="form" id="lead-form" novalidate>
+      <div class="seg" role="radiogroup" aria-label="Nhu cầu">
+        <label><input type="radio" name="nhu_cau" value="Mua căn hộ" checked><span>Tôi muốn mua</span></label>
+        <label><input type="radio" name="nhu_cau" value="Bán căn hộ"><span>Tôi muốn bán</span></label>
+        <label><input type="radio" name="nhu_cau" value="Cho thuê / Thuê"><span>Thuê / cho thuê</span></label>
+      </div>
+      <label>Họ và tên *<input name="ho_ten" required autocomplete="name"></label>
+      <label>Số điện thoại / Zalo *<input name="dien_thoai" required inputmode="tel" autocomplete="tel"></label>
+      <div class="row2">
+        <label>Khu vực quan tâm<select name="khu_vuc">{kv}</select></label>
+        <label>Ngân sách<select name="ngan_sach">{ns}</select></label>
+      </div>
+      <label>Ghi chú<textarea name="ghi_chu" rows="3" placeholder="Ví dụ: cần căn 2 phòng ngủ gần trường cho con…"></textarea></label>
+      <button class="btn btn-block" type="submit">Gửi thông tin</button>
+      <p class="form-msg" role="status"></p>
+    </form>
+  </div>
+</section>"""
+
+
+def author_box():
+    return f"""
+<section class="section author">
+  <div class="wrap author-grid">
+    <img src="/assets/img/tac-gia.jpg" alt="{e(SITE['ten'])}" loading="lazy">
+    <div>
+      <span class="eyebrow">Người viết</span>
+      <h2>{e(SITE['ten'])}</h2>
+      <p>Mình là Thu Lan — người làm nghề tư vấn căn hộ chung cư tại Hà Nội và cũng là một người mẹ hiểu rõ việc chọn một tổ ấm quan trọng thế nào. Blog này là nơi mình chia sẻ lại những kinh nghiệm thực tế khi mua, bán, cải tạo căn hộ, viết bằng ngôn ngữ dễ hiểu nhất để bạn tự tin ra quyết định.</p>
+      <a class="link-arrow" href="/gioi-thieu/">Đọc thêm về mình {icon('arrow')}</a>
+    </div>
+  </div>
+</section>"""
+
+
+GALLERY = [("can-ho-01.jpg", "Phòng khách"), ("can-ho-04.jpg", "Không gian bếp – ăn"), ("can-ho-06.jpg", "Phòng ngủ master"),
+           ("can-ho-05.jpg", "Bàn ăn và tủ bếp"), ("can-ho-11.jpg", "View từ ban công"), ("can-ho-10.jpg", "Phòng ngủ nhỏ"),
+           ("can-ho-07.jpg", "Phòng ngủ 2"), ("can-ho-09.jpg", "Phòng tắm"), ("can-ho-12.jpg", "Toàn cảnh phòng khách")]
+
+
+def gallery():
+    items = "".join(f'<figure><a href="/assets/img/{f}" class="lb"><img src="/assets/img/{f}" alt="{e(t)}" loading="lazy"></a><figcaption>{e(t)}</figcaption></figure>' for f, t in GALLERY)
+    return f"""
+<section class="section alt">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Căn hộ thực tế</span><h2>Một căn hộ cũ sau khi được cải tạo</h2></div>
+    <a class="link-arrow" href="/bai-viet/cai-tao-can-ho-cu-hang-muc-uu-tien/">Kinh nghiệm cải tạo {icon('arrow')}</a></div>
+    <div class="gallery">{items}</div>
+  </div>
+</section>"""
+
+
+def tools_cards():
+    t = [("/tien-ich/tinh-lai-vay/", "calc", "Tính lãi vay mua nhà", "Số tiền trả hàng tháng theo dư nợ giảm dần hoặc trả góp đều, có lãi ưu đãi và thả nổi."),
+         ("/tien-ich/thue-phi-sang-ten/", "doc", "Ước tính thuế phí sang tên", "Thuế TNCN 2%, lệ phí trước bạ 0,5%, phí công chứng — biết trước tổng chi phí."),
+         ("/tien-ich/huong-nha-theo-tuoi/", "compass", "Xem hướng nhà theo tuổi", "Tra cung mệnh theo năm sinh, gợi ý 4 hướng tốt và 4 hướng nên tránh."),
+         ("/ban-tin/", "news", "Bản tin chung cư sáng nay", "Tin thị trường căn hộ tổng hợp tự động mỗi sáng lúc 6h.")]
+    return "".join(f'<a class="tool" href="{h}"><span class="tool-ic">{icon(i)}</span><h3>{e(n)}</h3><p>{e(d)}</p><span class="link-arrow">Dùng ngay {icon("arrow")}</span></a>' for h, i, n, d in t)
+
+
+# ---------------------------------------------------------------- trang chủ
+def build_home():
+    featured = next((p for p in POSTS if p["noi_bat"]), POSTS[0])
+    popular = sorted([p for p in POSTS if p["doc_nhieu"]], key=lambda p: p["doc_nhieu"])[:5]
+    pop_html = "".join(f'<li><span class="num">{i}</span><div><a href="{p["url"]}">{e(p["tieu_de"])}</a>{meta_line(p)}</div></li>' for i, p in enumerate(popular, 1))
+    chips = '<button class="chip active" data-filter="all">Tất cả</button>' + "".join(f'<button class="chip" data-filter="{c["slug"]}">{e(c["ten"])}</button>' for c in CATS)
+    latest = "".join(card(p) for p in POSTS[:9])
+    body = f"""
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Blog của {e(SITE['ten'])}</span>
+      <h1>Kiến thức căn hộ chung cư Hà Nội — <em>dễ hiểu, thực tế, có tâm</em></h1>
+      <p class="lead-text">Mình chia sẻ kinh nghiệm chọn mua, bán, cải tạo căn hộ và cập nhật pháp lý mới nhất, để bạn tự tin ra quyết định cho tổ ấm của gia đình.</p>
+      <div class="hero-cta"><a class="btn" href="#bai-moi">Đọc bài mới nhất</a><a class="btn btn-ghost" href="#tu-van">Hỏi Thu Lan</a></div>
+      <ul class="hero-points">
+        <li>{icon('check')} Pháp lý cập nhật 2026</li>
+        <li>{icon('check')} Công cụ tính toán miễn phí</li>
+        <li>{icon('check')} Bản tin thị trường mỗi sáng</li>
+      </ul>
+    </div>
+    <div class="hero-img"><img src="/assets/img/can-ho-01.jpg" alt="Phòng khách căn hộ chung cư sau cải tạo" fetchpriority="high"></div>
+  </div>
+  <div class="wrap paths">
+    <a class="path" href="/chuyen-muc/kinh-nghiem-mua/"><span class="tool-ic">{icon('key')}</span><div><h3>Tôi đang tìm mua căn hộ</h3><p>Chọn căn, kiểm tra pháp lý, đặt cọc an toàn, vay ngân hàng.</p></div>{icon('arrow')}</a>
+    <a class="path" href="/chuyen-muc/kinh-nghiem-ban/"><span class="tool-ic">{icon('home')}</span><div><h3>Tôi muốn bán / cho thuê căn hộ</h3><p>Định giá, chuẩn bị nhà, chụp ảnh và đăng tin hiệu quả.</p></div>{icon('arrow')}</a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap feat-grid">
+    <div><span class="eyebrow">Bài nổi bật</span>{card(featured, big=True)}</div>
+    <aside class="popular"><span class="eyebrow">Đọc nhiều</span><ol>{pop_html}</ol></aside>
+  </div>
+</section>
+
+<section class="section alt" id="bai-moi">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Bài mới theo chủ đề</span><h2>Kiến thức bạn cần, đúng lúc bạn cần</h2></div></div>
+    <div class="chips">{chips}</div>
+    <div class="grid3 filterable">{latest}</div>
+    <div class="center"><a class="btn btn-ghost" href="/bai-viet/">Xem tất cả bài viết</a></div>
+  </div>
+</section>
+
+{gallery()}
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Công cụ miễn phí</span><h2>Tính trước — quyết định chắc chắn hơn</h2></div></div>
+    <div class="tools">{tools_cards()}</div>
+  </div>
+</section>
+
+{lead_form()}
+{author_box()}"""
+    page("/", f"{SITE['ten']} – Kiến thức căn hộ chung cư Hà Nội", body)
+
+
+# ---------------------------------------------------------------- bài viết
+def build_posts():
+    for p in POSTS:
+        c = CAT[p["chuyen_muc"]]
+        toc = "".join(f'<li><a href="#{t["id"]}">{e(t["name"])}</a></li>' for t in p["toc"])
+        related = [x for x in POSTS if x["chuyen_muc"] == p["chuyen_muc"] and x is not p]
+        related += [x for x in POSTS if x not in related and x is not p]
+        rel = "".join(card(x) for x in related[:3])
+        ld = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": p["tieu_de"],
+                         "datePublished": p["ngay"], "author": {"@type": "Person", "name": SITE["ten"]},
+                         "image": f"{SITE['url']}/assets/img/{p['anh']}"}, ensure_ascii=False)
+        body = f"""
+<article class="post">
+  <header class="post-head wrap-narrow">
+    <nav class="crumbs"><a href="/">Trang chủ</a> / <a href="/chuyen-muc/{c['slug']}/">{e(c['ten'])}</a></nav>
+    <h1>{e(p['tieu_de'])}</h1>
+    <p class="post-sum">{e(p['tom_tat'])}</p>
+    <div class="byline"><img src="/assets/img/tac-gia.jpg" alt=""><span><b>{e(SITE['ten'])}</b>{meta_line(p)}</span></div>
+  </header>
+  <figure class="post-cover wrap"><img src="/assets/img/{p['anh']}" alt="{e(p['tieu_de'])}"></figure>
+  <div class="wrap post-grid">
+    <aside class="toc"><b>Nội dung bài viết</b><ol>{toc}</ol></aside>
+    <div class="prose">{p['html']}
+      <div class="cta-box"><div><h3>Bạn cần người xem giúp căn hộ cụ thể?</h3><p>Gửi thông tin, Thu Lan sẽ gọi lại tư vấn miễn phí.</p></div>
+      <a class="btn" href="/#tu-van">Nhận tư vấn</a></div>
+    </div>
+  </div>
+</article>
+<section class="section alt"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Đọc tiếp</span><h2>Bài viết liên quan</h2></div></div><div class="grid3">{rel}</div></div></section>"""
+        page(p["url"], p["tieu_de"], body, desc=p["tom_tat"], active="cat", image=p["anh"],
+             extra_head=f'<script type="application/ld+json">{ld}</script>')
+
+
+def build_listing():
+    chips = '<button class="chip active" data-filter="all">Tất cả</button>' + "".join(f'<button class="chip" data-filter="{c["slug"]}">{e(c["ten"])}</button>' for c in CATS)
+    body = f"""<section class="page-head"><div class="wrap"><span class="eyebrow">Thư viện kiến thức</span><h1>Tất cả bài viết</h1><p>{len(POSTS)} bài viết về mua, bán, pháp lý, tài chính và cải tạo căn hộ.</p></div></section>
+<section class="section"><div class="wrap"><div class="chips">{chips}</div><div class="grid3 filterable">{''.join(card(p) for p in POSTS)}</div></div></section>"""
+    page("/bai-viet/", "Tất cả bài viết", body, active="cat")
+    for c in CATS:
+        ps = [p for p in POSTS if p["chuyen_muc"] == c["slug"]]
+        others = "".join(f'<a class="chip{" active" if x is c else ""}" href="/chuyen-muc/{x["slug"]}/">{e(x["ten"])}</a>' for x in CATS)
+        cards = "".join(card(p) for p in ps) or '<p>Chuyên mục đang được cập nhật bài viết.</p>'
+        body = f"""<section class="page-head"><div class="wrap"><span class="eyebrow">Chuyên mục</span><h1>{e(c['ten'])}</h1><p>{e(c['mo_ta'])}</p></div></section>
+<section class="section"><div class="wrap"><div class="chips">{others}</div><div class="grid3">{cards}</div></div></section>{lead_form()}"""
+        page(f"/chuyen-muc/{c['slug']}/", c["ten"], body, desc=c["mo_ta"], active="cat")
+
+
+# ---------------------------------------------------------------- trang tĩnh
+def build_static():
+    about = f"""<section class="page-head"><div class="wrap"><span class="eyebrow">Giới thiệu</span><h1>Xin chào, mình là {e(SITE['ten'])}</h1></div></section>
+<section class="section"><div class="wrap author-grid about">
+  <img src="/assets/img/tac-gia.jpg" alt="{e(SITE['ten'])}">
+  <div class="prose">
+    <p>Mình làm nghề tư vấn căn hộ chung cư tại Hà Nội. Mỗi ngày mình gặp những gia đình đang tìm tổ ấm đầu tiên, những người muốn đổi sang căn rộng hơn khi con lớn, hay những chủ nhà cần bán nhanh để xoay vòng vốn.</p>
+    <p>Điều mình nhận ra là: rất nhiều người phải ra quyết định lớn nhất đời mình khi thông tin còn rời rạc, khó hiểu và đôi khi thiếu trung thực. Vì vậy mình lập ra blog này với ba mong muốn:</p>
+    <ul>
+      <li><b>Dễ hiểu:</b> viết pháp lý, thuế phí, vay vốn bằng ngôn ngữ đời thường.</li>
+      <li><b>Thực tế:</b> chia sẻ từ những căn hộ mình đã đi xem, đã tư vấn, đã cải tạo.</li>
+      <li><b>Có tâm:</b> nói thẳng căn nào nên mua, căn nào nên tránh — kể cả khi điều đó không có lợi cho mình.</li>
+    </ul>
+    <h2>Mình có thể giúp gì cho bạn?</h2>
+    <ul><li>Tư vấn chọn căn hộ phù hợp nhu cầu và ngân sách.</li><li>Xem giúp hồ sơ pháp lý, hợp đồng đặt cọc.</li><li>Định giá và hỗ trợ bán, cho thuê căn hộ.</li><li>Gợi ý phương án cải tạo căn hộ cũ.</li></ul>
+    <p>Bạn cũng có thể theo dõi mình trên <a href="{SITE['facebook']}" target="_blank" rel="noopener">Facebook</a>, <a href="{SITE['youtube']}" target="_blank" rel="noopener">YouTube</a> và <a href="{SITE['tiktok']}" target="_blank" rel="noopener">TikTok</a>.</p>
+  </div></div></section>{lead_form()}"""
+    page("/gioi-thieu/", "Giới thiệu", about, active="about")
+
+    contact = f"""<section class="page-head"><div class="wrap"><span class="eyebrow">Liên hệ</span><h1>Kết nối với Thu Lan</h1><p>Gọi, nhắn Zalo hoặc để lại thông tin — mình phản hồi trong ngày làm việc.</p></div></section>
+<section class="section"><div class="wrap contact-cards">
+  <a class="tool" href="tel:{SITE['zalo']}"><span class="tool-ic">{icon('phone')}</span><h3>Hotline</h3><p>{e(SITE['dien_thoai'])}</p></a>
+  <a class="tool" href="https://zalo.me/{SITE['zalo']}" target="_blank" rel="noopener"><span class="tool-ic">{icon('news')}</span><h3>Zalo</h3><p>{e(SITE['dien_thoai'])}</p></a>
+  <a class="tool" href="mailto:{SITE['email']}"><span class="tool-ic">{icon('doc')}</span><h3>Email</h3><p>{e(SITE['email'])}</p></a>
+</div></section>{lead_form()}"""
+    page("/lien-he/", "Liên hệ", contact, active="contact")
+
+    page("/404.html", "Không tìm thấy trang", """<section class="page-head center"><div class="wrap"><h1>Ôi, trang này không tồn tại</h1><p>Có thể đường dẫn đã thay đổi.</p><p><a class="btn" href="/">Về trang chủ</a></p></div></section>""", noindex=True)
+
+    tools = f"""<section class="page-head"><div class="wrap"><span class="eyebrow">Tiện ích</span><h1>Công cụ miễn phí</h1><p>Tính toán nhanh trước khi mua, bán căn hộ.</p></div></section>
+<section class="section"><div class="wrap tools">{tools_cards()}</div></section>"""
+    page("/tien-ich/", "Tiện ích", tools, active="tool")
+
+    loan = """<section class="page-head"><div class="wrap"><span class="eyebrow">Tiện ích</span><h1>Tính lãi vay mua nhà</h1><p>Nhập khoản vay để xem số tiền phải trả hàng tháng.</p></div></section>
+<section class="section"><div class="wrap calc" id="calc-loan">
+  <form class="form calc-form">
+    <label>Số tiền vay (triệu đồng)<input type="number" name="vay" value="2000" min="1"></label>
+    <label>Thời hạn vay (năm)<input type="number" name="nam" value="20" min="1" max="35"></label>
+    <div class="row2"><label>Lãi ưu đãi (%/năm)<input type="number" step="0.1" name="ls1" value="6.5"></label>
+    <label>Số tháng ưu đãi<input type="number" name="thang_ud" value="12" min="0"></label></div>
+    <label>Lãi sau ưu đãi (%/năm)<input type="number" step="0.1" name="ls2" value="10"></label>
+    <label>Cách trả nợ<select name="kieu"><option value="giam">Dư nợ giảm dần (gốc đều)</option><option value="deu">Trả góp đều hàng tháng</option></select></label>
+  </form>
+  <div class="calc-out"><div class="kpis"></div><div class="table-wrap"><table class="sched"></table></div></div>
+</div></section>"""
+    page("/tien-ich/tinh-lai-vay/", "Tính lãi vay mua nhà", loan, active="tool", desc="Công cụ tính số tiền trả nợ hàng tháng khi vay mua căn hộ, có lãi suất ưu đãi và thả nổi.")
+
+    tax = """<section class="page-head"><div class="wrap"><span class="eyebrow">Tiện ích</span><h1>Ước tính thuế phí sang tên căn hộ</h1><p>Áp dụng cho cá nhân mua bán căn hộ đã có sổ, theo quy định hiện hành năm 2026.</p></div></section>
+<section class="section"><div class="wrap calc" id="calc-tax">
+  <form class="form calc-form">
+    <label>Giá trị hợp đồng (triệu đồng)<input type="number" name="gia" value="4000" min="1"></label>
+    <label class="check"><input type="checkbox" name="mien"> Bên bán thuộc diện miễn thuế TNCN (ví dụ: nhà ở duy nhất)</label>
+  </form>
+  <div class="calc-out"><div class="kpis"></div><div class="table-wrap"><table class="sched"></table></div>
+  <p class="note">Thuế TNCN 2% giá chuyển nhượng (Luật Thuế TNCN 2025, hiệu lực 01/7/2026); lệ phí trước bạ 0,5%; phí công chứng theo Thông tư 257/2016/TT-BTC, chưa gồm thù lao công chứng. Kết quả chỉ để tham khảo.</p></div>
+</div></section>"""
+    page("/tien-ich/thue-phi-sang-ten/", "Ước tính thuế phí sang tên căn hộ", tax, active="tool", desc="Tính nhanh thuế TNCN, lệ phí trước bạ và phí công chứng khi mua bán căn hộ chung cư năm 2026.")
+
+    huong = """<section class="page-head"><div class="wrap"><span class="eyebrow">Tiện ích</span><h1>Xem hướng nhà theo tuổi</h1><p>Tra cung mệnh Bát trạch theo năm sinh âm lịch của gia chủ.</p></div></section>
+<section class="section"><div class="wrap calc" id="calc-huong">
+  <form class="form calc-form">
+    <label>Năm sinh (âm lịch)<input type="number" name="nam" value="1990" min="1920" max="2030"></label>
+    <label>Giới tính<select name="gt"><option value="nam">Nam</option><option value="nu">Nữ</option></select></label>
+    <p class="note">Nếu bạn sinh trước Tết Nguyên đán, hãy nhập năm dương lịch trừ đi 1.</p>
+  </form>
+  <div class="calc-out"></div>
+</div></section>"""
+    page("/tien-ich/huong-nha-theo-tuoi/", "Xem hướng nhà theo tuổi", huong, active="tool", desc="Xem cung mệnh, hướng tốt và hướng xấu của căn hộ theo năm sinh gia chủ.")
+
+
+# ---------------------------------------------------------------- bản tin
+def build_news():
+    files = sorted(glob.glob(os.path.join(SRC, "data/ban-tin/*.json")), reverse=True)
+    days = [json.load(open(f, encoding="utf-8")) for f in files[:30]]
+    archive = "".join(f'<li><a href="/ban-tin/{d["ngay"]}/">Bản tin {datetime.date.fromisoformat(d["ngay"]).strftime("%d/%m/%Y")}</a> <span class="meta">{len(d["tin"])} tin</span></li>' for d in days)
+
+    def news_body(d, is_today):
+        dd = datetime.date.fromisoformat(d["ngay"]).strftime("%d/%m/%Y")
+        groups = {}
+        for t in d["tin"]:
+            groups.setdefault(t.get("nhom", "Tin khác"), []).append(t)
+        sec = ""
+        for g, items in groups.items():
+            lis = "".join(f'<li><a href="{e(t["link"])}" target="_blank" rel="noopener nofollow">{e(t["tieu_de"])}</a><span class="meta">{e(t["nguon"])} · {e(t.get("gio",""))}</span>{"<p>"+e(t["tom_tat"])+"</p>" if t.get("tom_tat") else ""}</li>' for t in items)
+            sec += f'<div class="news-group"><h2>{e(g)}</h2><ul class="news-list">{lis}</ul></div>'
+        return f"""<section class="page-head"><div class="wrap"><span class="eyebrow">Bản tin chung cư {'sáng nay' if is_today else ''}</span><h1>Bản tin ngày {dd}</h1><p>Tổng hợp tự động lúc 6h sáng từ các báo uy tín. Bấm vào tiêu đề để đọc bài gốc.</p></div></section>
+<section class="section"><div class="wrap news-grid"><div>{sec}</div>
+<aside class="popular"><span class="eyebrow">Các ngày trước</span><ul class="archive">{archive}</ul>
+<div class="cta-box small"><div><h3>Muốn hiểu tin này ảnh hưởng gì đến căn hộ của bạn?</h3></div><a class="btn" href="/#tu-van">Hỏi Thu Lan</a></div></aside></div></section>"""
+
+    if not days:
+        body = """<section class="page-head"><div class="wrap"><span class="eyebrow">Bản tin chung cư sáng nay</span><h1>Bản tin đang được chuẩn bị</h1><p>Bản tin được tổng hợp tự động lúc 6h sáng mỗi ngày. Bạn quay lại sau nhé!</p></div></section>"""
+        page("/ban-tin/", "Bản tin chung cư sáng nay", body, active="news")
+        return
+    page("/ban-tin/", "Bản tin chung cư sáng nay", news_body(days[0], True), active="news",
+         desc="Bản tin thị trường căn hộ chung cư, tổng hợp tự động mỗi sáng.")
+    for d in days:
+        page(f"/ban-tin/{d['ngay']}/", f"Bản tin chung cư {d['ngay']}", news_body(d, False), active="news")
+
+    # Trang gợi ý content nội bộ — không hiện trên Google
+    blocks = ""
+    for d in days[:7]:
+        dd = datetime.date.fromisoformat(d["ngay"]).strftime("%d/%m/%Y")
+        ideas = "".join(f"""<div class="idea"><span class="tag">{e(i.get('dinh_dang',''))}</span><h3>{e(i['tieu_de'])}</h3>
+<p><b>Hook 3 giây:</b> {e(i.get('hook',''))}</p><p><b>Góc khai thác:</b> {e(i.get('goc',''))}</p>
+<p><b>CTA:</b> {e(i.get('cta',''))}</p>{f'<p class="meta">Từ tin: <a href="{e(i["link"])}" target="_blank" rel="noopener">{e(i.get("nguon_tin",""))}</a></p>' if i.get('link') else ''}</div>""" for i in d.get("y_tuong", []))
+        blocks += f'<h2>Ngày {dd}</h2><div class="ideas">{ideas or "<p>Chưa có gợi ý.</p>"}</div>'
+    body = f"""<section class="page-head"><div class="wrap"><span class="eyebrow">Trang nội bộ – không hiện trên Google</span><h1>Gợi ý content & video hôm nay</h1><p>Ý tưởng TikTok, YouTube, Fanpage dựa trên tin tức trong ngày. Cập nhật tự động lúc 6h sáng.</p></div></section>
+<section class="section"><div class="wrap">{blocks}</div></section>"""
+    page("/ban-tin/y-tuong/", "Gợi ý content hôm nay", body, noindex=True)
+
+
+# ---------------------------------------------------------------- SEO
+def build_seo():
+    urls = ["/", "/gioi-thieu/", "/bai-viet/", "/tien-ich/", "/tien-ich/tinh-lai-vay/", "/tien-ich/thue-phi-sang-ten/",
+            "/tien-ich/huong-nha-theo-tuoi/", "/ban-tin/", "/lien-he/"] + [f"/chuyen-muc/{c['slug']}/" for c in CATS] + [p["url"] for p in POSTS]
+    xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
+        "".join(f"  <url><loc>{SITE['url']}{x}</loc></url>\n" for x in urls) + "</urlset>\n"
+    write("/sitemap.xml", xml)
+    write("/robots.txt", f"User-agent: *\nDisallow: /ban-tin/y-tuong/\nSitemap: {SITE['url']}/sitemap.xml\n")
+    write("/CNAME", SITE["ten_mien"] + "\n")
+    write("/.nojekyll", "")
+
+
+def main():
+    if os.path.exists(OUT):
+        shutil.rmtree(OUT)
+    shutil.copytree(os.path.join(SRC, "assets"), os.path.join(OUT, "assets"))
+    build_home(); build_posts(); build_listing(); build_static(); build_news(); build_seo()
+    n = sum(len(f) for _, _, f in os.walk(OUT))
+    print(f"Đã build {len(POSTS)} bài viết, tổng {n} file vào {OUT}")
+
+
+if __name__ == "__main__":
+    main()

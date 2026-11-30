@@ -1,0 +1,40 @@
+# Website hoangthulan.vn — Hướng dẫn nhanh
+
+## Cấu trúc thư mục
+| Thư mục / file | Dùng để |
+|---|---|
+| `src/data/site.json` | **Thông tin chung**: tên, số điện thoại, Zalo, email, link Facebook/YouTube/TikTok, khu vực, ngân sách |
+| `src/data/categories.json` | Danh sách chuyên mục |
+| `src/content/bai-viet/*.md` | **Bài viết** (mỗi bài một file) |
+| `src/data/ban-tin/*.json` | Bản tin sáng (tạo tự động mỗi ngày) |
+| `src/assets/img/` | Ảnh dùng trên web |
+| `build.py` | Tạo website từ dữ liệu trên |
+| `scripts/ban_tin.py` | Lấy tin & gợi ý content mỗi sáng |
+| `.github/workflows/deploy.yml` | Lịch tự động trên GitHub (6h sáng mỗi ngày + mỗi khi có thay đổi) |
+| `public/` | Website đã build (bản xem thử trên máy) |
+
+## Thêm bài viết mới
+1. Copy một file trong `src/content/bai-viet/`, đổi tên file (tên file = đường dẫn bài, viết không dấu, nối bằng gạch ngang).
+2. Sửa phần đầu file:
+```
+tieu_de: Tiêu đề bài
+chuyen_muc: kinh-nghiem-mua   (kinh-nghiem-mua | kinh-nghiem-ban | phap-ly | tai-chinh | cai-tao-noi-that)
+ngay: 2026-12-05              (để ngày tương lai = hẹn giờ đăng)
+anh: can-ho-03.jpg            (ảnh trong src/assets/img)
+tom_tat: Một câu tóm tắt
+---
+Nội dung bài viết (## là tiêu đề mục, - là gạch đầu dòng, **chữ đậm**)
+```
+3. Tải file lên GitHub (kéo thả trên trang github.com) → web tự cập nhật sau khoảng 1–2 phút.
+
+## Bản tin & gợi ý content
+- Bản tin công khai: `https://hoangthulan.vn/ban-tin/`
+- Gợi ý video/content hằng ngày (trang nội bộ, không hiện trên Google): `https://hoangthulan.vn/ban-tin/y-tuong/`
+- Muốn gợi ý content thông minh hơn: thêm khóa API Claude vào GitHub → Settings → Secrets → Actions, đặt tên `ANTHROPIC_API_KEY`.
+
+## Form tư vấn
+Mặc định khi khách bấm "Gửi thông tin", lời nhắn sẽ được chép sẵn và mở Zalo của chị.
+Muốn nhận thông tin qua email: tạo form miễn phí tại formspree.io rồi dán link vào `form_endpoint` trong `site.json`.
+
+## Xem thử trên máy
+Cần Python: `pip install markdown` → `python build.py` → mở thư mục `public/`.
