@@ -1,5 +1,5 @@
 :root{
-  --pri:#16425b; --pri-2:#0f2f42; --acc:#c8963e; --acc-soft:#f6ecdc;
+  --pri:#0B5D3B; --pri-2:#073D27; --acc:#c8963e; --acc-soft:#f6ecdc;
   --bg:#fbf9f6; --alt:#f3efe8; --card:#fff; --ink:#1d2731; --muted:#5d6b78; --line:#e6e0d6;
   --r:14px; --shadow:0 10px 30px -18px rgba(22,66,91,.35);
   --serif:"Lora",Georgia,serif; --sans:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -37,6 +37,11 @@ h1{font-size:clamp(2rem,4vw,3rem)} h2{font-size:clamp(1.5rem,2.6vw,2rem)} h3{fon
 .logo small{display:block;font:500 .72rem var(--sans);color:var(--muted);letter-spacing:.02em}
 .logo b{color:var(--acc)}
 .logo-mark{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--pri);color:#fff}
+.logo-svg{width:46px;height:46px;flex:none}
+.logo-name{display:flex;align-items:center;gap:6px;font:800 1.18rem/1 "Be Vietnam Pro",sans-serif;color:var(--pri);letter-spacing:.01em}
+.logo-name i{font-style:normal;font-size:.62rem;background:#6CC04A;color:#0B3D27;padding:3px 6px;border-radius:5px}
+.logo-text small{margin-top:3px}
+.logo-light .logo-name{color:#fff}
 .logo-light{color:#fff}.logo-light small{color:#b9c7d2}.logo-light .logo-mark{background:var(--acc)}
 .menu{display:flex;align-items:center;gap:4px}
 .menu>a,.dd-btn{padding:.5rem .8rem;border-radius:8px;color:var(--ink);font-weight:500;background:none;border:0;font:inherit;font-weight:500;cursor:pointer}
