@@ -81,6 +81,13 @@ def icon(name):
     return f'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{paths[name]}</svg>'
 
 
+def brand_mark(light=False):
+    d, lf = ("#FFFFFF", "#9BE07A") if light else ("#0B5D3B", "#6CC04A")
+    return (f'<svg class="logo-svg" viewBox="0 0 120 120" aria-hidden="true"><path d="M14 62 L60 23 L106 62" fill="none" stroke="{d}" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>'
+            f'<path d="M37 63 V101 M37 81 H73 M73 63 V101 H95" fill="none" stroke="{d}" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>'
+            f'<path d="M82 43 C80 21 96 9 117 7 C119 29 105 43 82 43 Z" fill="{lf}"/></svg>')
+
+
 def header(active=""):
     cats = "".join(f'<a href="/chuyen-muc/{c["slug"]}/">{e(c["ten"])}</a>' for c in CATS)
     def a(href, label, key):
@@ -90,8 +97,8 @@ def header(active=""):
 <header class="site-header" id="top">
   <div class="wrap nav">
     <a class="logo" href="/" aria-label="{e(SITE['thuong_hieu'])} – Trang chủ">
-      <span class="logo-mark">{icon('home')}</span>
-      <span><b>Hoàng</b> Lan<small>Kiến thức căn hộ chung cư</small></span>
+      {brand_mark()}
+      <span class="logo-text"><span class="logo-name">HOÀNG LAN <i>BĐS</i></span><small>Kiến thức căn hộ chung cư</small></span>
     </a>
     <button class="menu-btn" aria-label="Mở menu" aria-expanded="false">{icon('menu')}</button>
     <nav class="menu">
@@ -127,7 +134,7 @@ def footer():
 <footer class="site-footer">
   <div class="wrap foot-grid">
     <div>
-      <a class="logo logo-light" href="/"><span class="logo-mark">{icon('home')}</span><span><b>Hoàng</b> Lan<small>Kiến thức căn hộ chung cư</small></span></a>
+      <a class="logo logo-light" href="/">{brand_mark(True)}<span class="logo-text"><span class="logo-name">HOÀNG LAN <i>BĐS</i></span><small>Kiến thức căn hộ chung cư</small></span></a>
       <p>{e(SITE['mo_ta'])}</p>
       <p class="disclaimer">Nội dung trên website chỉ mang tính tham khảo, không thay thế tư vấn pháp lý hoặc tài chính chuyên nghiệp và không cam kết lợi nhuận đầu tư.</p>
     </div>
@@ -166,7 +173,7 @@ def page(path, title, body, desc=None, active="", image="og-image.jpg", noindex=
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:image" content="{SITE['url']}/assets/img/{image}">
 <meta property="og:url" content="{canonical}">
-<meta name="theme-color" content="#16425b">
+<meta name="theme-color" content="#0B5D3B">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:wght@600;700&display=swap" rel="stylesheet">
