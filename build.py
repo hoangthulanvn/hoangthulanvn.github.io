@@ -91,7 +91,7 @@ def header(active=""):
   <div class="wrap nav">
     <a class="logo" href="/" aria-label="{e(SITE['thuong_hieu'])} – Trang chủ">
       <span class="logo-mark">{icon('home')}</span>
-      <span><b>Thu Lan</b> Homes<small>Kiến thức căn hộ chung cư</small></span>
+      <span><b>Hoàng</b> Lan<small>Kiến thức căn hộ chung cư</small></span>
     </a>
     <button class="menu-btn" aria-label="Mở menu" aria-expanded="false">{icon('menu')}</button>
     <nav class="menu">
@@ -111,13 +111,23 @@ def header(active=""):
 </header>"""
 
 
+def socials_links(sep=" · "):
+    names = [("facebook", "Facebook"), ("youtube", "YouTube"), ("tiktok", "TikTok")]
+    return sep.join(f'<a href="{SITE[k]}" target="_blank" rel="noopener">{n}</a>' for k, n in names if SITE.get(k))
+
+
+def socials_li():
+    s = socials_links()
+    return f'<li class="socials">{s}</li>' if s else ""
+
+
 def footer():
     cats = "".join(f'<li><a href="/chuyen-muc/{c["slug"]}/">{e(c["ten"])}</a></li>' for c in CATS)
     return f"""
 <footer class="site-footer">
   <div class="wrap foot-grid">
     <div>
-      <a class="logo logo-light" href="/"><span class="logo-mark">{icon('home')}</span><span><b>Thu Lan</b> Homes<small>Kiến thức căn hộ chung cư</small></span></a>
+      <a class="logo logo-light" href="/"><span class="logo-mark">{icon('home')}</span><span><b>Hoàng</b> Lan<small>Kiến thức căn hộ chung cư</small></span></a>
       <p>{e(SITE['mo_ta'])}</p>
       <p class="disclaimer">Nội dung trên website chỉ mang tính tham khảo, không thay thế tư vấn pháp lý hoặc tài chính chuyên nghiệp và không cam kết lợi nhuận đầu tư.</p>
     </div>
@@ -130,7 +140,7 @@ def footer():
     <div><h4>Liên hệ</h4><ul>
       <li>Hotline/Zalo: <a href="tel:{SITE['zalo']}">{e(SITE['dien_thoai'])}</a></li>
       <li>Email: <a href="mailto:{SITE['email']}">{e(SITE['email'])}</a></li>
-      <li class="socials"><a href="{SITE['facebook']}" target="_blank" rel="noopener">Facebook</a> · <a href="{SITE['youtube']}" target="_blank" rel="noopener">YouTube</a> · <a href="{SITE['tiktok']}" target="_blank" rel="noopener">TikTok</a></li></ul></div>
+      {socials_li()}</ul></div>
   </div>
   <div class="wrap copy">© {TODAY.year} {e(SITE['ten'])} · {e(SITE['ten_mien'])}</div>
 </footer>
@@ -200,7 +210,7 @@ def card(p, big=False):
 </article>"""
 
 
-def lead_form(title="Để lại thông tin, Thu Lan sẽ gọi lại"):
+def lead_form(title="Để lại thông tin, Hoàng Lan sẽ gọi lại"):
     kv = "".join(f"<option>{e(k)}</option>" for k in SITE["khu_vuc"])
     ns = "".join(f"<option>{e(k)}</option>" for k in SITE["ngan_sach"])
     return f"""
@@ -244,7 +254,7 @@ def author_box():
     <div>
       <span class="eyebrow">Người viết</span>
       <h2>{e(SITE['ten'])}</h2>
-      <p>Mình là Thu Lan — người làm nghề tư vấn căn hộ chung cư tại Hà Nội và cũng là một người mẹ hiểu rõ việc chọn một tổ ấm quan trọng thế nào. Blog này là nơi mình chia sẻ lại những kinh nghiệm thực tế khi mua, bán, cải tạo căn hộ, viết bằng ngôn ngữ dễ hiểu nhất để bạn tự tin ra quyết định.</p>
+      <p>Mình là Hoàng Lan — người làm nghề tư vấn căn hộ chung cư tại Hà Nội và cũng là một người mẹ hiểu rõ việc chọn một tổ ấm quan trọng thế nào. Blog này là nơi mình chia sẻ lại những kinh nghiệm thực tế khi mua, bán, cải tạo căn hộ, viết bằng ngôn ngữ dễ hiểu nhất để bạn tự tin ra quyết định.</p>
       <a class="link-arrow" href="/gioi-thieu/">Đọc thêm về mình {icon('arrow')}</a>
     </div>
   </div>
@@ -290,7 +300,7 @@ def build_home():
       <span class="eyebrow">Blog của {e(SITE['ten'])}</span>
       <h1>Kiến thức căn hộ chung cư Hà Nội — <em>dễ hiểu, thực tế, có tâm</em></h1>
       <p class="lead-text">Mình chia sẻ kinh nghiệm chọn mua, bán, cải tạo căn hộ và cập nhật pháp lý mới nhất, để bạn tự tin ra quyết định cho tổ ấm của gia đình.</p>
-      <div class="hero-cta"><a class="btn" href="#bai-moi">Đọc bài mới nhất</a><a class="btn btn-ghost" href="#tu-van">Hỏi Thu Lan</a></div>
+      <div class="hero-cta"><a class="btn" href="#bai-moi">Đọc bài mới nhất</a><a class="btn btn-ghost" href="#tu-van">Hỏi Hoàng Lan</a></div>
       <ul class="hero-points">
         <li>{icon('check')} Pháp lý cập nhật 2026</li>
         <li>{icon('check')} Công cụ tính toán miễn phí</li>
@@ -358,7 +368,7 @@ def build_posts():
   <div class="wrap post-grid">
     <aside class="toc"><b>Nội dung bài viết</b><ol>{toc}</ol></aside>
     <div class="prose">{p['html']}
-      <div class="cta-box"><div><h3>Bạn cần người xem giúp căn hộ cụ thể?</h3><p>Gửi thông tin, Thu Lan sẽ gọi lại tư vấn miễn phí.</p></div>
+      <div class="cta-box"><div><h3>Bạn cần người xem giúp căn hộ cụ thể?</h3><p>Gửi thông tin, Hoàng Lan sẽ gọi lại tư vấn miễn phí.</p></div>
       <a class="btn" href="/#tu-van">Nhận tư vấn</a></div>
     </div>
   </div>
@@ -397,11 +407,11 @@ def build_static():
     </ul>
     <h2>Mình có thể giúp gì cho bạn?</h2>
     <ul><li>Tư vấn chọn căn hộ phù hợp nhu cầu và ngân sách.</li><li>Xem giúp hồ sơ pháp lý, hợp đồng đặt cọc.</li><li>Định giá và hỗ trợ bán, cho thuê căn hộ.</li><li>Gợi ý phương án cải tạo căn hộ cũ.</li></ul>
-    <p>Bạn cũng có thể theo dõi mình trên <a href="{SITE['facebook']}" target="_blank" rel="noopener">Facebook</a>, <a href="{SITE['youtube']}" target="_blank" rel="noopener">YouTube</a> và <a href="{SITE['tiktok']}" target="_blank" rel="noopener">TikTok</a>.</p>
+    {('<p>Bạn cũng có thể theo dõi mình trên ' + socials_links(', ') + '.</p>') if socials_links(', ') else ''}
   </div></div></section>{lead_form()}"""
     page("/gioi-thieu/", "Giới thiệu", about, active="about")
 
-    contact = f"""<section class="page-head"><div class="wrap"><span class="eyebrow">Liên hệ</span><h1>Kết nối với Thu Lan</h1><p>Gọi, nhắn Zalo hoặc để lại thông tin — mình phản hồi trong ngày làm việc.</p></div></section>
+    contact = f"""<section class="page-head"><div class="wrap"><span class="eyebrow">Liên hệ</span><h1>Kết nối với Hoàng Lan</h1><p>Gọi, nhắn Zalo hoặc để lại thông tin — mình phản hồi trong ngày làm việc.</p></div></section>
 <section class="section"><div class="wrap contact-cards">
   <a class="tool" href="tel:{SITE['zalo']}"><span class="tool-ic">{icon('phone')}</span><h3>Hotline</h3><p>{e(SITE['dien_thoai'])}</p></a>
   <a class="tool" href="https://zalo.me/{SITE['zalo']}" target="_blank" rel="noopener"><span class="tool-ic">{icon('news')}</span><h3>Zalo</h3><p>{e(SITE['dien_thoai'])}</p></a>
@@ -470,7 +480,7 @@ def build_news():
         return f"""<section class="page-head"><div class="wrap"><span class="eyebrow">Bản tin chung cư {'sáng nay' if is_today else ''}</span><h1>Bản tin ngày {dd}</h1><p>Tổng hợp tự động lúc 6h sáng từ các báo uy tín. Bấm vào tiêu đề để đọc bài gốc.</p></div></section>
 <section class="section"><div class="wrap news-grid"><div>{sec}</div>
 <aside class="popular"><span class="eyebrow">Các ngày trước</span><ul class="archive">{archive}</ul>
-<div class="cta-box small"><div><h3>Muốn hiểu tin này ảnh hưởng gì đến căn hộ của bạn?</h3></div><a class="btn" href="/#tu-van">Hỏi Thu Lan</a></div></aside></div></section>"""
+<div class="cta-box small"><div><h3>Muốn hiểu tin này ảnh hưởng gì đến căn hộ của bạn?</h3></div><a class="btn" href="/#tu-van">Hỏi Hoàng Lan</a></div></aside></div></section>"""
 
     if not days:
         body = """<section class="page-head"><div class="wrap"><span class="eyebrow">Bản tin chung cư sáng nay</span><h1>Bản tin đang được chuẩn bị</h1><p>Bản tin được tổng hợp tự động lúc 6h sáng mỗi ngày. Bạn quay lại sau nhé!</p></div></section>"""
