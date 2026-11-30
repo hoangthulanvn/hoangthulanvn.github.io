@@ -107,7 +107,7 @@ def ideas_rule(top):
         seen.add(g)
         fmt_, hook, goc = TEMPLATES.get(g, TEMPLATES["Tin khác"])
         out.append({"dinh_dang": fmt_, "tieu_de": f"{g}: {t['tieu_de']}", "hook": hook, "goc": goc,
-                    "cta": "Comment 'TƯ VẤN' hoặc nhắn Zalo để Thu Lan phân tích căn hộ của bạn.",
+                    "cta": "Comment 'TƯ VẤN' hoặc nhắn Zalo để Hoàng Lan phân tích căn hộ của bạn.",
                     "link": t["link"], "nguon_tin": t["nguon"]})
         if len(out) >= 5:
             break
@@ -119,8 +119,8 @@ def ideas_claude(top):
     if not key:
         return None
     news = "\n".join(f"- [{t['nhom']}] {t['tieu_de']} ({t['nguon']}) {t['link']}" for t in top[:15])
-    prompt = f"""Bạn là trợ lý content cho Hoàng Thu Lan, người tư vấn căn hộ chung cư Hà Nội, làm video TikTok, YouTube và Fanpage.
-Dựa trên tin tức sáng nay dưới đây, đề xuất 5 ý tưởng content giúp người mua/bán căn hộ hiểu tin và tin tưởng Thu Lan.
+    prompt = f"""Bạn là trợ lý content cho Hoàng Lan, người tư vấn căn hộ chung cư Hà Nội, làm video TikTok, YouTube và Fanpage.
+Dựa trên tin tức sáng nay dưới đây, đề xuất 5 ý tưởng content giúp người mua/bán căn hộ hiểu tin và tin tưởng Hoàng Lan.
 Trả về DUY NHẤT một mảng JSON, mỗi phần tử có: dinh_dang (vd "TikTok 60s"), tieu_de, hook (câu mở đầu 3 giây), goc (góc khai thác, 1–2 câu), cta, link (link tin gốc).
 Không bịa số liệu không có trong tin.
 
