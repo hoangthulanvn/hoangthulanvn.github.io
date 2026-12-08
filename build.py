@@ -268,9 +268,9 @@ def author_box():
 </section>"""
 
 
-GALLERY = [("can-ho-01.jpg", "Phòng khách"), ("can-ho-04.jpg", "Không gian bếp – ăn"), ("can-ho-06.jpg", "Phòng ngủ master"),
-           ("can-ho-05.jpg", "Bàn ăn và tủ bếp"), ("can-ho-11.jpg", "View từ ban công"), ("can-ho-10.jpg", "Phòng ngủ nhỏ"),
-           ("can-ho-07.jpg", "Phòng ngủ 2"), ("can-ho-09.jpg", "Phòng tắm"), ("can-ho-12.jpg", "Toàn cảnh phòng khách")]
+GALLERY = [("mipec-3pn-phong-khach-view.jpg", "Phòng khách view thành phố – MIPEC 3PN"), ("can-ho-04.jpg", "Không gian bếp – ăn"), ("mipec-3pn-phong-ngu-master.jpg", "Phòng ngủ master – MIPEC 3PN"),
+           ("can-ho-05.jpg", "Bàn ăn và tủ bếp"), ("mipec-4pn-view-cua-so-lan.jpg", "Chị Lan giới thiệu view cửa sổ – MIPEC 4PN"), ("can-ho-10.jpg", "Phòng ngủ nhỏ"),
+           ("can-ho-07.jpg", "Phòng ngủ 2"), ("mipec-3pn-phong-tam.jpg", "Phòng tắm kính – MIPEC 3PN"), ("mipec-4pn-phong-khach-doc.jpg", "Phòng khách – MIPEC 4PN")]
 
 
 def gallery():
@@ -278,7 +278,7 @@ def gallery():
     return f"""
 <section class="section alt">
   <div class="wrap">
-    <div class="sec-head"><div><span class="eyebrow">Căn hộ thực tế</span><h2>Một căn hộ cũ sau khi được cải tạo</h2></div>
+    <div class="sec-head"><div><span class="eyebrow">Căn hộ thực tế</span><h2>Hình ảnh một số căn hộ thực tế</h2></div>
     <a class="link-arrow" href="/bai-viet/cai-tao-can-ho-cu-hang-muc-uu-tien/">Kinh nghiệm cải tạo {icon('arrow')}</a></div>
     <div class="gallery">{items}</div>
   </div>
@@ -314,7 +314,7 @@ def build_home():
         <li>{icon('check')} Bản tin thị trường mỗi sáng</li>
       </ul>
     </div>
-    <div class="hero-img"><img src="/assets/img/can-ho-01.jpg" alt="Phòng khách căn hộ chung cư sau cải tạo" fetchpriority="high"></div>
+    <div class="hero-img"><img src="/assets/img/mipec-3pn-phong-khach-lan.jpg" alt="Hoàng Lan giới thiệu căn hộ MIPEC 3 phòng ngủ" fetchpriority="high"></div>
   </div>
   <div class="wrap paths">
     <a class="path" href="/chuyen-muc/kinh-nghiem-mua/"><span class="tool-ic">{icon('key')}</span><div><h3>Tôi đang tìm mua căn hộ</h3><p>Chọn căn, kiểm tra pháp lý, đặt cọc an toàn, vay ngân hàng.</p></div>{icon('arrow')}</a>
