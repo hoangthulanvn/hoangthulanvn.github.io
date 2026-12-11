@@ -463,19 +463,21 @@ def build_review_page():
 
 # ---------------------------------------------------------------- trang tĩnh
 def build_static():
-    about = f"""<section class="page-head"><div class="wrap"><span class="eyebrow">Giới thiệu</span><h1>Xin chào, mình là {e(SITE['ten'])}</h1></div></section>
+    about = f"""<section class="page-head"><div class="wrap"><span class="eyebrow">Giới thiệu</span><h1>Xin chào, mình là Hoàng Thị Thu Lan</h1></div></section>
 <section class="section"><div class="wrap author-grid about">
-  <img src="/assets/img/tac-gia.jpg" alt="{e(SITE['ten'])}">
+  <img src="/assets/img/tac-gia.jpg" alt="Hoàng Thị Thu Lan">
   <div class="prose">
-    <p>Mình làm nghề tư vấn căn hộ chung cư tại Hà Nội. Mỗi ngày mình gặp những gia đình đang tìm tổ ấm đầu tiên, những người muốn đổi sang căn rộng hơn khi con lớn, hay những chủ nhà cần bán nhanh để xoay vòng vốn.</p>
-    <p>Điều mình nhận ra là: rất nhiều người phải ra quyết định lớn nhất đời mình khi thông tin còn rời rạc, khó hiểu và đôi khi thiếu trung thực. Vì vậy mình lập ra blog này với ba mong muốn:</p>
+    <p>Mình sinh năm 1989, quê Phú Thọ, và đã có hơn 10 năm làm kinh doanh. Hiện mình chuyên mua bán và cho thuê căn hộ chung cư khu <b>Nam Từ Liêm và Cầu Giấy</b>. Với mình, bán được hàng chưa phải là xong việc. Xong việc là khi khách thấy mình chọn đúng.</p>
+    <p><b>Hơn 5 năm bán hàng thời trang</b> dạy mình biết lắng nghe. Mỗi người một gu, một nhu cầu, và việc của người bán là hiểu điều đó trước khi giới thiệu bất cứ thứ gì.</p>
+    <p><b>Gần 5 năm kinh doanh ô tô</b>, mình đã tư vấn và bàn giao vài trăm chiếc xe Toyota, MG và KIA. Một chiếc xe là khoản tiền lớn của cả nhà, nên mình quen với việc so sánh kỹ, nói rõ từng khoản chi phí, lo trọn thủ tục và vẫn hỗ trợ khách sau khi nhận xe.</p>
+    <p><b>Gần 2 năm môi giới bất động sản</b>, mình mang theo đúng cách làm ấy vào quyết định còn lớn hơn: mua, bán hay thuê một căn hộ.</p>
+    <h2>Khi làm việc với mình, bạn sẽ được:</h2>
     <ul>
-      <li><b>Dễ hiểu:</b> viết pháp lý, thuế phí, vay vốn bằng ngôn ngữ đời thường.</li>
-      <li><b>Thực tế:</b> chia sẻ từ những căn hộ mình đã đi xem, đã tư vấn, đã cải tạo.</li>
-      <li><b>Có tâm:</b> nói thẳng căn nào nên mua, căn nào nên tránh — kể cả khi điều đó không có lợi cho mình.</li>
+      <li>Nghe thật về căn hộ, cả ưu điểm lẫn điểm chưa tốt</li>
+      <li>Kiểm tra rõ pháp lý và giá trước khi xuống tiền</li>
+      <li>Đi xem nhà cùng, hỗ trợ từ đặt cọc đến sang tên hoặc ký hợp đồng thuê</li>
     </ul>
-    <h2>Mình có thể giúp gì cho bạn?</h2>
-    <ul><li>Tư vấn chọn căn hộ phù hợp nhu cầu và ngân sách.</li><li>Xem giúp hồ sơ pháp lý, hợp đồng đặt cọc.</li><li>Định giá và hỗ trợ bán, cho thuê căn hộ.</li><li>Gợi ý phương án cải tạo căn hộ cũ.</li></ul>
+    <p>Bạn đang tìm mua, bán hay thuê căn hộ ở Nam Từ Liêm, Cầu Giấy? Cứ nhắn cho mình, kể cả khi bạn mới chỉ đang tìm hiểu.</p>
     {('<p>Bạn cũng có thể theo dõi mình trên ' + socials_links(', ') + '.</p>') if socials_links(', ') else ''}
   </div></div></section>{lead_form()}"""
     page("/gioi-thieu/", "Giới thiệu", about, active="about")
