@@ -3,5 +3,6 @@
   {"slug": "kinh-nghiem-ban", "ten": "Kinh nghiệm bán", "mo_ta": "Định giá, chuẩn bị căn hộ và bán nhanh, được giá."},
   {"slug": "phap-ly", "ten": "Pháp lý & Thuế phí", "mo_ta": "Sổ hồng, hợp đồng, thuế phí sang tên — cập nhật quy định mới."},
   {"slug": "tai-chinh", "ten": "Tài chính & Vay vốn", "mo_ta": "Tính khả năng chi trả, vay ngân hàng và dòng tiền mua nhà."},
-  {"slug": "cai-tao-noi-that", "ten": "Cải tạo & Nội thất", "mo_ta": "Sửa căn hộ cũ, bố trí nội thất để ở thoải mái và tăng giá trị."}
+  {"slug": "cai-tao-noi-that", "ten": "Cải tạo & Nội thất", "mo_ta": "Sửa căn hộ cũ, bố trí nội thất để ở thoải mái và tăng giá trị."},
+  {"slug": "review-du-an", "ten": "Review dự án", "mo_ta": "Hoàng Lan đi xem thực tế từng dự án chung cư Hà Nội: vị trí, chủ đầu tư, mặt bằng căn hộ, tiện ích, ưu nhược điểm và căn đang bán."}
 ]

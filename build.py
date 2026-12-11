@@ -29,6 +29,16 @@ def fix_links(s):
     return re.sub(r'(href|src)="/(?!/)', lambda m: f'{m.group(1)}="{BASE}/', s)
 
 
+REVIEW = "review-du-an"  # chuyên mục Review dự án có trang riêng /review-du-an/
+# Thông tin dự án ghi ở phần đầu bài review (dòng nào bỏ trống thì không hiện)
+REVIEW_FIELDS = [("du_an", "Dự án"), ("vi_tri", "Vị trí"), ("chu_dau_tu", "Chủ đầu tư"), ("quy_mo", "Quy mô"),
+                 ("ban_giao", "Năm hoàn thành"), ("loai_can", "Loại căn"), ("phap_ly", "Pháp lý"), ("gia_tham_khao", "Giá tham khảo")]
+
+
+def cat_url(slug):
+    return f"/{REVIEW}/" if slug == REVIEW else f"/chuyen-muc/{slug}/"
+
+
 def vn_date(d):
     return d.strftime("%d/%m/%Y")
 
@@ -54,7 +64,7 @@ def load_posts():
         meta["phut_doc"] = max(2, round(words / 220))
         meta["noi_bat"] = meta.get("noi_bat") == "true"
         meta["doc_nhieu"] = int(meta.get("doc_nhieu", 0) or 0)
-        meta["url"] = f"/bai-viet/{meta['slug']}/"
+        meta["url"] = f"/{REVIEW}/{meta['slug']}/" if meta["chuyen_muc"] == REVIEW else f"/bai-viet/{meta['slug']}/"
         posts.append(meta)
     posts.sort(key=lambda p: p["date"], reverse=True)
     return posts
@@ -89,7 +99,7 @@ def brand_mark(light=False):
 
 
 def header(active=""):
-    cats = "".join(f'<a href="/chuyen-muc/{c["slug"]}/">{e(c["ten"])}</a>' for c in CATS)
+    cats = "".join(f'<a href="{cat_url(c["slug"])}">{e(c["ten"])}</a>' for c in CATS if c["slug"] != REVIEW)
     def a(href, label, key):
         cls = ' class="active"' if key == active else ""
         return f'<a href="{href}"{cls}>{label}</a>'
@@ -110,6 +120,7 @@ def header(active=""):
         <a href="/tien-ich/huong-nha-theo-tuoi/">Xem hướng nhà theo tuổi</a>
         <a href="/ban-tin/">Bản tin chung cư sáng nay</a>
         <a href="/tien-ich/">Tất cả tiện ích</a></div></div>
+      {a('/review-du-an/', 'Review dự án', 'review')}
       {a('/ban-tin/', 'Bản tin', 'news')}
       {a('/lien-he/', 'Liên hệ', 'contact')}
       <a class="btn btn-sm" href="/#tu-van">Tư vấn miễn phí</a>
@@ -129,7 +140,7 @@ def socials_li():
 
 
 def footer():
-    cats = "".join(f'<li><a href="/chuyen-muc/{c["slug"]}/">{e(c["ten"])}</a></li>' for c in CATS)
+    cats = "".join(f'<li><a href="{cat_url(c["slug"])}">{e(c["ten"])}</a></li>' for c in CATS)
     return f"""
 <footer class="site-footer">
   <div class="wrap foot-grid">
@@ -209,12 +220,33 @@ def card(p, big=False):
     return f"""<article class="card{' card-big' if big else ''}" data-cat="{p['chuyen_muc']}">
   <a class="card-img" href="{p['url']}"><img src="/assets/img/{p['anh']}" alt="{e(p['tieu_de'])}" loading="lazy"></a>
   <div class="card-body">
-    <a class="tag" href="/chuyen-muc/{c['slug']}/">{e(c['ten'])}</a>
+    <a class="tag" href="{cat_url(c['slug'])}">{e(c['ten'])}</a>
     <h3><a href="{p['url']}">{e(p['tieu_de'])}</a></h3>
     <p>{e(p['tom_tat'])}</p>
     {meta_line(p)}
   </div>
 </article>"""
+
+
+def review_item(p):
+    du_an = f'<span class="rv-proj">{icon("home")} {e(p["du_an"])}{(" · " + e(p["vi_tri"])) if p.get("vi_tri") else ""}</span>' if p.get("du_an") else ""
+    return f"""<article class="rv-item">
+  <a class="rv-img" href="{p['url']}"><img src="/assets/img/{p['anh']}" alt="{e(p['tieu_de'])}" loading="lazy"></a>
+  <div class="rv-body">
+    {du_an}
+    <h3><a href="{p['url']}">{e(p['tieu_de'])}</a></h3>
+    <p>{e(p['tom_tat'])}</p>
+    {meta_line(p)}
+  </div>
+</article>"""
+
+
+def review_info(p):
+    rows = "".join(f"<tr><th>{lab}</th><td>{e(p[k])}</td></tr>" for k, lab in REVIEW_FIELDS if p.get(k))
+    if not rows:
+        return ""
+    src = f'<p class="rv-src">Nguồn thông tin: {e(p["nguon"])}</p>' if p.get("nguon") else ""
+    return f'<div class="rv-info"><b>Thông tin dự án</b><table>{rows}</table>{src}</div>'
 
 
 def lead_form(title="Để lại thông tin, Hoàng Lan sẽ gọi lại"):
@@ -300,6 +332,11 @@ def build_home():
     pop_html = "".join(f'<li><span class="num">{i}</span><div><a href="{p["url"]}">{e(p["tieu_de"])}</a>{meta_line(p)}</div></li>' for i, p in enumerate(popular, 1))
     chips = '<button class="chip active" data-filter="all">Tất cả</button>' + "".join(f'<button class="chip" data-filter="{c["slug"]}">{e(c["ten"])}</button>' for c in CATS)
     latest = "".join(card(p) for p in POSTS[:9])
+    reviews = [p for p in POSTS if p["chuyen_muc"] == REVIEW][:3]
+    rv_home = f"""<section class="section"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Review dự án</span><h2>Đi xem thực tế, nhận xét thẳng thắn</h2></div>
+    <a class="link-arrow" href="/review-du-an/">Xem tất cả review {icon('arrow')}</a></div>
+    <div class="grid3">{''.join(card(p) for p in reviews)}</div></div></section>""" if reviews else ""
     body = f"""
 <section class="hero">
   <div class="wrap hero-grid">
@@ -338,6 +375,8 @@ def build_home():
   </div>
 </section>
 
+{rv_home}
+
 {gallery()}
 
 <section class="section">
@@ -353,10 +392,17 @@ def build_home():
 
 
 # ---------------------------------------------------------------- bài viết
+def review_cta(p):
+    ten = e(p.get("du_an") or "dự án này")
+    return f"""<div class="cta-box"><div><h3>Muốn đi xem căn hộ tại {ten}?</h3><p>Hoàng Lan dẫn xem căn thực tế, gửi ảnh, video và bảng giá các căn đang bán.</p></div>
+      <div class="cta-btns"><a class="btn" href="https://zalo.me/{SITE['zalo']}" target="_blank" rel="noopener">Nhắn Zalo</a><a class="btn btn-ghost" href="/#tu-van">Đặt lịch xem nhà</a></div></div>"""
+
+
 def build_posts():
     for p in POSTS:
         c = CAT[p["chuyen_muc"]]
         toc = "".join(f'<li><a href="#{t["id"]}">{e(t["name"])}</a></li>' for t in p["toc"])
+        is_rv = p["chuyen_muc"] == REVIEW
         related = [x for x in POSTS if x["chuyen_muc"] == p["chuyen_muc"] and x is not p]
         related += [x for x in POSTS if x not in related and x is not p]
         rel = "".join(card(x) for x in related[:3])
@@ -366,7 +412,7 @@ def build_posts():
         body = f"""
 <article class="post">
   <header class="post-head wrap-narrow">
-    <nav class="crumbs"><a href="/">Trang chủ</a> / <a href="/chuyen-muc/{c['slug']}/">{e(c['ten'])}</a></nav>
+    <nav class="crumbs"><a href="/">Trang chủ</a> / <a href="{cat_url(c['slug'])}">{e(c['ten'])}</a></nav>
     <h1>{e(p['tieu_de'])}</h1>
     <p class="post-sum">{e(p['tom_tat'])}</p>
     <div class="byline"><img src="/assets/img/tac-gia.jpg" alt=""><span><b>{e(SITE['ten'])}</b>{meta_line(p)}</span></div>
@@ -374,14 +420,13 @@ def build_posts():
   <figure class="post-cover wrap"><img src="/assets/img/{p['anh']}" alt="{e(p['tieu_de'])}"></figure>
   <div class="wrap post-grid">
     <aside class="toc"><b>Nội dung bài viết</b><ol>{toc}</ol></aside>
-    <div class="prose">{p['html']}
-      <div class="cta-box"><div><h3>Bạn cần người xem giúp căn hộ cụ thể?</h3><p>Gửi thông tin, Hoàng Lan sẽ gọi lại tư vấn miễn phí.</p></div>
-      <a class="btn" href="/#tu-van">Nhận tư vấn</a></div>
+    <div class="prose">{review_info(p) if is_rv else ''}{p['html']}
+      {review_cta(p) if is_rv else '<div class="cta-box"><div><h3>Bạn cần người xem giúp căn hộ cụ thể?</h3><p>Gửi thông tin, Hoàng Lan sẽ gọi lại tư vấn miễn phí.</p></div><a class="btn" href="/#tu-van">Nhận tư vấn</a></div>'}
     </div>
   </div>
 </article>
 <section class="section alt"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Đọc tiếp</span><h2>Bài viết liên quan</h2></div></div><div class="grid3">{rel}</div></div></section>"""
-        page(p["url"], p["tieu_de"], body, desc=p["tom_tat"], active="cat", image=p["anh"],
+        page(p["url"], p["tieu_de"], body, desc=p["tom_tat"], active="review" if is_rv else "cat", image=p["anh"],
              extra_head=f'<script type="application/ld+json">{ld}</script>')
 
 
@@ -390,13 +435,30 @@ def build_listing():
     body = f"""<section class="page-head"><div class="wrap"><span class="eyebrow">Thư viện kiến thức</span><h1>Tất cả bài viết</h1><p>{len(POSTS)} bài viết về mua, bán, pháp lý, tài chính và cải tạo căn hộ.</p></div></section>
 <section class="section"><div class="wrap"><div class="chips">{chips}</div><div class="grid3 filterable">{''.join(card(p) for p in POSTS)}</div></div></section>"""
     page("/bai-viet/", "Tất cả bài viết", body, active="cat")
+    build_review_page()
     for c in CATS:
+        if c["slug"] == REVIEW:
+            continue
         ps = [p for p in POSTS if p["chuyen_muc"] == c["slug"]]
-        others = "".join(f'<a class="chip{" active" if x is c else ""}" href="/chuyen-muc/{x["slug"]}/">{e(x["ten"])}</a>' for x in CATS)
+        others = "".join(f'<a class="chip{" active" if x is c else ""}" href="{cat_url(x["slug"])}">{e(x["ten"])}</a>' for x in CATS)
         cards = "".join(card(p) for p in ps) or '<p>Chuyên mục đang được cập nhật bài viết.</p>'
         body = f"""<section class="page-head"><div class="wrap"><span class="eyebrow">Chuyên mục</span><h1>{e(c['ten'])}</h1><p>{e(c['mo_ta'])}</p></div></section>
 <section class="section"><div class="wrap"><div class="chips">{others}</div><div class="grid3">{cards}</div></div></section>{lead_form()}"""
         page(f"/chuyen-muc/{c['slug']}/", c["ten"], body, desc=c["mo_ta"], active="cat")
+
+
+def build_review_page():
+    c = CAT[REVIEW]
+    ps = [p for p in POSTS if p["chuyen_muc"] == REVIEW]
+    items = "".join(review_item(p) for p in ps) or '<p>Bài review đầu tiên sắp lên, bạn quay lại sau nhé.</p>'
+    body = f"""<section class="page-head"><div class="wrap"><nav class="crumbs"><a href="/">Trang chủ</a> / Review dự án</nav>
+<span class="eyebrow">Review dự án</span><h1>Review dự án chung cư Hà Nội</h1><p>{e(c['mo_ta'])}</p></div></section>
+<section class="section"><div class="wrap rv-layout">
+  <div class="rv-list">{items}</div>
+  <aside class="cta-box small rv-side"><div><h3>Cần review một dự án khác?</h3><p>Nhắn tên dự án hoặc căn bạn đang xem, Hoàng Lan sẽ đi xem thực tế và nhận xét thẳng thắn giúp bạn.</p></div>
+  <a class="btn" href="https://zalo.me/{SITE['zalo']}" target="_blank" rel="noopener">Nhắn Zalo</a></aside>
+</div></section>{lead_form("Muốn đi xem căn hộ thực tế? Để lại thông tin nhé")}"""
+    page(f"/{REVIEW}/", "Review dự án chung cư Hà Nội", body, desc=c["mo_ta"], active="review")
 
 
 # ---------------------------------------------------------------- trang tĩnh
@@ -514,7 +576,7 @@ def build_news():
 # ---------------------------------------------------------------- SEO
 def build_seo():
     urls = ["/", "/gioi-thieu/", "/bai-viet/", "/tien-ich/", "/tien-ich/tinh-lai-vay/", "/tien-ich/thue-phi-sang-ten/",
-            "/tien-ich/huong-nha-theo-tuoi/", "/ban-tin/", "/lien-he/"] + [f"/chuyen-muc/{c['slug']}/" for c in CATS] + [p["url"] for p in POSTS]
+            "/tien-ich/huong-nha-theo-tuoi/", "/ban-tin/", "/lien-he/"] + [cat_url(c["slug"]) for c in CATS] + [p["url"] for p in POSTS]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
         "".join(f"  <url><loc>{SITE['url']}{x}</loc></url>\n" for x in urls) + "</urlset>\n"
     write("/sitemap.xml", xml)
