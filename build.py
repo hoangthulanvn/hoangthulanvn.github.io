@@ -314,7 +314,7 @@ def build_home():
         <li>{icon('check')} Bản tin thị trường mỗi sáng</li>
       </ul>
     </div>
-    <div class="hero-img"><img src="/assets/img/mipec-3pn-bep-an-lan.jpg" alt="Hoàng Lan giới thiệu căn hộ MIPEC 3 phòng ngủ" fetchpriority="high"></div>
+    <div class="hero-img"><img src="/assets/img/lan%201.jpg" alt="Hoàng Lan giới thiệu căn hộ" style="object-position:50% 69%" fetchpriority="high"></div>
   </div>
   <div class="wrap paths">
     <a class="path" href="/chuyen-muc/kinh-nghiem-mua/"><span class="tool-ic">{icon('key')}</span><div><h3>Tôi đang tìm mua căn hộ</h3><p>Chọn căn, kiểm tra pháp lý, đặt cọc an toàn, vay ngân hàng.</p></div>{icon('arrow')}</a>
