@@ -1,7 +1,7 @@
 tieu_de: Thủ tục mua bán căn hộ chung cư đã có sổ hồng — 7 bước từ đặt cọc đến sang tên
 ngay: 2026-12-11
 chuyen_muc: phap-ly
-anh: lan-2.jpg
+anh: lan%204.jpg
 tom_tat: Đi đúng thứ tự 7 bước, từ kiểm tra giấy tờ, đặt cọc, công chứng đến nhận sổ mới, để tiền và căn hộ luôn được bảo vệ ở từng mốc.
 ---
 Bạn vừa đi xem một căn hộ ưng ý, chủ nhà nói "có nhiều người hỏi lắm, cọc sớm thì giữ cho". Đây là lúc dễ vội nhất, và cũng là lúc dễ mất tiền nhất. Câu hỏi quan trọng không phải "có nên cọc không", mà là: **sau khi cọc, còn những bước nào, và bước nào có thể làm mình mất tiền?**
