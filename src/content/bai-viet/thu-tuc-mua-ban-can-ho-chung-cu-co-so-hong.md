@@ -1,5 +1,5 @@
 tieu_de: Thủ tục mua bán căn hộ chung cư đã có sổ hồng — 7 bước từ đặt cọc đến sang tên
-ngay: 2026-12-14
+ngay: 2026-12-11
 chuyen_muc: phap-ly
 anh: og-image.jpg
 tom_tat: Đi đúng thứ tự 7 bước, từ kiểm tra giấy tờ, đặt cọc, công chứng đến nhận sổ mới, để tiền và căn hộ luôn được bảo vệ ở từng mốc.
