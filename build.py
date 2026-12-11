@@ -108,7 +108,7 @@ def header(active=""):
   <div class="wrap nav">
     <a class="logo" href="/" aria-label="{e(SITE['thuong_hieu'])} – Trang chủ">
       {brand_mark()}
-      <span class="logo-text"><span class="logo-name">HOÀNG LAN <i>BĐS</i></span><small>Kiến thức căn hộ chung cư</small></span>
+      <span class="logo-text"><span class="logo-name">HOÀNG LAN <i>BĐS</i></span><small>Chung cư Nam Từ Liêm – Cầu Giấy</small></span>
     </a>
     <button class="menu-btn" aria-label="Mở menu" aria-expanded="false">{icon('menu')}</button>
     <nav class="menu">
@@ -145,7 +145,7 @@ def footer():
 <footer class="site-footer">
   <div class="wrap foot-grid">
     <div>
-      <a class="logo logo-light" href="/">{brand_mark(True)}<span class="logo-text"><span class="logo-name">HOÀNG LAN <i>BĐS</i></span><small>Kiến thức căn hộ chung cư</small></span></a>
+      <a class="logo logo-light" href="/">{brand_mark(True)}<span class="logo-text"><span class="logo-name">HOÀNG LAN <i>BĐS</i></span><small>Chung cư Nam Từ Liêm – Cầu Giấy</small></span></a>
       <p>{e(SITE['mo_ta'])}</p>
       <p class="disclaimer">Nội dung trên website chỉ mang tính tham khảo, không thay thế tư vấn pháp lý hoặc tài chính chuyên nghiệp và không cam kết lợi nhuận đầu tư.</p>
     </div>
@@ -178,7 +178,7 @@ def page(path, title, body, desc=None, active="", image="og-image.jpg", noindex=
 <title>{e(full_title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{canonical}">
-{'<meta name="robots" content="noindex,nofollow">' if noindex else ''}
+{'<meta name="robots" content="noindex,follow">' if noindex else ''}
 <meta property="og:type" content="website">
 <meta property="og:title" content="{e(full_title)}">
 <meta property="og:description" content="{e(desc)}">
@@ -341,17 +341,17 @@ def build_home():
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">Blog của {e(SITE['ten'])}</span>
-      <h1>Kiến thức căn hộ chung cư Hà Nội — <em>dễ hiểu, thực tế, có tâm</em></h1>
-      <p class="lead-text">Mình chia sẻ kinh nghiệm chọn mua, bán, cải tạo căn hộ và cập nhật pháp lý mới nhất, để bạn tự tin ra quyết định cho tổ ấm của gia đình.</p>
-      <div class="hero-cta"><a class="btn" href="#bai-moi">Đọc bài mới nhất</a><a class="btn btn-ghost" href="#tu-van">Hỏi Hoàng Lan</a></div>
+      <span class="eyebrow">Môi giới căn hộ chung cư · {e(SITE['ten'])}</span>
+      <h1>Mua bán, cho thuê căn hộ chung cư <em>Nam Từ Liêm, Cầu Giấy</em></h1>
+      <p class="lead-text">Mình là Hoàng Lan, chuyên mua bán và cho thuê căn hộ chung cư khu Nam Từ Liêm, Cầu Giấy. Mình nói thật về từng căn, kiểm tra kỹ pháp lý và giá, rồi đi cùng bạn từ lúc xem nhà đến khi nhận nhà.</p>
+      <div class="hero-cta"><a class="btn" href="https://zalo.me/{SITE['zalo']}" target="_blank" rel="noopener">Nhắn Zalo cho Hoàng Lan</a><a class="btn btn-ghost" href="#tu-van">Đặt lịch xem nhà</a></div>
       <ul class="hero-points">
-        <li>{icon('check')} Pháp lý cập nhật 2026</li>
-        <li>{icon('check')} Công cụ tính toán miễn phí</li>
-        <li>{icon('check')} Bản tin thị trường mỗi sáng</li>
+        <li>{icon('check')} Chuyên Nam Từ Liêm, Cầu Giấy</li>
+        <li>{icon('check')} Kiểm tra pháp lý trước khi đặt cọc</li>
+        <li>{icon('check')} Tư vấn 1-1 miễn phí</li>
       </ul>
     </div>
-    <div class="hero-img"><img src="/assets/img/lan%201.jpg" alt="Hoàng Lan giới thiệu căn hộ" style="object-position:50% 69%" fetchpriority="high"></div>
+    <div class="hero-img"><img src="/assets/img/lan%201.jpg" alt="Hoàng Lan – môi giới căn hộ chung cư Nam Từ Liêm, Cầu Giấy" style="object-position:50% 69%" fetchpriority="high"></div>
   </div>
   <div class="wrap paths">
     <a class="path" href="/chuyen-muc/kinh-nghiem-mua/"><span class="tool-ic">{icon('key')}</span><div><h3>Tôi đang tìm mua căn hộ</h3><p>Chọn căn, kiểm tra pháp lý, đặt cọc an toàn, vay ngân hàng.</p></div>{icon('arrow')}</a>
@@ -388,7 +388,16 @@ def build_home():
 
 {lead_form()}
 {author_box()}"""
-    page("/", f"{SITE['ten']} – Kiến thức căn hộ chung cư Hà Nội", body)
+    social = [SITE[k] for k in ("facebook", "youtube", "tiktok") if SITE.get(k)]
+    agent = {"@context": "https://schema.org", "@type": "RealEstateAgent", "name": SITE["ten"],
+             "url": SITE["url"] + "/", "telephone": "+84" + SITE["zalo"].lstrip("0"), "email": SITE["email"],
+             "image": f"{SITE['url']}/assets/img/tac-gia.jpg", "description": SITE["mo_ta"],
+             "address": {"@type": "PostalAddress", "addressLocality": "Hà Nội", "addressCountry": "VN"},
+             "areaServed": [{"@type": "AdministrativeArea", "name": f"{k}, Hà Nội"} for k in ("Nam Từ Liêm", "Cầu Giấy")]}
+    if social:
+        agent["sameAs"] = social
+    page("/", f"Mua bán, cho thuê chung cư Nam Từ Liêm, Cầu Giấy – {SITE['ten']}", body,
+         extra_head=f'<script type="application/ld+json">{json.dumps(agent, ensure_ascii=False)}</script>')
 
 
 # ---------------------------------------------------------------- bài viết
@@ -463,9 +472,9 @@ def build_review_page():
 
 # ---------------------------------------------------------------- trang tĩnh
 def build_static():
-    about = f"""<section class="page-head"><div class="wrap"><span class="eyebrow">Giới thiệu</span><h1>Xin chào, mình là Hoàng Thị Thu Lan</h1></div></section>
+    about = f"""<section class="page-head"><div class="wrap"><span class="eyebrow">Giới thiệu</span><h1>Xin chào, mình là Hoàng Lan</h1></div></section>
 <section class="section"><div class="wrap author-grid about">
-  <img src="/assets/img/tac-gia.jpg" alt="Hoàng Thị Thu Lan">
+  <img src="/assets/img/tac-gia.jpg" alt="Hoàng Lan – môi giới căn hộ chung cư Nam Từ Liêm, Cầu Giấy">
   <div class="prose">
     <p>Mình sinh năm 1989, quê Phú Thọ, và đã có hơn 10 năm làm kinh doanh. Hiện mình chuyên mua bán và cho thuê căn hộ chung cư khu <b>Nam Từ Liêm và Cầu Giấy</b>. Với mình, bán được hàng chưa phải là xong việc. Xong việc là khi khách thấy mình chọn đúng.</p>
     <p><b>Hơn 5 năm bán hàng thời trang</b> dạy mình biết lắng nghe. Mỗi người một gu, một nhu cầu, và việc của người bán là hiểu điều đó trước khi giới thiệu bất cứ thứ gì.</p>
@@ -534,9 +543,39 @@ def build_static():
 
 
 # ---------------------------------------------------------------- bản tin
+TINH_KHAC = ["tp.hcm", "tphcm", "tp hcm", "hồ chí minh", "sài gòn", "thủ đức", "đà nẵng", "hải phòng", "gia lai", "quy nhơn",
+             "bình dương", "đồng nai", "khánh hòa", "nha trang", "bắc ninh", "hưng yên", "quảng ninh", "hạ long", "cần thơ",
+             "long an", "bà rịa", "vũng tàu", "thanh hóa", "nghệ an", "huế", "quảng nam", "quảng ngãi", "lâm đồng", "đà lạt",
+             "phan thiết", "bình thuận", "phú quốc", "kiên giang", "thái nguyên", "vĩnh phúc", "hải dương", "nam định",
+             "ninh bình", "bình định", "tây ninh", "đắk lắk", "phú yên", "an giang", "hà tĩnh", "quảng trị", "bắc giang",
+             "thái bình", "hà nam", "phú thọ"]
+
+
+def loc_tin(tin):
+    """Bỏ tin tỉnh khác (không nhắc Hà Nội) và tin trùng nhau (cùng một sự kiện nhiều báo đăng)."""
+    def words(s):
+        return set(re.findall(r"\w+", s.lower()))
+
+    def nums(s):
+        return {n for n in re.findall(r"\d[\d.,]*\d", s) if len(n) >= 4}
+    keep = []
+    for t in tin:
+        s = (t["tieu_de"] + " " + t.get("tom_tat", "")).lower()
+        if "hà nội" not in s and any(k in s for k in TINH_KHAC):
+            continue
+        w, n = words(t["tieu_de"]), nums(t["tieu_de"])
+        if any(len(w & words(k["tieu_de"])) / max(1, len(w | words(k["tieu_de"]))) >= 0.4 or (n & nums(k["tieu_de"]))
+               for k in keep):
+            continue
+        keep.append(t)
+    return keep
+
+
 def build_news():
     files = sorted(glob.glob(os.path.join(SRC, "data/ban-tin/*.json")), reverse=True)
     days = [json.load(open(f, encoding="utf-8")) for f in files[:30]]
+    for d in days:
+        d["tin"] = loc_tin(d["tin"])
     archive = "".join(f'<li><a href="/ban-tin/{d["ngay"]}/">Bản tin {datetime.date.fromisoformat(d["ngay"]).strftime("%d/%m/%Y")}</a> <span class="meta">{len(d["tin"])} tin</span></li>' for d in days)
 
     def news_body(d, is_today):
@@ -557,10 +596,11 @@ def build_news():
         body = """<section class="page-head"><div class="wrap"><span class="eyebrow">Bản tin chung cư sáng nay</span><h1>Bản tin đang được chuẩn bị</h1><p>Bản tin được tổng hợp tự động lúc 6h sáng mỗi ngày. Bạn quay lại sau nhé!</p></div></section>"""
         page("/ban-tin/", "Bản tin chung cư sáng nay", body, active="news")
         return
-    page("/ban-tin/", "Bản tin chung cư sáng nay", news_body(days[0], True), active="news",
-         desc="Bản tin thị trường căn hộ chung cư, tổng hợp tự động mỗi sáng.")
+    # Bản tin chỉ là link sang báo khác nên không cho Google lập chỉ mục (tránh bị coi là nội dung sơ sài)
+    page("/ban-tin/", "Bản tin chung cư sáng nay", news_body(days[0], True), active="news", noindex=True,
+         desc="Bản tin thị trường căn hộ chung cư Hà Nội, tổng hợp tự động mỗi sáng.")
     for d in days:
-        page(f"/ban-tin/{d['ngay']}/", f"Bản tin chung cư {d['ngay']}", news_body(d, False), active="news")
+        page(f"/ban-tin/{d['ngay']}/", f"Bản tin chung cư {d['ngay']}", news_body(d, False), active="news", noindex=True)
 
     # Trang gợi ý content nội bộ — không hiện trên Google
     blocks = ""
@@ -578,7 +618,7 @@ def build_news():
 # ---------------------------------------------------------------- SEO
 def build_seo():
     urls = ["/", "/gioi-thieu/", "/bai-viet/", "/tien-ich/", "/tien-ich/tinh-lai-vay/", "/tien-ich/thue-phi-sang-ten/",
-            "/tien-ich/huong-nha-theo-tuoi/", "/ban-tin/", "/lien-he/"] + [cat_url(c["slug"]) for c in CATS] + [p["url"] for p in POSTS]
+            "/tien-ich/huong-nha-theo-tuoi/", "/lien-he/"] + [cat_url(c["slug"]) for c in CATS] + [p["url"] for p in POSTS]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
         "".join(f"  <url><loc>{SITE['url']}{x}</loc></url>\n" for x in urls) + "</urlset>\n"
     write("/sitemap.xml", xml)
