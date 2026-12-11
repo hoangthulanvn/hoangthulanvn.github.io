@@ -34,6 +34,13 @@ GROUPS = [
 ]
 MUST = ["chung cư", "căn hộ", "nhà ở", "bất động sản", "nhà đất", "lãi suất", "sổ hồng", "hà nội", "dự án"]
 BOOST = ["chung cư", "căn hộ", "hà nội"]
+# Tin nhắc tới tỉnh/thành khác mà không nhắc Hà Nội thì bỏ, vì khách của Hoàng Lan ở Hà Nội
+TINH_KHAC = ["tp.hcm", "tphcm", "tp hcm", "hồ chí minh", "sài gòn", "thủ đức", "đà nẵng", "hải phòng", "gia lai", "quy nhơn",
+             "bình dương", "đồng nai", "khánh hòa", "nha trang", "bắc ninh", "hưng yên", "quảng ninh", "hạ long", "cần thơ",
+             "long an", "bà rịa", "vũng tàu", "thanh hóa", "nghệ an", "huế", "quảng nam", "quảng ngãi", "lâm đồng", "đà lạt",
+             "phan thiết", "bình thuận", "phú quốc", "kiên giang", "thái nguyên", "vĩnh phúc", "hải dương", "nam định",
+             "ninh bình", "bình định", "tây ninh", "đắk lắk", "phú yên", "an giang", "hà tĩnh", "quảng trị", "bắc giang",
+             "thái bình", "hà nam", "phú thọ"]
 
 
 def fetch(url):
@@ -73,6 +80,8 @@ def parse(src, data):
 def score(t):
     s = (t["tieu_de"] + " " + t["tom_tat"]).lower()
     if not any(k in s for k in MUST):
+        return -1
+    if "hà nội" not in s and any(k in s for k in TINH_KHAC):
         return -1
     sc = sum(3 for k in BOOST if k in s)
     sc += max(0, 24 - (NOW - t["dt"]).total_seconds() / 3600) / 6
@@ -162,7 +171,21 @@ def main():
             t["sc"] = sc
             pool.append(t)
     pool.sort(key=lambda t: t["sc"], reverse=True)
-    top = pool[:20]
+    # bỏ tin trùng: cùng một sự kiện nhiều báo đăng (giống chữ hoặc trùng con số)
+    def words(x):
+        return set(re.findall(r"\w+", x.lower()))
+
+    def nums(x):
+        return {n for n in re.findall(r"\d[\d.,]*\d", x) if len(n) >= 4}
+    top = []
+    for t in pool:
+        w, n = words(t["tieu_de"]), nums(t["tieu_de"])
+        if any(len(w & words(k["tieu_de"])) / max(1, len(w | words(k["tieu_de"]))) >= 0.4 or (n & nums(k["tieu_de"]))
+               for k in top):
+            continue
+        top.append(t)
+        if len(top) >= 20:
+            break
     for t in top:
         t["nhom"] = group_of(t)
         t["gio"] = t["dt"].strftime("%H:%M %d/%m")

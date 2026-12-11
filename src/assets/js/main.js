@@ -44,13 +44,13 @@
       try {
         const r = await fetch(ep, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
         if (!r.ok) throw 0;
-        form.reset(); msg.className = 'form-msg ok'; msg.textContent = 'Cảm ơn bạn! Thu Lan sẽ gọi lại trong ngày làm việc.'; return;
+        form.reset(); msg.className = 'form-msg ok'; msg.textContent = 'Cảm ơn bạn! Hoàng Lan sẽ gọi lại trong ngày làm việc.'; return;
       } catch (e) { /* chuyển sang Zalo */ }
     }
-    const text = `Chào Thu Lan, mình là ${data.ho_ten} (${data.dien_thoai}). Nhu cầu: ${data.nhu_cau}. Khu vực: ${data.khu_vuc}. Ngân sách: ${data.ngan_sach}. ${data.ghi_chu || ''}`;
+    const text = `Chào Hoàng Lan, mình là ${data.ho_ten} (${data.dien_thoai}). Nhu cầu: ${data.nhu_cau}. Khu vực: ${data.khu_vuc}. Ngân sách: ${data.ngan_sach}. ${data.ghi_chu || ''}`;
     try { await navigator.clipboard.writeText(text); } catch (e) {}
     msg.className = 'form-msg ok';
-    msg.innerHTML = 'Đã chép sẵn lời nhắn của bạn. <a href="https://zalo.me/' + window.SITE.zalo + '" target="_blank" rel="noopener"><b>Bấm vào đây để mở Zalo</b></a> và dán gửi cho Thu Lan nhé!';
+    msg.innerHTML = 'Đã chép sẵn lời nhắn của bạn. <a href="https://zalo.me/' + window.SITE.zalo + '" target="_blank" rel="noopener"><b>Bấm vào đây để mở Zalo</b></a> và dán gửi cho Hoàng Lan nhé!';
   }));
 
   // ---------- Tính lãi vay

@@ -3,14 +3,28 @@
   "thuong_hieu": "Hoàng Lan",
   "ten_mien": "hoangthulan.vn",
   "url": "https://hoangthulan.vn",
-  "mo_ta": "Blog kiến thức mua bán, đầu tư và cải tạo căn hộ chung cư Hà Nội — viết dễ hiểu, cập nhật pháp lý mới, kèm công cụ tính toán miễn phí.",
+  "mo_ta": "Hoàng Lan – môi giới mua bán, cho thuê căn hộ chung cư Nam Từ Liêm, Cầu Giấy (Hà Nội). Nói thật về từng căn, kiểm tra kỹ pháp lý, kèm kiến thức và công cụ tính toán miễn phí.",
   "dien_thoai": "0981.883.616",
   "zalo": "0981883616",
   "email": "Lanhoang3989@gmail.com",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/share/1MhNSCk8Lo/",
   "youtube": "",
   "tiktok": "",
   "form_endpoint": "",
-  "khu_vuc": ["Cầu Giấy", "Đống Đa", "Thanh Xuân", "Hà Đông", "Hai Bà Trưng", "Hoàng Mai", "Nam Từ Liêm", "Bắc Từ Liêm", "Tây Hồ", "Ba Đình", "Long Biên", "Gia Lâm", "Khu vực khác"],
-  "ngan_sach": ["Dưới 3 tỷ", "3 – 5 tỷ", "5 – 8 tỷ", "8 – 12 tỷ", "Trên 12 tỷ"]
+  "khu_vuc": [
+    "Nam Từ Liêm",
+    "Cầu Giấy",
+    "Bắc Từ Liêm",
+    "Thanh Xuân",
+    "Đống Đa",
+    "Ba Đình",
+    "Khu vực khác"
+  ],
+  "ngan_sach": [
+    "Dưới 3 tỷ",
+    "3 – 5 tỷ",
+    "5 – 8 tỷ",
+    "8 – 12 tỷ",
+    "Trên 12 tỷ"
+  ]
 }
