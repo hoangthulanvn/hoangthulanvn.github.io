@@ -480,6 +480,7 @@ def build_static():
     <p><b>Hơn 5 năm bán hàng thời trang</b> dạy mình biết lắng nghe. Mỗi người một gu, một nhu cầu, và việc của người bán là hiểu điều đó trước khi giới thiệu bất cứ thứ gì.</p>
     <p><b>Gần 5 năm kinh doanh ô tô</b>, mình đã tư vấn và bàn giao vài trăm chiếc xe Toyota, MG và KIA. Một chiếc xe là khoản tiền lớn của cả nhà, nên mình quen với việc so sánh kỹ, nói rõ từng khoản chi phí, lo trọn thủ tục và vẫn hỗ trợ khách sau khi nhận xe.</p>
     <p><b>Gần 2 năm môi giới bất động sản</b>, mình mang theo đúng cách làm ấy vào quyết định còn lớn hơn: mua, bán hay thuê một căn hộ.</p>
+    <p class="cert-line">Chứng chỉ hành nghề môi giới bất động sản số <b>NA-3512</b> do Sở Xây dựng Nghệ An cấp ngày 30/12/2025.</p>
     <h2>Khi làm việc với mình, bạn sẽ được:</h2>
     <ul>
       <li>Nghe thật về căn hộ, cả ưu điểm lẫn điểm chưa tốt</li>
@@ -489,15 +490,7 @@ def build_static():
     <p>Bạn đang tìm mua, bán hay thuê căn hộ ở Nam Từ Liêm, Cầu Giấy? Cứ nhắn cho mình, kể cả khi bạn mới chỉ đang tìm hiểu.</p>
     {('<p>Bạn cũng có thể theo dõi mình trên ' + socials_links(', ') + '.</p>') if socials_links(', ') else ''}
   </div></div></section>
-<section class="section alt" id="chung-chi"><div class="wrap">
-  <div class="sec-head"><div><span class="eyebrow">Chứng chỉ</span><h2>Chứng chỉ hành nghề môi giới bất động sản</h2></div></div>
-  <div class="certs">
-    <figure><a href="/assets/img/chung-chi-hanh-nghe-moi-gioi.jpg" class="lb"><img src="/assets/img/chung-chi-hanh-nghe-moi-gioi.jpg" alt="Chứng chỉ hành nghề môi giới bất động sản số NA-3512 của Hoàng Thị Thu Lan" loading="lazy" width="1400" height="1007"></a>
-      <figcaption><b>Chứng chỉ hành nghề môi giới bất động sản</b><span>Số NA-3512 · Sở Xây dựng Nghệ An cấp ngày 30/12/2025 · Hành nghề trong phạm vi cả nước</span></figcaption></figure>
-    <figure><a href="/assets/img/chung-chi-dao-tao-moi-gioi.jpg" class="lb"><img src="/assets/img/chung-chi-dao-tao-moi-gioi.jpg" alt="Giấy chứng nhận hoàn thành khóa đào tạo môi giới bất động sản của Hoàng Thị Thu Lan" loading="lazy" width="1400" height="974"></a>
-      <figcaption><b>Giấy chứng nhận đào tạo môi giới bất động sản</b><span>Số 28392/MG-LV · Viện Đào tạo Bất động sản Liên Việt · Xếp loại Giỏi</span></figcaption></figure>
-  </div>
-</div></section>{lead_form()}"""
+{lead_form()}"""
     page("/gioi-thieu/", "Giới thiệu", about, active="about")
 
     contact = f"""<section class="page-head"><div class="wrap"><span class="eyebrow">Liên hệ</span><h1>Kết nối với Hoàng Lan</h1><p>Gọi, nhắn Zalo hoặc để lại thông tin — mình phản hồi trong ngày làm việc.</p></div></section>
