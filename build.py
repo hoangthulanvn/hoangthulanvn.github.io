@@ -488,7 +488,16 @@ def build_static():
     </ul>
     <p>Bạn đang tìm mua, bán hay thuê căn hộ ở Nam Từ Liêm, Cầu Giấy? Cứ nhắn cho mình, kể cả khi bạn mới chỉ đang tìm hiểu.</p>
     {('<p>Bạn cũng có thể theo dõi mình trên ' + socials_links(', ') + '.</p>') if socials_links(', ') else ''}
-  </div></div></section>{lead_form()}"""
+  </div></div></section>
+<section class="section alt" id="chung-chi"><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">Chứng chỉ</span><h2>Chứng chỉ hành nghề môi giới bất động sản</h2></div></div>
+  <div class="certs">
+    <figure><a href="/assets/img/chung-chi-hanh-nghe-moi-gioi.jpg" class="lb"><img src="/assets/img/chung-chi-hanh-nghe-moi-gioi.jpg" alt="Chứng chỉ hành nghề môi giới bất động sản số NA-3512 của Hoàng Thị Thu Lan" loading="lazy" width="1400" height="1007"></a>
+      <figcaption><b>Chứng chỉ hành nghề môi giới bất động sản</b><span>Số NA-3512 · Sở Xây dựng Nghệ An cấp ngày 30/12/2025 · Hành nghề trong phạm vi cả nước</span></figcaption></figure>
+    <figure><a href="/assets/img/chung-chi-dao-tao-moi-gioi.jpg" class="lb"><img src="/assets/img/chung-chi-dao-tao-moi-gioi.jpg" alt="Giấy chứng nhận hoàn thành khóa đào tạo môi giới bất động sản của Hoàng Thị Thu Lan" loading="lazy" width="1400" height="974"></a>
+      <figcaption><b>Giấy chứng nhận đào tạo môi giới bất động sản</b><span>Số 28392/MG-LV · Viện Đào tạo Bất động sản Liên Việt · Xếp loại Giỏi</span></figcaption></figure>
+  </div>
+</div></section>{lead_form()}"""
     page("/gioi-thieu/", "Giới thiệu", about, active="about")
 
     contact = f"""<section class="page-head"><div class="wrap"><span class="eyebrow">Liên hệ</span><h1>Kết nối với Hoàng Lan</h1><p>Gọi, nhắn Zalo hoặc để lại thông tin — mình phản hồi trong ngày làm việc.</p></div></section>
