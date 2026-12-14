@@ -1,0 +1,28 @@
+{
+  "cap_nhat": "14/12/2026",
+  "du_an": [
+    {"slug": "the-zei", "ten": "The Zei", "dia_chi": "8 Lê Đức Thọ, Nam Từ Liêm"},
+    {"slug": "the-nine", "ten": "The Nine", "dia_chi": "9 Phạm Văn Đồng, Cầu Giấy"},
+    {"slug": "mipec-rubik-360", "ten": "Mipec Rubik 360", "dia_chi": "124 Xuân Thủy, Cầu Giấy"}
+  ],
+  "can": [
+    {"du_an": "the-zei", "loai": "ban", "pn": 3, "wc": 2, "dien_tich": 110, "gia": "8 tỷ", "ghi_chu": "Full nội thất, ban công view pháo hoa", "anh": "zei-ban-3pn-110.jpg"},
+    {"du_an": "the-zei", "loai": "ban", "pn": 3, "wc": 2, "dien_tich": 95, "gia": "7,5 tỷ", "ghi_chu": "Thiết kế 3 ngủ 2 vệ sinh, chủ thiện chí", "anh": "zei-ban-3pn-95.jpg"},
+    {"du_an": "the-zei", "loai": "ban", "pn": 2, "wc": 2, "dien_tich": 90, "gia": "7,2 tỷ", "ghi_chu": "Full nội thất, tầng đẹp, chủ cắt lỗ", "anh": "zei-ban-2pn-90.jpg"},
+    {"du_an": "the-zei", "loai": "thue", "pn": 3, "wc": 2, "dien_tich": 110, "gia": "15 triệu/tháng", "ghi_chu": "Full nội thất, hướng Đông Nam, có slot ô tô", "anh": "zei-thue-3pn-110.jpg"},
+    {"du_an": "the-zei", "loai": "thue", "pn": 2, "wc": 2, "dien_tich": 92, "gia": "15 triệu/tháng", "ghi_chu": "Có slot ô tô", "anh": "zei-thue-2pn-92.jpg"},
+    {"du_an": "the-zei", "loai": "thue", "pn": 3, "wc": 2, "dien_tich": 104, "gia": "18 triệu/tháng", "ghi_chu": "Chính chủ, thời hạn thuê linh hoạt", "anh": "zei-thue-3pn-104.jpg"},
+    {"du_an": "the-nine", "loai": "ban", "pn": 3, "wc": 2, "dien_tich": 100, "gia": "9 tỷ", "ghi_chu": "Nội thất cơ bản, tầng đẹp, có sổ", "anh": "nine-ban-3pn-100.jpg"},
+    {"du_an": "the-nine", "loai": "ban", "pn": 3, "wc": 2, "dien_tich": 108, "gia": "9,8 tỷ", "ghi_chu": "Full nội thất, sẵn sổ, có slot xe", "anh": "nine-ban-3pn-108.jpg"},
+    {"du_an": "the-nine", "loai": "ban", "pn": 3, "wc": 2, "dien_tich": 131, "gia": "12 tỷ", "ghi_chu": "Căn góc, full nội thất mới, sổ đỏ", "anh": "nine-ban-3pn-131.jpg"},
+    {"du_an": "the-nine", "loai": "thue", "pn": 2, "wc": 2, "dien_tich": 89, "gia": "16 triệu/tháng", "ghi_chu": "Vào ở ngay", "anh": "nine-thue-2pn-89.jpg"},
+    {"du_an": "the-nine", "loai": "thue", "pn": 3, "wc": 2, "dien_tich": 108, "gia": "23 triệu/tháng", "ghi_chu": "Full nội thất, ban công Đông Nam", "anh": "nine-thue-3pn-108.jpg"},
+    {"du_an": "the-nine", "loai": "thue", "pn": 3, "wc": 2, "dien_tich": 100, "gia": "23 triệu/tháng", "ghi_chu": "Chính chủ, full đồ", "anh": "nine-thue-3pn-100.jpg"},
+    {"du_an": "mipec-rubik-360", "loai": "ban", "pn": 3, "wc": 2, "dien_tich": 109, "gia": "11 tỷ (bao phí)", "ghi_chu": "Tầng trung, đủ nội thất, sẵn sổ, có slot ô tô", "anh": "mipec-ban-3pn-109.jpg"},
+    {"du_an": "mipec-rubik-360", "loai": "ban", "pn": 3, "wc": 2, "dien_tich": 110, "gia": "12 tỷ", "ghi_chu": "Nội thất cơ bản, có sổ", "anh": "mipec-ban-3pn-110.jpg"},
+    {"du_an": "mipec-rubik-360", "loai": "ban", "pn": 4, "wc": 3, "dien_tich": 125, "gia": "14 tỷ", "ghi_chu": "Căn góc, ban công Đông Nam, đủ nội thất, có sổ", "anh": "mipec-ban-4pn-125.jpg"},
+    {"du_an": "mipec-rubik-360", "loai": "thue", "pn": 3, "wc": 2, "dien_tich": 108, "gia": "22 triệu/tháng", "ghi_chu": "Full đồ cao cấp, điều hòa âm trần", "anh": "mipec-thue-3pn-108-full.jpg"},
+    {"du_an": "mipec-rubik-360", "loai": "thue", "pn": 3, "wc": 2, "dien_tich": 108, "gia": "20 triệu/tháng", "ghi_chu": "Nhà trống, tự bày đồ theo ý", "anh": "mipec-thue-3pn-108.jpg"},
+    {"du_an": "mipec-rubik-360", "loai": "thue", "pn": 4, "wc": 3, "dien_tich": 125, "gia": "25 triệu/tháng", "ghi_chu": "Full nội thất, 3 vệ sinh", "anh": "mipec-thue-4pn-125.jpg"}
+  ]
+}
