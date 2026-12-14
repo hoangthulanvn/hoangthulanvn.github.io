@@ -120,6 +120,7 @@ def header(active=""):
         <a href="/tien-ich/huong-nha-theo-tuoi/">Xem hướng nhà theo tuổi</a>
         <a href="/ban-tin/">Bản tin chung cư sáng nay</a>
         <a href="/tien-ich/">Tất cả tiện ích</a></div></div>
+      {a('/can-ho-dang-ban-cho-thue/', 'Căn bán & thuê', 'can')}
       {a('/review-du-an/', 'Review dự án', 'review')}
       {a('/ban-tin/', 'Bản tin', 'news')}
       {a('/lien-he/', 'Liên hệ', 'contact')}
@@ -317,6 +318,71 @@ def gallery():
 </section>"""
 
 
+# ---------------------------------------------------------------- căn đang bán, cho thuê
+CAN = json.load(open(os.path.join(SRC, "data/can-ho.json"), encoding="utf-8"))
+DU_AN = {d["slug"]: d for d in CAN["du_an"]}
+CAN_URL = "/can-ho-dang-ban-cho-thue/"
+
+
+def can_card(c):
+    d = DU_AN[c["du_an"]]
+    loai = "Đang bán" if c["loai"] == "ban" else "Cho thuê"
+    tieu_de = f'{c["pn"]}PN · {c["dien_tich"]} m² · {d["ten"]}'
+    hoi = f'Chào chị Lan, em muốn hỏi căn {loai.lower()} {c["pn"]}PN {c["dien_tich"]} m² tại {d["ten"]}, giá {c["gia"]}.'
+    return f"""<article class="card can" data-cat="{c['du_an']}">
+  <div class="card-img can-img"><img src="/assets/img/can/{c['anh']}" alt="Căn {e(tieu_de)}" loading="lazy">
+    <span class="can-badge can-{c['loai']}">{loai}</span><span class="can-minh-hoa">Ảnh căn cùng loại tại dự án</span></div>
+  <div class="card-body">
+    <span class="tag">{e(d['ten'])}</span>
+    <h3>{c['pn']} phòng ngủ · {c['dien_tich']} m²</h3>
+    <div class="can-gia">{e(c['gia'])}</div>
+    <p>{e(c['ghi_chu'])}. {c['wc']} vệ sinh.</p>
+    <a class="btn btn-sm can-hoi" href="https://zalo.me/{SITE['zalo']}" target="_blank" rel="noopener" data-msg="{e(hoi)}">Hỏi căn này qua Zalo</a>
+  </div>
+</article>"""
+
+
+def can_block(loai, ds):
+    chips = '<button class="chip active" data-filter="all">Tất cả dự án</button>' + "".join(
+        f'<button class="chip" data-filter="{d["slug"]}">{e(d["ten"])}</button>' for d in CAN["du_an"])
+    return f"""<div class="can-block"><h3 class="can-h">{'Căn đang bán' if loai == 'ban' else 'Căn cho thuê'}</h3>
+    <div class="chips">{chips}</div>
+    <div class="grid3 filterable">{''.join(can_card(c) for c in ds)}</div></div>"""
+
+
+def can_home():
+    # Trang chủ: mỗi dự án 1 căn bán + 1 căn thuê giá tốt nhất
+    chon = [next(c for c in CAN["can"] if c["du_an"] == d and c["loai"] == l) for l in ("ban", "thue") for d in DU_AN]
+    return f"""
+<section class="section alt" id="can-ho">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Cập nhật {CAN['cap_nhat']}</span><h2>Căn đang bán, cho thuê giá tốt</h2>
+    <p class="muted">The Zei, The Nine, Mipec Rubik 360. Giá chủ nhà gửi, có thể thương lượng.</p></div>
+    <a class="link-arrow" href="{CAN_URL}">Xem cả {len(CAN['can'])} căn {icon('arrow')}</a></div>
+    <div class="grid3">{''.join(can_card(c) for c in chon)}</div>
+  </div>
+</section>"""
+
+
+def build_can():
+    ban = [c for c in CAN["can"] if c["loai"] == "ban"]
+    thue = [c for c in CAN["can"] if c["loai"] == "thue"]
+    body = f"""
+<section class="page-head"><div class="wrap">
+  <span class="eyebrow">Cập nhật {CAN['cap_nhat']}</span>
+  <h1>Căn hộ đang bán, cho thuê giá tốt</h1>
+  <p class="lead-text">Mỗi dự án The Zei, The Nine, Mipec Rubik 360, Hoàng Lan chọn ra 3 căn bán và 3 căn cho thuê có giá tốt nhất, từ 2 đến 4 phòng ngủ. Giá chủ nhà gửi, có thể thương lượng. Nhắn Zalo để nhận ảnh thật, video và hẹn xem nhà.</p>
+</div></section>
+<section class="section"><div class="wrap">
+  {can_block('ban', ban)}
+  {can_block('thue', thue)}
+  <p class="can-note">Ảnh trên web là ảnh căn cùng loại phòng ngủ tại dự án để bạn hình dung. Giá và tình trạng căn thay đổi nhanh, Hoàng Lan sẽ xác nhận lại khi bạn hỏi.</p>
+</div></section>
+{lead_form()}"""
+    page(CAN_URL, "Căn hộ đang bán, cho thuê giá tốt: The Zei, The Nine, Mipec Rubik 360", body, active="can",
+         desc="Căn 2, 3, 4 phòng ngủ đang bán và cho thuê giá tốt tại The Zei, The Nine, Mipec Rubik 360. Cập nhật " + CAN["cap_nhat"] + ".")
+
+
 def tools_cards():
     t = [("/tien-ich/tinh-lai-vay/", "calc", "Tính lãi vay mua nhà", "Số tiền trả hàng tháng theo dư nợ giảm dần hoặc trả góp đều, có lãi ưu đãi và thả nổi."),
          ("/tien-ich/thue-phi-sang-ten/", "doc", "Ước tính thuế phí sang tên", "Thuế TNCN 2%, lệ phí trước bạ 0,5%, phí công chứng — biết trước tổng chi phí."),
@@ -358,6 +424,8 @@ def build_home():
     <a class="path" href="/chuyen-muc/kinh-nghiem-ban/"><span class="tool-ic">{icon('home')}</span><div><h3>Tôi muốn bán / cho thuê căn hộ</h3><p>Định giá, chuẩn bị nhà, chụp ảnh và đăng tin hiệu quả.</p></div>{icon('arrow')}</a>
   </div>
 </section>
+
+{can_home()}
 
 <section class="section">
   <div class="wrap feat-grid">
@@ -620,7 +688,7 @@ def build_news():
 # ---------------------------------------------------------------- SEO
 def build_seo():
     urls = ["/", "/gioi-thieu/", "/bai-viet/", "/tien-ich/", "/tien-ich/tinh-lai-vay/", "/tien-ich/thue-phi-sang-ten/",
-            "/tien-ich/huong-nha-theo-tuoi/", "/lien-he/"] + [cat_url(c["slug"]) for c in CATS] + [p["url"] for p in POSTS]
+            "/tien-ich/huong-nha-theo-tuoi/", "/lien-he/", "/can-ho-dang-ban-cho-thue/"] + [cat_url(c["slug"]) for c in CATS] + [p["url"] for p in POSTS]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
         "".join(f"  <url><loc>{SITE['url']}{x}</loc></url>\n" for x in urls) + "</urlset>\n"
     write("/sitemap.xml", xml)
@@ -633,7 +701,7 @@ def main():
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
     shutil.copytree(os.path.join(SRC, "assets"), os.path.join(OUT, "assets"))
-    build_home(); build_posts(); build_listing(); build_static(); build_news(); build_seo()
+    build_home(); build_can(); build_posts(); build_listing(); build_static(); build_news(); build_seo()
     n = sum(len(f) for _, _, f in os.walk(OUT))
     print(f"Đã build {len(POSTS)} bài viết, tổng {n} file vào {OUT}")
 

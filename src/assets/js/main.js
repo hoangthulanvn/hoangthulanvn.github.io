@@ -20,6 +20,11 @@
     });
   });
 
+  // Nút hỏi căn: chép sẵn lời nhắn rồi mở Zalo
+  $$('a.can-hoi').forEach(a => a.addEventListener('click', () => {
+    if (navigator.clipboard) navigator.clipboard.writeText(a.dataset.msg).catch(() => {});
+  }));
+
   // Xem ảnh lớn
   $$('a.lb').forEach(a => a.addEventListener('click', ev => {
     ev.preventDefault();

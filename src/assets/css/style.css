@@ -267,3 +267,20 @@ table.sched{width:100%;border-collapse:collapse;font-size:.9rem}
 }
 .prose img{border-radius:12px;margin:1.4em 0 .3em;width:100%}
 .prose img+em,.prose p>img+br+em{display:block;font-size:.9rem;color:var(--muted);text-align:center}
+
+/* Căn đang bán, cho thuê */
+.muted{color:var(--muted);margin:.2rem 0 0}
+.can-img{position:relative;display:block}
+.can-badge{position:absolute;top:12px;left:12px;padding:.25rem .7rem;border-radius:999px;font-size:.8rem;font-weight:700;color:#fff}
+.can-ban{background:#c0392b}.can-thue{background:var(--pri)}
+.can-minh-hoa{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.55);color:#fff;font-size:.72rem;padding:.15rem .5rem;border-radius:6px}
+.can .card-body h3{font-size:1.2rem;margin:.3rem 0 .2rem}
+.can-gia{font:700 1.45rem/1.2 var(--sans);color:#c0392b;margin-bottom:.4rem}
+.can-hoi{align-self:flex-start}
+.can-block{margin-bottom:48px}
+.can-h{font-size:1.6rem}
+.can-note{color:var(--muted);font-size:.9rem;font-style:italic}
+.menu>a,.dd-btn{white-space:nowrap}
+@media (min-width:821px) and (max-width:1300px){.menu>a,.dd-btn{padding:.5rem .55rem}.logo small{display:none}}
+.link-arrow{white-space:nowrap}
+@media (max-width:560px){#can-ho .sec-head{flex-direction:column;align-items:flex-start}}
