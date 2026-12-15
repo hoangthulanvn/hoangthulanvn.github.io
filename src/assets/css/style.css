@@ -300,3 +300,6 @@ table.gia-tbl{width:100%;min-width:560px;border-collapse:collapse;font-size:.93r
 @media (max-width:760px){.gia-stats{grid-template-columns:1fr 1fr}}
 .post-grid>*{min-width:0}
 .gia-tbl td:first-child{min-width:120px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+@media (max-width:1000px){.grid4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.grid4{grid-template-columns:1fr}}

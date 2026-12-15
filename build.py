@@ -322,6 +322,7 @@ def gallery():
 # ---------------------------------------------------------------- căn đang bán, cho thuê
 CAN = json.load(open(os.path.join(SRC, "data/can-ho.json"), encoding="utf-8"))
 DU_AN = {d["slug"]: d for d in CAN["du_an"]}
+TEN_DA = ", ".join(d["ten"] for d in CAN["du_an"])
 CAN_URL = "/can-ho-dang-ban-cho-thue/"
 
 
@@ -332,7 +333,7 @@ def can_card(c):
     hoi = f'Chào chị Lan, em muốn hỏi căn {loai.lower()} {c["pn"]}PN {c["dien_tich"]} m² tại {d["ten"]}, giá {c["gia"]}.'
     return f"""<article class="card can" data-cat="{c['du_an']}">
   <div class="card-img can-img"><img src="/assets/img/can/{c['anh']}" alt="Căn {e(tieu_de)}" loading="lazy">
-    <span class="can-badge can-{c['loai']}">{loai}</span><span class="can-minh-hoa">Ảnh căn cùng loại tại dự án</span></div>
+    <span class="can-badge can-{c['loai']}">{loai}</span><span class="can-minh-hoa">{"Ảnh minh họa căn cùng loại" if c.get("anh_minh_hoa") else "Ảnh căn cùng loại tại dự án"}</span></div>
   <div class="card-body">
     <span class="tag">{e(d['ten'])}</span>
     <h3>{c['pn']} phòng ngủ · {c['dien_tich']} m²</h3>
@@ -358,9 +359,9 @@ def can_home():
 <section class="section alt" id="can-ho">
   <div class="wrap">
     <div class="sec-head"><div><span class="eyebrow">Cập nhật {CAN['cap_nhat']}</span><h2>Căn đang bán, cho thuê giá tốt</h2>
-    <p class="muted">The Zei, The Nine, Mipec Rubik 360. Giá chủ nhà gửi, có thể thương lượng.</p></div>
+    <p class="muted">{e(TEN_DA)}. Giá chủ nhà gửi, có thể thương lượng.</p></div>
     <a class="link-arrow" href="{CAN_URL}">Xem cả {len(CAN['can'])} căn {icon('arrow')}</a></div>
-    <div class="grid3">{''.join(can_card(c) for c in chon)}</div>
+    <div class="{'grid4' if len(DU_AN) == 4 else 'grid3'}">{''.join(can_card(c) for c in chon)}</div>
   </div>
 </section>"""
 
@@ -372,16 +373,16 @@ def build_can():
 <section class="page-head"><div class="wrap">
   <span class="eyebrow">Cập nhật {CAN['cap_nhat']}</span>
   <h1>Căn hộ đang bán, cho thuê giá tốt</h1>
-  <p class="lead-text">Mỗi dự án The Zei, The Nine, Mipec Rubik 360, Hoàng Lan chọn ra 3 căn bán và 3 căn cho thuê có giá tốt nhất, từ 2 đến 4 phòng ngủ. Giá chủ nhà gửi, có thể thương lượng. Nhắn Zalo để nhận ảnh thật, video và hẹn xem nhà.</p>
+  <p class="lead-text">Mỗi dự án {e(TEN_DA)}, Hoàng Lan chọn ra 3 căn bán và 3 căn cho thuê có giá tốt nhất, từ 2 đến 4 phòng ngủ. Giá chủ nhà gửi, có thể thương lượng. Nhắn Zalo để nhận ảnh thật, video và hẹn xem nhà.</p>
 </div></section>
 <section class="section"><div class="wrap">
   {can_block('ban', ban)}
   {can_block('thue', thue)}
-  <p class="can-note">Ảnh trên web là ảnh căn cùng loại phòng ngủ tại dự án để bạn hình dung. Giá và tình trạng căn thay đổi nhanh, Hoàng Lan sẽ xác nhận lại khi bạn hỏi.</p>
+  <p class="can-note">Ảnh trên web là ảnh căn cùng số phòng ngủ để bạn hình dung (ảnh ghi “minh họa” là căn cùng loại ở dự án khác). Giá và tình trạng căn thay đổi nhanh, Hoàng Lan sẽ xác nhận lại khi bạn hỏi.</p>
 </div></section>
 {lead_form()}"""
-    page(CAN_URL, "Căn hộ đang bán, cho thuê giá tốt: The Zei, The Nine, Mipec Rubik 360", body, active="can",
-         desc="Căn 2, 3, 4 phòng ngủ đang bán và cho thuê giá tốt tại The Zei, The Nine, Mipec Rubik 360. Cập nhật " + CAN["cap_nhat"] + ".")
+    page(CAN_URL, "Căn hộ đang bán, cho thuê giá tốt: " + TEN_DA, body, active="can",
+         desc="Căn 2, 3, 4 phòng ngủ đang bán và cho thuê giá tốt tại " + TEN_DA + ". Cập nhật " + CAN["cap_nhat"] + ".")
 
 
 
