@@ -339,7 +339,8 @@ def can_card(c):
     <h3>{c['pn']} phòng ngủ · {c['dien_tich']} m²</h3>
     <div class="can-gia">{e(c['gia'])}</div>
     <p>{e(c['ghi_chu'])}. {c['wc']} vệ sinh.</p>
-    <a class="btn btn-sm can-hoi" href="https://zalo.me/{SITE['zalo']}" target="_blank" rel="noopener" data-msg="{e(hoi)}">Hỏi căn này qua Zalo</a>
+    <div class="can-lh"><a class="btn btn-sm can-hoi" href="https://zalo.me/{SITE['zalo']}" target="_blank" rel="noopener" data-msg="{e(hoi)}">Zalo {SITE['dien_thoai']}</a>
+    <a class="btn btn-sm btn-ghost" href="tel:{SITE['zalo']}">Gọi ngay</a></div>
   </div>
 </article>"""
 
