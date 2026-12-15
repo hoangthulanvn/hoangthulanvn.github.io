@@ -1,7 +1,7 @@
 tieu_de: Review chung cư Sudico Mỹ Đình Sông Đà: rộng, giá mềm, có nên mua?
 ngay: 2026-12-15
 chuyen_muc: review-du-an
-anh: sudico/sudico-san-khu-do-thi.jpg
+anh: sudico/hoang-lan-tai-sudico.jpg
 tom_tat: Hoàng Lan review khu chung cư Sudico (KĐT Mỹ Đình Sông Đà), trục Phạm Hùng – Trần Văn Lai: vị trí, các tòa, căn 2PN và 3PN thực tế, giá bán và cho thuê tháng 12/2026, ưu nhược điểm và ai nên mua.
 du_an: Sudico Mỹ Đình (KĐT Mỹ Đình Sông Đà)
 vi_tri: Trục Phạm Hùng – Trần Văn Lai – Mễ Trì, phường Từ Liêm (trước đây là Mỹ Đình 1, Nam Từ Liêm), Hà Nội
