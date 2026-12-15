@@ -388,7 +388,7 @@ def build_can():
 # ---------------------------------------------------------------- giá chung cư theo tháng
 GIA = json.load(open(os.path.join(SRC, "data/gia-chung-cu.json"), encoding="utf-8"))
 GIA_URL = "/gia-chung-cu/"
-NGAN_SACH = [("Dưới 7 tỷ", 0, 7), ("7 – 9 tỷ", 7, 9), ("9 – 11 tỷ", 9, 11), ("11 – 13 tỷ", 11, 13), ("Từ 13 tỷ", 13, 999)]
+NGAN_SACH = [("Dưới 5 tỷ", 0, 5), ("5 – 7 tỷ", 5, 7), ("7 – 9 tỷ", 7, 9), ("9 – 11 tỷ", 9, 11), ("11 – 13 tỷ", 11, 13), ("Từ 13 tỷ", 13, 999)]
 
 
 def med(xs):
@@ -486,6 +486,7 @@ def build_gia():
     ds = GIA["du_an"]
     tt = {d["slug"]: gia_tom_tat(d) for d in ds}
     n_ban = sum(v["n_ban"] for v in tt.values())
+    ten_ds = ", ".join(d["ten"] for d in ds[:-1]) + " và " + ds[-1]["ten"]
     n_thue = sum(v["n_thue"] for v in tt.values())
     rows = "".join(f"""<tr><td><a href="{gia_url(d)}"><b>{e(d['ten'])}</b></a><br><small>{e(d['quan'])}</small></td><td>{tt[d['slug']]['n_ban']}</td>
 <td>{tt[d['slug']]['khoang']}</td><td>{ty(tt[d['slug']]['med_gia'])}</td><td><b>{trm2(tt[d['slug']]['med_dg'])}</b></td><td>{tr(tt[d['slug']]['med_thue'])}</td></tr>""" for d in ds)
@@ -508,7 +509,7 @@ def build_gia():
 <section class="page-head"><div class="wrap"><nav class="crumbs"><a href="/">Trang chủ</a> / Giá chung cư</nav>
 <span class="eyebrow">Cập nhật {GIA['cap_nhat']}</span>
 <h1>Giá chung cư Cầu Giấy, Nam Từ Liêm tháng {GIA['thang']}</h1>
-<p class="lead-text">Hoàng Lan tổng hợp {n_ban} tin rao bán và {n_thue} tin cho thuê tại The Zei, The Nine và Mipec Rubik 360, rồi tính giá trung vị theo dự án, theo số phòng ngủ và theo ngân sách. Bảng cập nhật mỗi tháng.</p></div></section>
+<p class="lead-text">Hoàng Lan tổng hợp {n_ban} tin rao bán và {n_thue} tin cho thuê tại {e(ten_ds)}, rồi tính giá trung vị theo dự án, theo số phòng ngủ và theo ngân sách. Bảng cập nhật mỗi tháng.</p></div></section>
 <section class="section"><div class="wrap post-grid">
 {gia_side_toc(toc)}
 <div class="prose">
@@ -516,7 +517,7 @@ def build_gia():
 <li>Đơn giá trung vị thấp nhất: <b>{e(re_nhat['ten'])}</b> ({trm2(tt[re_nhat['slug']]['med_dg'])}).</li>
 <li>Đơn giá trung vị cao nhất: <b>{e(dat_nhat['ten'])}</b> ({trm2(tt[dat_nhat['slug']]['med_dg'])}).</li>
 <li>Giá trung vị căn 3 phòng ngủ: từ {ty(min(m3.values()))} ({e(min(m3, key=m3.get))}) đến {ty(max(m3.values()))} ({e(max(m3, key=m3.get))}).</li>
-<li>Giá thuê trung vị cả 3 dự án: 2 ngủ khoảng {tr(med([r[2] for d in ds for r in d['thue'] if r[1] == 2]))}, 3 ngủ khoảng {tr(med([r[2] for d in ds for r in d['thue'] if r[1] == 3]))} mỗi tháng.</li></ul></div>
+<li>Giá thuê trung vị cả {len(ds)} dự án: 2 ngủ khoảng {tr(med([r[2] for d in ds for r in d['thue'] if r[1] == 2]))}, 3 ngủ khoảng {tr(med([r[2] for d in ds for r in d['thue'] if r[1] == 3]))} mỗi tháng.</li></ul></div>
 <h2 id="theo-du-an">Giá chào bán theo dự án</h2>
 <div class="tbl-scroll"><table class="gia-tbl"><thead><tr><th>Dự án</th><th>Số tin bán</th><th>Khoảng giá chào</th><th>Giá trung vị</th><th>Đơn giá trung vị</th><th>Giá thuê trung vị</th></tr></thead><tbody>{rows}</tbody></table></div>
 <p>Bấm tên dự án để xem bảng giá chi tiết theo từng loại căn, giá thuê và các căn Hoàng Lan đang có.</p>
@@ -535,8 +536,8 @@ def build_gia():
 <section class="section alt"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Bảng giá từng dự án</span><h2>Chi tiết theo dự án</h2></div></div>
 <div class="tools">{cards}</div></div></section>
 {lead_form("Gửi ngân sách, Hoàng Lan lọc căn đúng tầm tiền cho bạn")}"""
-    page(GIA_URL, f"Giá chung cư Cầu Giấy, Nam Từ Liêm tháng {GIA['thang']}: The Zei, The Nine, Mipec", body, active="gia",
-         desc=f"Bảng giá chào bán, cho thuê căn hộ The Zei, The Nine, Mipec Rubik 360 tháng {GIA['thang']}: giá trung vị theo dự án, số phòng ngủ và ngân sách.")
+    page(GIA_URL, f"Giá chung cư Cầu Giấy, Nam Từ Liêm tháng {GIA['thang']}: {ten_ds}", body, active="gia",
+         desc=f"Bảng giá chào bán, cho thuê căn hộ {ten_ds} tháng {GIA['thang']}: giá trung vị theo dự án, số phòng ngủ và ngân sách.")
     for d in ds:
         build_gia_du_an(d, tt[d["slug"]])
 
@@ -570,7 +571,7 @@ def build_gia_du_an(d, t):
 <p>{e(d['nhan_xet'])}</p>
 {rv}
 {gia_cach_doc()}
-<h3>Bảng giá dự án khác</h3><ul>{khac}<li><a href="{GIA_URL}">So sánh giá 3 dự án</a></li></ul>
+<h3>Bảng giá dự án khác</h3><ul>{khac}<li><a href="{GIA_URL}">So sánh giá {len(GIA["du_an"])} dự án</a></li></ul>
 <div class="cta-box"><div><h3>Muốn biết một căn ở {e(d['ten'])} đắt hay rẻ?</h3><p>Gửi tầng, diện tích và giá chủ nhà chào, Hoàng Lan so với các căn cùng loại giúp bạn.</p></div>
 <div class="cta-btns"><a class="btn" href="https://zalo.me/{SITE['zalo']}" target="_blank" rel="noopener">Nhắn Zalo</a><a class="btn btn-ghost" href="#tu-van">Lọc căn theo ngân sách</a></div></div>
 </div></div></section>
