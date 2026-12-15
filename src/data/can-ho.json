@@ -211,8 +211,7 @@
       "dien_tich": 99,
       "gia": "5,9 tỷ",
       "ghi_chu": "Sẵn sổ đỏ, giá mềm nhất khu",
-      "anh": "sudico-ban-3pn-99.jpg",
-      "anh_minh_hoa": true
+      "anh": "sudico-ban-3pn-99.jpg"
     },
     {
       "du_an": "sudico-my-dinh",
@@ -222,19 +221,17 @@
       "dien_tich": 100,
       "gia": "6 tỷ",
       "ghi_chu": "Chủ cần bán, giá thật",
-      "anh": "sudico-ban-3pn-100.jpg",
-      "anh_minh_hoa": true
+      "anh": "sudico-ban-3pn-100.jpg"
     },
     {
       "du_an": "sudico-my-dinh",
       "loai": "ban",
-      "pn": 3,
-      "wc": 2,
-      "dien_tich": 132,
-      "gia": "8 tỷ",
-      "ghi_chu": "Diện tích rộng, khoảng 61 triệu/m²",
-      "anh": "sudico-ban-3pn-132.jpg",
-      "anh_minh_hoa": true
+      "pn": 2,
+      "wc": 1,
+      "dien_tich": 58,
+      "gia": "4,1 tỷ",
+      "ghi_chu": "Tòa CT1, sổ đỏ lâu dài, vào ở ngay",
+      "anh": "sudico-ban-2pn-58.jpg"
     },
     {
       "du_an": "sudico-my-dinh",
@@ -244,8 +241,7 @@
       "dien_tich": 126,
       "gia": "14 triệu/tháng",
       "ghi_chu": "Tòa CT5, nội thất đẹp",
-      "anh": "sudico-thue-3pn-126.jpg",
-      "anh_minh_hoa": true
+      "anh": "sudico-thue-3pn-126.jpg"
     },
     {
       "du_an": "sudico-my-dinh",
@@ -255,19 +251,17 @@
       "dien_tich": 115,
       "gia": "14 triệu/tháng",
       "ghi_chu": "Full đồ, có slot ô tô",
-      "anh": "sudico-thue-3pn-115.jpg",
-      "anh_minh_hoa": true
+      "anh": "sudico-thue-3pn-115.jpg"
     },
     {
       "du_an": "sudico-my-dinh",
       "loai": "thue",
-      "pn": 3,
-      "wc": 2,
-      "dien_tich": 105,
-      "gia": "14 triệu/tháng",
-      "ghi_chu": "Full đồ, vào ở ngay",
-      "anh": "sudico-thue-3pn-105.jpg",
-      "anh_minh_hoa": true
+      "pn": 2,
+      "wc": 1,
+      "dien_tich": 90,
+      "gia": "12 triệu/tháng",
+      "ghi_chu": "Tòa CT4, full nội thất",
+      "anh": "sudico-thue-2pn-90.jpg"
     }
   ]
 }

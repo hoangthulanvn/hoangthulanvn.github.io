@@ -378,7 +378,7 @@ def build_can():
 <section class="section"><div class="wrap">
   {can_block('ban', ban)}
   {can_block('thue', thue)}
-  <p class="can-note">Ảnh trên web là ảnh căn cùng số phòng ngủ để bạn hình dung (ảnh ghi “minh họa” là căn cùng loại ở dự án khác). Giá và tình trạng căn thay đổi nhanh, Hoàng Lan sẽ xác nhận lại khi bạn hỏi.</p>
+  <p class="can-note">Ảnh trên web là ảnh căn cùng loại phòng ngủ tại dự án để bạn hình dung. Giá và tình trạng căn thay đổi nhanh, Hoàng Lan sẽ xác nhận lại khi bạn hỏi.</p>
 </div></section>
 {lead_form()}"""
     page(CAN_URL, "Căn hộ đang bán, cho thuê giá tốt: " + TEN_DA, body, active="can",
