@@ -304,3 +304,28 @@ table.gia-tbl{width:100%;min-width:560px;border-collapse:collapse;font-size:.93r
 @media (max-width:1000px){.grid4{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:560px){.grid4{grid-template-columns:1fr}}
 .can-lh{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+/* thanh hotline, thanh tin cậy, thanh gọi trên điện thoại */
+.topbar{background:var(--pri-2);color:#dfe9e3;font-size:.85rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:7px;padding-bottom:7px}
+.topbar a{color:#fff}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+.trust div{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.trust b{display:block;font-family:var(--serif);font-size:1.6rem;color:var(--pri)}
+.trust span{color:var(--muted);font-size:.9rem}
+.mbar{display:none}
+.quote{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.quote blockquote{margin:0 0 14px;font-size:1.02rem;line-height:1.6}
+.quote figcaption b{display:block}.quote figcaption span{color:var(--muted);font-size:.88rem}
+.video{display:block;color:var(--ink)}.video h3{font-size:1.05rem;margin:10px 0 0}
+.video-img{position:relative;display:block;border-radius:var(--r);overflow:hidden;aspect-ratio:16/9;background:#000}
+.video-img img{width:100%;height:100%;object-fit:cover}
+.video-img i{position:absolute;inset:0;margin:auto;width:56px;height:56px;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;font-style:normal;display:grid;place-items:center;font-size:1.3rem}
+@media (max-width:760px){
+  .topbar span{display:none}.topbar .wrap{justify-content:center}
+  .trust{grid-template-columns:1fr 1fr}.trust b{font-size:1.3rem}
+  .float-zalo,.float-call{display:none}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;box-shadow:0 -4px 16px rgba(0,0,0,.12)}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:6px;padding:14px;font-weight:700;color:#fff;background:var(--pri)}
+  .mbar a+a{background:#0068ff}.mbar .ic{width:18px;height:18px}
+  body{padding-bottom:52px}
+}

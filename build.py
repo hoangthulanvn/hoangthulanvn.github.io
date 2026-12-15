@@ -104,6 +104,7 @@ def header(active=""):
         cls = ' class="active"' if key == active else ""
         return f'<a href="{href}"{cls}>{label}</a>'
     return f"""
+<div class="topbar"><div class="wrap"><span>Chuyên căn hộ Nam Từ Liêm – Cầu Giấy · Chứng chỉ hành nghề NA-3512</span><a href="tel:{SITE['zalo']}">Hotline/Zalo: <b>{e(SITE['dien_thoai'])}</b></a></div></div>
 <header class="site-header" id="top">
   <div class="wrap nav">
     <a class="logo" href="/" aria-label="{e(SITE['thuong_hieu'])} – Trang chủ">
@@ -121,7 +122,9 @@ def header(active=""):
         <a href="/ban-tin/">Bản tin chung cư sáng nay</a>
         <a href="/tien-ich/">Tất cả tiện ích</a></div></div>
       {a('/gia-chung-cu/', 'Giá chung cư', 'gia')}
-      {a('/can-ho-dang-ban-cho-thue/', 'Căn bán & thuê', 'can')}
+      <div class="dd"><button class="dd-btn{' active' if active=='can' else ''}">Căn bán & thuê</button><div class="dd-menu">
+        <a href="/can-ho-dang-ban-cho-thue/">Căn đang bán, cho thuê</a>
+        <a href="/ky-gui-can-ho/">Ký gửi căn hộ</a></div></div>
       {a('/review-du-an/', 'Review dự án', 'review')}
       {a('/lien-he/', 'Liên hệ', 'contact')}
       <a class="btn btn-sm" href="/#tu-van">Tư vấn miễn phí</a>
@@ -160,12 +163,14 @@ def footer():
     <div><h4>Liên hệ</h4><ul>
       <li>Hotline/Zalo: <a href="tel:{SITE['zalo']}">{e(SITE['dien_thoai'])}</a></li>
       <li>Email: <a href="mailto:{SITE['email']}">{e(SITE['email'])}</a></li>
+      <li><a href="/ky-gui-can-ho/">Ký gửi bán, cho thuê căn hộ</a></li>
       {socials_li()}</ul></div>
   </div>
   <div class="wrap copy">© {TODAY.year} {e(SITE['ten'])} · {e(SITE['ten_mien'])}</div>
 </footer>
 <a class="float-zalo" href="https://zalo.me/{SITE['zalo']}" target="_blank" rel="noopener" aria-label="Chat Zalo">Zalo</a>
-<a class="float-call" href="tel:{SITE['zalo']}" aria-label="Gọi điện">{icon('phone')}</a>"""
+<a class="float-call" href="tel:{SITE['zalo']}" aria-label="Gọi điện">{icon('phone')}</a>
+<div class="mbar"><a href="tel:{SITE['zalo']}">{icon('phone')} Gọi {e(SITE['dien_thoai'])}</a><a href="https://zalo.me/{SITE['zalo']}" target="_blank" rel="noopener">Nhắn Zalo</a></div>"""
 
 
 def page(path, title, body, desc=None, active="", image="og-image.jpg", noindex=False, extra_head=""):
@@ -599,6 +604,69 @@ def gia_home():
 </section>"""
 
 
+KHACH = json.load(open(os.path.join(SRC, "data/khach-hang.json"), encoding="utf-8"))["nhan_xet"]
+VIDEO = json.load(open(os.path.join(SRC, "data/video.json"), encoding="utf-8"))["video"]
+
+
+def khach_home():
+    if not KHACH:
+        return ""
+    items = "".join(f"""<figure class="quote"><blockquote>“{e(k['loi'])}”</blockquote><figcaption><b>{e(k['ten'])}</b><span>{e(k.get('mo_ta', ''))}</span></figcaption></figure>""" for k in KHACH)
+    return f"""<section class="section"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Khách hàng nói gì</span><h2>Những người đã làm việc cùng Hoàng Lan</h2></div></div>
+<div class="grid3">{items}</div></div></section>"""
+
+
+def video_home():
+    if not VIDEO:
+        return ""
+    items = "".join(f"""<a class="video" href="https://www.youtube.com/watch?v={e(v['youtube'])}" target="_blank" rel="noopener"><span class="video-img"><img src="https://i.ytimg.com/vi/{e(v['youtube'])}/hqdefault.jpg" alt="{e(v['tieu_de'])}" loading="lazy"><i>▶</i></span><h3>{e(v['tieu_de'])}</h3></a>""" for v in VIDEO[:3])
+    yt = f'<a class="link-arrow" href="{SITE["youtube"]}" target="_blank" rel="noopener">Xem kênh YouTube {icon("arrow")}</a>' if SITE.get("youtube") else ""
+    return f"""<section class="section alt"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Video review</span><h2>Đi xem căn hộ cùng Hoàng Lan</h2></div>{yt}</div>
+<div class="grid3">{items}</div></div></section>"""
+
+
+def build_ky_gui():
+    du_an = "".join(f"<option>{e(d['ten'])}</option>" for d in CAN["du_an"]) + "<option>Dự án khác</option>"
+    body = f"""
+<section class="page-head"><div class="wrap"><nav class="crumbs"><a href="/">Trang chủ</a> / Ký gửi căn hộ</nav>
+<span class="eyebrow">Dành cho chủ nhà</span><h1>Ký gửi bán, cho thuê căn hộ cùng Hoàng Lan</h1>
+<p class="lead-text">Bạn có căn hộ ở Nam Từ Liêm, Cầu Giấy muốn bán hoặc cho thuê? Gửi thông tin, Hoàng Lan định giá miễn phí và tìm khách thật cho bạn.</p></div></section>
+<section class="section"><div class="wrap lead-grid">
+  <div>
+    <h2>Hoàng Lan làm gì cho căn của bạn</h2>
+    <ul class="checks">
+      <li>{icon('check')} <span><b>Định giá miễn phí</b> dựa trên <a href="{GIA_URL}">bảng giá các dự án tháng này</a> và căn cùng loại đang chào</span></li>
+      <li>{icon('check')} <span><b>Chụp ảnh, quay video</b> căn hộ để đăng tin đẹp, đúng thực tế</span></li>
+      <li>{icon('check')} <span><b>Đăng trên website</b> mục căn bán, cho thuê và các kênh của Hoàng Lan</span></li>
+      <li>{icon('check')} <span><b>Lọc khách, dẫn xem nhà</b>, bạn không phải nghe điện thoại cả ngày</span></li>
+      <li>{icon('check')} <span><b>Hỗ trợ giấy tờ</b> từ đặt cọc đến công chứng, sang tên hoặc ký hợp đồng thuê</span></li>
+    </ul>
+    <p class="muted">Phí môi giới được thỏa thuận rõ ràng trước khi nhận ký gửi.</p>
+  </div>
+  <form class="form zalo-form" novalidate data-title="Ký gửi căn hộ">
+    <div class="seg" role="radiogroup" aria-label="Nhu cầu">
+      <label><input type="radio" name="Nhu cầu" value="Bán căn hộ" checked><span>Tôi muốn bán</span></label>
+      <label><input type="radio" name="Nhu cầu" value="Cho thuê căn hộ"><span>Tôi muốn cho thuê</span></label>
+    </div>
+    <div class="row2">
+      <label>Dự án<select name="Dự án">{du_an}</select></label>
+      <label>Số phòng ngủ<select name="Số phòng ngủ"><option>1PN</option><option>2PN</option><option selected>3PN</option><option>4PN</option><option>Duplex, penthouse</option></select></label>
+    </div>
+    <div class="row2">
+      <label>Diện tích (m²)<input name="Diện tích" inputmode="decimal" placeholder="Ví dụ: 104"></label>
+      <label>Giá mong muốn<input name="Giá mong muốn" placeholder="Ví dụ: 8,5 tỷ hoặc 18 triệu/tháng"></label>
+    </div>
+    <label>Họ và tên *<input name="Họ tên" required autocomplete="name"></label>
+    <label>Số điện thoại / Zalo *<input name="Điện thoại" required inputmode="tel" autocomplete="tel"></label>
+    <label>Ghi chú<textarea name="Ghi chú" rows="3" placeholder="Tầng, hướng, nội thất, tình trạng sổ…"></textarea></label>
+    <button class="btn btn-block" type="submit">Gửi thông tin ký gửi</button>
+    <p class="form-msg" role="status"></p>
+  </form>
+</div></section>"""
+    page("/ky-gui-can-ho/", "Ký gửi bán, cho thuê căn hộ Nam Từ Liêm, Cầu Giấy", body, active="can",
+         desc="Ký gửi căn hộ chung cư Nam Từ Liêm, Cầu Giấy với Hoàng Lan: định giá miễn phí, chụp ảnh, đăng tin, dẫn khách xem và hỗ trợ giấy tờ.")
+
+
 def tools_cards():
     t = [("/tien-ich/tinh-lai-vay/", "calc", "Tính lãi vay mua nhà", "Số tiền trả hàng tháng theo dư nợ giảm dần hoặc trả góp đều, có lãi ưu đãi và thả nổi."),
          ("/tien-ich/thue-phi-sang-ten/", "doc", "Ước tính thuế phí sang tên", "Thuế TNCN 2%, lệ phí trước bạ 0,5%, phí công chứng — biết trước tổng chi phí."),
@@ -613,7 +681,8 @@ def build_home():
     popular = sorted([p for p in POSTS if p["doc_nhieu"]], key=lambda p: p["doc_nhieu"])[:5]
     pop_html = "".join(f'<li><span class="num">{i}</span><div><a href="{p["url"]}">{e(p["tieu_de"])}</a>{meta_line(p)}</div></li>' for i, p in enumerate(popular, 1))
     chips = '<button class="chip active" data-filter="all">Tất cả</button>' + "".join(f'<button class="chip" data-filter="{c["slug"]}">{e(c["ten"])}</button>' for c in CATS)
-    latest = "".join(card(p) for p in POSTS[:9])
+    latest = "".join(card(p) for p in POSTS[:6])
+    trust = "".join(f"<div><b>{e(k)}</b><span>{e(v)}</span></div>" for k, v in SITE.get("tin_cay", []))
     reviews = [p for p in POSTS if p["chuyen_muc"] == REVIEW][:3]
     rv_home = f"""<section class="section"><div class="wrap">
     <div class="sec-head"><div><span class="eyebrow">Review dự án</span><h2>Đi xem thực tế, nhận xét thẳng thắn</h2></div>
@@ -635,9 +704,10 @@ def build_home():
     </div>
     <div class="hero-img"><img src="/assets/img/lan%201.jpg" alt="Hoàng Lan – môi giới căn hộ chung cư Nam Từ Liêm, Cầu Giấy" style="object-position:50% 69%" fetchpriority="high"></div>
   </div>
+  <div class="wrap trust">{trust}</div>
   <div class="wrap paths">
     <a class="path" href="/chuyen-muc/kinh-nghiem-mua/"><span class="tool-ic">{icon('key')}</span><div><h3>Tôi đang tìm mua căn hộ</h3><p>Chọn căn, kiểm tra pháp lý, đặt cọc an toàn, vay ngân hàng.</p></div>{icon('arrow')}</a>
-    <a class="path" href="/chuyen-muc/kinh-nghiem-ban/"><span class="tool-ic">{icon('home')}</span><div><h3>Tôi muốn bán / cho thuê căn hộ</h3><p>Định giá, chuẩn bị nhà, chụp ảnh và đăng tin hiệu quả.</p></div>{icon('arrow')}</a>
+    <a class="path" href="/ky-gui-can-ho/"><span class="tool-ic">{icon('home')}</span><div><h3>Tôi muốn bán / cho thuê căn hộ</h3><p>Ký gửi căn hộ, Hoàng Lan định giá và tìm khách giúp bạn.</p></div>{icon('arrow')}</a>
   </div>
 </section>
 
@@ -645,25 +715,20 @@ def build_home():
 
 {gia_home()}
 
-<section class="section">
-  <div class="wrap feat-grid">
-    <div><span class="eyebrow">Bài nổi bật</span>{card(featured, big=True)}</div>
-    <aside class="popular"><span class="eyebrow">Đọc nhiều</span><ol>{pop_html}</ol></aside>
-  </div>
-</section>
+{rv_home}
+
+{video_home()}
 
 <section class="section alt" id="bai-moi">
   <div class="wrap">
-    <div class="sec-head"><div><span class="eyebrow">Bài mới theo chủ đề</span><h2>Kiến thức bạn cần, đúng lúc bạn cần</h2></div></div>
+    <div class="sec-head"><div><span class="eyebrow">Kiến thức mua bán</span><h2>Kiến thức bạn cần, đúng lúc bạn cần</h2></div>
+    <a class="link-arrow" href="/bai-viet/">Xem tất cả bài viết {icon('arrow')}</a></div>
     <div class="chips">{chips}</div>
     <div class="grid3 filterable">{latest}</div>
-    <div class="center"><a class="btn btn-ghost" href="/bai-viet/">Xem tất cả bài viết</a></div>
   </div>
 </section>
 
-{rv_home}
-
-{gallery()}
+{khach_home()}
 
 <section class="section">
   <div class="wrap">
@@ -776,6 +841,7 @@ def build_static():
     <p>Bạn đang tìm mua, bán hay thuê căn hộ ở Nam Từ Liêm, Cầu Giấy? Cứ nhắn cho mình, kể cả khi bạn mới chỉ đang tìm hiểu.</p>
     {('<p>Bạn cũng có thể theo dõi mình trên ' + socials_links(', ') + '.</p>') if socials_links(', ') else ''}
   </div></div></section>
+{gallery()}
 {lead_form()}"""
     page("/gioi-thieu/", "Giới thiệu", about, active="about")
 
@@ -906,7 +972,7 @@ def build_news():
 # ---------------------------------------------------------------- SEO
 def build_seo():
     urls = ["/", "/gioi-thieu/", "/bai-viet/", "/tien-ich/", "/tien-ich/tinh-lai-vay/", "/tien-ich/thue-phi-sang-ten/",
-            "/tien-ich/huong-nha-theo-tuoi/", "/lien-he/", "/can-ho-dang-ban-cho-thue/", "/gia-chung-cu/"] + [gia_url(d) for d in GIA["du_an"]] + [cat_url(c["slug"]) for c in CATS] + [p["url"] for p in POSTS]
+            "/tien-ich/huong-nha-theo-tuoi/", "/lien-he/", "/can-ho-dang-ban-cho-thue/", "/ky-gui-can-ho/", "/gia-chung-cu/"] + [gia_url(d) for d in GIA["du_an"]] + [cat_url(c["slug"]) for c in CATS] + [p["url"] for p in POSTS]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
         "".join(f"  <url><loc>{SITE['url']}{x}</loc></url>\n" for x in urls) + "</urlset>\n"
     write("/sitemap.xml", xml)
@@ -919,7 +985,7 @@ def main():
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
     shutil.copytree(os.path.join(SRC, "assets"), os.path.join(OUT, "assets"))
-    build_home(); build_can(); build_gia(); build_posts(); build_listing(); build_static(); build_news(); build_seo()
+    build_home(); build_can(); build_gia(); build_ky_gui(); build_posts(); build_listing(); build_static(); build_news(); build_seo()
     n = sum(len(f) for _, _, f in os.walk(OUT))
     print(f"Đã build {len(POSTS)} bài viết, tổng {n} file vào {OUT}")
 

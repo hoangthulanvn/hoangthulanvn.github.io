@@ -58,6 +58,29 @@
     msg.innerHTML = 'Đã chép sẵn lời nhắn của bạn. <a href="https://zalo.me/' + window.SITE.zalo + '" target="_blank" rel="noopener"><b>Bấm vào đây để mở Zalo</b></a> và dán gửi cho Hoàng Lan nhé!';
   }));
 
+  // Form ký gửi (gửi qua form_endpoint nếu có, không thì chép lời nhắn và mở Zalo)
+  $$('form.zalo-form').forEach(form => form.addEventListener('submit', async ev => {
+    ev.preventDefault();
+    const msg = $('.form-msg', form);
+    const data = Object.fromEntries(new FormData(form).entries());
+    if (!(data['Họ tên'] || '').trim() || (data['Điện thoại'] || '').replace(/\D/g, '').length < 9) {
+      msg.className = 'form-msg err'; msg.textContent = 'Bạn vui lòng nhập họ tên và số điện thoại hợp lệ.'; return;
+    }
+    data.trang = location.pathname;
+    const ep = (window.SITE || {}).form_endpoint;
+    if (ep) {
+      try {
+        const r = await fetch(ep, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
+        if (!r.ok) throw 0;
+        form.reset(); msg.className = 'form-msg ok'; msg.textContent = 'Cảm ơn bạn! Hoàng Lan sẽ gọi lại trong ngày làm việc.'; return;
+      } catch (e) { /* chuyển sang Zalo */ }
+    }
+    const text = 'Chào Hoàng Lan, ' + (form.dataset.title || '') + ': ' + Object.entries(data).filter(([k, v]) => v && k !== 'trang').map(([k, v]) => k + ': ' + v).join('. ');
+    try { await navigator.clipboard.writeText(text); } catch (e) {}
+    msg.className = 'form-msg ok';
+    msg.innerHTML = 'Đã chép sẵn lời nhắn của bạn. <a href="https://zalo.me/' + window.SITE.zalo + '" target="_blank" rel="noopener"><b>Bấm vào đây để mở Zalo</b></a> và dán gửi cho Hoàng Lan nhé!';
+  }));
+
   // ---------- Tính lãi vay
   const loan = $('#calc-loan');
   if (loan) {

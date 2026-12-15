@@ -43,3 +43,9 @@ Cần Python: `pip install markdown` → `python build.py` → mở thư mục `
 - Số liệu nằm trong `src/data/gia-chung-cu.json`. Mỗi dự án có danh sách `ban` (tin bán) và `thue` (tin thuê), mỗi dòng là `[diện tích m², số phòng ngủ, giá]` — giá bán tính bằng tỷ, giá thuê tính bằng triệu/tháng.
 - Đầu mỗi tháng: sửa `thang`, `cap_nhat`, `lan_sau`, thay các dòng giá mới và sửa đoạn `nhan_xet` của từng dự án. Web tự tính giá trung vị, đơn giá, bảng theo ngân sách và lợi suất cho thuê.
 - Thêm dự án mới: copy một khối dự án, đổi `slug`, `ten`, `dia_chi`… là có trang `/gia-chung-cu/<slug>/`.
+
+## Thanh tin cậy, nhận xét khách hàng, video
+- `src/data/site.json` → `tin_cay`: 4 ô số liệu dưới đầu trang chủ, mỗi ô là `["con số", "mô tả"]`.
+- `src/data/khach-hang.json`: thêm nhận xét khách (ten, mo_ta, loi). Có ít nhất 1 nhận xét thì trang chủ hiện mục "Khách hàng nói gì".
+- `src/data/video.json`: thêm video YouTube (tieu_de, youtube = mã video). Có video thì trang chủ hiện mục "Video review". Điền link kênh vào `youtube` trong site.json để hiện nút "Xem kênh YouTube".
+- Trang ký gửi: `/ky-gui-can-ho/`.
