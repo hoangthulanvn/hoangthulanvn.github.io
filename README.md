@@ -49,3 +49,9 @@ Cần Python: `pip install markdown` → `python build.py` → mở thư mục `
 - `src/data/khach-hang.json`: thêm nhận xét khách (ten, mo_ta, loi). Có ít nhất 1 nhận xét thì trang chủ hiện mục "Khách hàng nói gì".
 - `src/data/video.json`: thêm video YouTube (tieu_de, youtube = mã video). Có video thì trang chủ hiện mục "Video review". Điền link kênh vào `youtube` trong site.json để hiện nút "Xem kênh YouTube".
 - Trang ký gửi: `/ky-gui-can-ho/`.
+
+## Google Search Console và Google Business
+
+- Mã xác minh Search Console (cách "Thẻ HTML"): dán phần `content="..."` vào `google_site_verification` trong `src/data/site.json`. Web tự chèn thẻ vào mọi trang.
+- Sau khi hồ sơ Google Business được duyệt, dán đường link chia sẻ Google Maps của hồ sơ vào `google_maps` để Google nối web với hồ sơ.
+- Sơ đồ trang để khai báo: `https://hoangthulan.vn/sitemap.xml`.

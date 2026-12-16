@@ -191,6 +191,7 @@ def page(path, title, body, desc=None, active="", image="og-image.jpg", noindex=
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:image" content="{SITE['url']}/assets/img/{image}">
 <meta property="og:url" content="{canonical}">
+{f'<meta name="google-site-verification" content="{e(SITE["google_site_verification"])}">' if SITE.get("google_site_verification") else ''}
 <meta name="theme-color" content="#0B5D3B">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -739,7 +740,7 @@ def build_home():
 
 {lead_form()}
 {author_box()}"""
-    social = [SITE[k] for k in ("facebook", "youtube", "tiktok") if SITE.get(k)]
+    social = [SITE[k] for k in ("facebook", "youtube", "tiktok", "google_maps") if SITE.get(k)]
     agent = {"@context": "https://schema.org", "@type": "RealEstateAgent", "name": SITE["ten"],
              "url": SITE["url"] + "/", "telephone": "+84" + SITE["zalo"].lstrip("0"), "email": SITE["email"],
              "image": f"{SITE['url']}/assets/img/tac-gia.jpg", "description": SITE["mo_ta"],
