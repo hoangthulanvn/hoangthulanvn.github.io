@@ -980,6 +980,9 @@ def build_seo():
     write("/robots.txt", f"User-agent: *\nDisallow: /ban-tin/y-tuong/\nSitemap: {SITE['url']}/sitemap.xml\n")
     write("/CNAME", SITE["ten_mien"] + "\n")
     write("/.nojekyll", "")
+    # File xác minh Google Search Console (googleXXXX.html) chị Lan tải lên thư mục gốc repo
+    for f in glob.glob(os.path.join(ROOT, "google*.html")):
+        shutil.copy(f, os.path.join(OUT, os.path.basename(f)))
 
 
 def main():
