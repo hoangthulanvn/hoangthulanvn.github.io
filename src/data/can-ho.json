@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "15/12/2026",
+  "cap_nhat": "18/12/2026",
   "du_an": [
     {
       "slug": "the-zei",
@@ -20,6 +20,11 @@
       "slug": "sudico-my-dinh",
       "ten": "Sudico Mỹ Đình",
       "dia_chi": "KĐT Mỹ Đình Sông Đà, Phạm Hùng, Nam Từ Liêm"
+    },
+    {
+      "slug": "iris-garden",
+      "ten": "Iris Garden",
+      "dia_chi": "30 Trần Hữu Dực, Nam Từ Liêm"
     }
   ],
   "can": [
@@ -262,6 +267,76 @@
       "gia": "12 triệu/tháng",
       "ghi_chu": "Tòa CT4, full nội thất",
       "anh": "sudico-thue-2pn-90.jpg"
+    },
+    {
+      "du_an": "iris-garden",
+      "loai": "ban",
+      "pn": 3,
+      "wc": 2,
+      "dien_tich": 104,
+      "gia": "6,8 tỷ",
+      "ghi_chu": "Tòa CT4, tầng trung, full nội thất, sẵn sổ đỏ, gần trường học",
+      "anh": "iris-ban-3pn-104.jpg"
+    },
+    {
+      "du_an": "iris-garden",
+      "loai": "ban",
+      "pn": 3,
+      "wc": 2,
+      "dien_tich": 135,
+      "gia": "7,3 tỷ",
+      "ghi_chu": "Chính chủ, có thể sửa thành 4 ngủ, view sân vận động Mỹ Đình",
+      "anh": "iris-ban-3pn-135.jpg"
+    },
+    {
+      "du_an": "iris-garden",
+      "loai": "ban",
+      "pn": 2,
+      "wc": 2,
+      "dien_tich": 65,
+      "gia": "4 tỷ",
+      "ghi_chu": "Chính chủ, giá tốt trong các căn 2 ngủ của dự án",
+      "anh": "iris-ban-2pn-65.jpg"
+    },
+    {
+      "du_an": "iris-garden",
+      "loai": "thue",
+      "pn": 3,
+      "wc": 2,
+      "dien_tich": 132,
+      "gia": "21 triệu/tháng",
+      "ghi_chu": "Tòa CT2, tầng cao, full nội thất, ban công Đông Nam – Đông Bắc, đang trống",
+      "anh": "iris-thue-3pn-132.jpg"
+    },
+    {
+      "du_an": "iris-garden",
+      "loai": "thue",
+      "pn": 2,
+      "wc": 2,
+      "dien_tich": 66,
+      "gia": "12 triệu/tháng",
+      "ghi_chu": "Tòa CT3, full nội thất, ban công Đông Bắc, vào ở ngay",
+      "anh": "iris-thue-2pn-66-ct3.jpg"
+    },
+    {
+      "du_an": "iris-garden",
+      "loai": "thue",
+      "pn": 2,
+      "wc": 2,
+      "dien_tich": 66,
+      "gia": "13 triệu/tháng",
+      "ghi_chu": "Tòa CT4, full nội thất, ban công Tây Nam, vào ở từ 26/12",
+      "anh": "iris-thue-2pn-66-ct4.jpg"
+    },
+    {
+      "du_an": "iris-garden",
+      "loai": "thue",
+      "pn": 2,
+      "wc": 2,
+      "dien_tich": 62,
+      "gia": "13,5 triệu/tháng",
+      "ghi_chu": "Tòa CT4, tầng cao, full nội thất, ban công Đông Bắc",
+      "anh": "iris-thue-2pn-62.jpg"
     }
   ]
 }

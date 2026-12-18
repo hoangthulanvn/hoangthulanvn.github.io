@@ -76,7 +76,7 @@ Mình tổng hợp 17 tin rao bán và 14 tin cho thuê trong tháng:
 | 3PN 97–132 m² | phổ biến 6 – 7,5 tỷ | khoảng 58–71 tr/m² | 13,5 – 16 tr |
 | 4PN 132–187 m² | 8,7 – 11 tỷ | khoảng 59–66 tr/m² | khoảng 16 tr |
 
-Đơn giá trung vị khoảng **66 triệu/m²**, thấp nhất trong 4 dự án mình đang theo dõi giá (so với khoảng 82 triệu/m² ở The Zei và hơn 100 triệu/m² ở Mipec Rubik 360). Chi tiết theo từng loại căn xem ở [bảng giá Sudico tháng này](/gia-chung-cu/sudico-my-dinh/).
+Đơn giá trung vị khoảng **66 triệu/m²**, thuộc nhóm thấp nhất trong 5 dự án mình đang theo dõi giá, ngang [Iris Garden](/review-du-an/review-iris-garden-tran-huu-duc/) (khoảng 65 triệu/m²), so với khoảng 82 triệu/m² ở The Zei và hơn 100 triệu/m² ở Mipec Rubik 360. Chi tiết theo từng loại căn xem ở [bảng giá Sudico tháng này](/gia-chung-cu/sudico-my-dinh/).
 
 ## Ưu điểm
 

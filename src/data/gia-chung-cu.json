@@ -1,8 +1,8 @@
 {
   "thang": "12/2026",
-  "cap_nhat": "15/12/2026",
+  "cap_nhat": "18/12/2026",
   "lan_sau": "đầu tháng 01/2027",
-  "nguon": "Tin rao bán, cho thuê công khai trên batdongsan.com.vn, muaban.net, bds68.com.vn, housenow.com.vn và các căn chủ nhà gửi Hoàng Lan, lấy trong tháng 12/2026. Riêng giá thuê The Zei có thêm tin đăng từ cuối tháng 9/2026.",
+  "nguon": "Tin rao bán, cho thuê công khai trên batdongsan.com.vn, muaban.net, bds68.com.vn, housenow.com.vn và các căn chủ nhà gửi Hoàng Lan, lấy trong tháng 12/2026. Giá thuê Iris Garden lấy từ bảng hàng cho thuê của Hoàng Lan. Riêng giá thuê The Zei có thêm tin đăng từ cuối tháng 9/2026.",
   "ghi_chu_cach_lay": "Chỉ tính căn hộ thường từ 2 đến 4 phòng ngủ. Không tính biệt thự, shophouse, duplex, penthouse và tin ghi giá thỏa thuận. Một căn có thể được nhiều người cùng đăng, nên số tin không phải số căn.",
   "du_an": [
     {
@@ -639,7 +639,7 @@
       "dia_chi": "Khu đô thị Mỹ Đình Sông Đà – Sudico, Phạm Hùng – Trần Văn Lai, Nam Từ Liêm",
       "can_ho_slug": "sudico-my-dinh",
       "review": "/review-du-an/review-sudico-my-dinh-song-da/",
-      "nhan_xet": "Sudico là khu chung cư đã ở lâu năm nên đơn giá thấp nhất trong 4 dự án, phần lớn căn 3 phòng ngủ 97–110 m² chào khoảng 5,9–7,5 tỷ, tức khoảng 60–70 triệu/m². Căn 2 phòng ngủ nhỏ 57–58 m² chào từ 4,1 tỷ, hợp với người mua lần đầu. Giá thuê căn 3 ngủ chỉ khoảng 14–16 triệu, nên đây là lựa chọn rộng rãi, giá mềm cho gia đình muốn ở Mỹ Đình.",
+      "nhan_xet": "Sudico là khu chung cư đã ở lâu năm nên đơn giá thuộc nhóm thấp nhất trong các dự án mình theo dõi, ngang Iris Garden, phần lớn căn 3 phòng ngủ 97–110 m² chào khoảng 5,9–7,5 tỷ, tức khoảng 60–70 triệu/m². Căn 2 phòng ngủ nhỏ 57–58 m² chào từ 4,1 tỷ, hợp với người mua lần đầu. Giá thuê căn 3 ngủ chỉ khoảng 14–16 triệu, nên đây là lựa chọn rộng rãi, giá mềm cho gia đình muốn ở Mỹ Đình.",
       "ngoai_bang": "",
       "ban": [
         [
@@ -798,6 +798,105 @@
           217,
           3,
           25
+        ]
+      ]
+    },
+    {
+      "slug": "iris-garden",
+      "ten": "Iris Garden",
+      "quan": "Nam Từ Liêm",
+      "dia_chi": "30 Trần Hữu Dực (đường K2 cũ), phường Từ Liêm, Hà Nội",
+      "can_ho_slug": "iris-garden",
+      "review": "/review-du-an/review-iris-garden-tran-huu-duc/",
+      "nhan_xet": "Iris Garden có đơn giá mềm so với chung cư mới quanh Mỹ Đình, khoảng 52–73 triệu/m². Căn 2 phòng ngủ 60–65 m² chào phổ biến 4–4,5 tỷ, hợp với vợ chồng trẻ và người mua lần đầu. Căn 3 phòng ngủ lớn 135 m² chỉ khoảng 7–8 tỷ, đơn giá thấp nhất dự án, rất đáng xem với gia đình đông người. Giá thuê căn 2 ngủ full đồ khoảng 12–13,5 triệu, căn 3 ngủ 132 m² khoảng 21 triệu mỗi tháng.",
+      "ngoai_bang": "Ngoài bảng: căn duplex penthouse khoảng 190 m² đang chào khoảng 15 tỷ.",
+      "ban": [
+        [
+          135.8,
+          3,
+          7.88
+        ],
+        [
+          135,
+          3,
+          8.0
+        ],
+        [
+          62,
+          2,
+          4.1
+        ],
+        [
+          104,
+          3,
+          6.8
+        ],
+        [
+          61,
+          2,
+          4.25
+        ],
+        [
+          135,
+          3,
+          7.3
+        ],
+        [
+          65,
+          2,
+          4.0
+        ],
+        [
+          61.5,
+          2,
+          4.5
+        ],
+        [
+          135.8,
+          3,
+          7.8
+        ],
+        [
+          61.7,
+          2,
+          4.1
+        ],
+        [
+          60.7,
+          2,
+          4.0
+        ],
+        [
+          135,
+          3,
+          7.7
+        ],
+        [
+          61,
+          2,
+          4.3
+        ]
+      ],
+      "thue": [
+        [
+          131.8,
+          3,
+          21
+        ],
+        [
+          66,
+          2,
+          12
+        ],
+        [
+          62,
+          2,
+          13.5
+        ],
+        [
+          66,
+          2,
+          13
         ]
       ]
     }

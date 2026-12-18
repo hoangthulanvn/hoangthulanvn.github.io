@@ -69,7 +69,7 @@ Mình tổng hợp 22 tin rao bán và 17 tin cho thuê trong tháng:
 | 3PN 92–110 m² | phổ biến 8,8 – 10,9 tỷ | khoảng 85–105 tr/m² | 23 – 27 tr |
 | 3PN 131–142 m² | 12 – 13 tỷ | khoảng 85–99 tr/m² | 23 – 28 tr |
 
-Đơn giá trung vị khoảng **94 triệu/m²**, cao hơn The Zei (khoảng 82 triệu/m²) và Sudico (khoảng 66 triệu/m²), thấp hơn Mipec Rubik 360 (hơn 100 triệu/m²). Bù lại, **giá thuê căn 3PN quanh 23–25 triệu/tháng**, cao nhất trong 4 dự án mình đang theo dõi, nên tỷ suất cho thuê căn 3PN khoảng **2,9%/năm**. Chi tiết xem ở [bảng giá The Nine tháng này](/gia-chung-cu/the-nine/).
+Đơn giá trung vị khoảng **94 triệu/m²**, cao hơn The Zei (khoảng 82 triệu/m²) và Sudico (khoảng 66 triệu/m²), thấp hơn Mipec Rubik 360 (hơn 100 triệu/m²). Bù lại, **giá thuê căn 3PN quanh 23–25 triệu/tháng**, cao nhất trong 5 dự án mình đang theo dõi, nên tỷ suất cho thuê căn 3PN khoảng **2,9%/năm**. Chi tiết xem ở [bảng giá The Nine tháng này](/gia-chung-cu/the-nine/).
 
 Một điểm cần lưu ý: có căn 103 m² chào 9,2 tỷ, nhưng cũng có căn cùng diện tích chào 11–12,9 tỷ. Mức chênh này thường đến từ tầng, hướng, view và nội thất, nhưng cũng có phần là giá "thả thử". Đừng lấy giá cao nhất làm mốc để trả giá.
 

@@ -368,7 +368,7 @@ def can_home():
     <div class="sec-head"><div><span class="eyebrow">Cập nhật {CAN['cap_nhat']}</span><h2>Căn đang bán, cho thuê giá tốt</h2>
     <p class="muted">{e(TEN_DA)}. Giá chủ nhà gửi, có thể thương lượng.</p></div>
     <a class="link-arrow" href="{CAN_URL}">Xem cả {len(CAN['can'])} căn {icon('arrow')}</a></div>
-    <div class="{'grid4' if len(DU_AN) == 4 else 'grid3'}">{''.join(can_card(c) for c in chon)}</div>
+    <div class="{ {4: 'grid4', 5: 'grid5'}.get(len(DU_AN), 'grid3') }">{''.join(can_card(c) for c in chon)}</div>
   </div>
 </section>"""
 
