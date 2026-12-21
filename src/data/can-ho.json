@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "18/12/2026",
+  "cap_nhat": "21/12/2026",
   "du_an": [
     {
       "slug": "the-zei",
@@ -273,10 +273,20 @@
       "loai": "ban",
       "pn": 3,
       "wc": 2,
-      "dien_tich": 104,
-      "gia": "6,8 tỷ",
-      "ghi_chu": "Tòa CT4, tầng trung, full nội thất, sẵn sổ đỏ, gần trường học",
-      "anh": "iris-ban-3pn-104.jpg"
+      "dien_tich": 135,
+      "gia": "8,4 tỷ",
+      "ghi_chu": "Full nội thất, sổ đỏ, chủ thiện chí",
+      "anh": "iris-ban-3pn-135-full.jpg"
+    },
+    {
+      "du_an": "iris-garden",
+      "loai": "ban",
+      "pn": 3,
+      "wc": 2,
+      "dien_tich": "135,8",
+      "gia": "8,5 tỷ",
+      "ghi_chu": "Nhà đang trống, sổ đỏ, xem nhà dễ",
+      "anh": "iris-ban-3pn-136-trong.jpg"
     },
     {
       "du_an": "iris-garden",
@@ -284,19 +294,29 @@
       "pn": 3,
       "wc": 2,
       "dien_tich": 135,
-      "gia": "7,3 tỷ",
-      "ghi_chu": "Chính chủ, có thể sửa thành 4 ngủ, view sân vận động Mỹ Đình",
-      "anh": "iris-ban-3pn-135.jpg"
+      "gia": "8,5 tỷ",
+      "ghi_chu": "Đang cho thuê 20,5 triệu/tháng, hợp mua đầu tư",
+      "anh": "iris-ban-3pn-135-dang-thue.jpg"
     },
     {
       "du_an": "iris-garden",
       "loai": "ban",
       "pn": 2,
       "wc": 2,
-      "dien_tich": 65,
+      "dien_tich": "60,7",
       "gia": "4 tỷ",
-      "ghi_chu": "Chính chủ, giá tốt trong các căn 2 ngủ của dự án",
-      "anh": "iris-ban-2pn-65.jpg"
+      "ghi_chu": "Nội thất chủ đầu tư, đang cho thuê",
+      "anh": "iris-ban-2pn-61.jpg"
+    },
+    {
+      "du_an": "iris-garden",
+      "loai": "ban",
+      "pn": 2,
+      "wc": 2,
+      "dien_tich": 135,
+      "gia": "9 tỷ",
+      "ghi_chu": "Căn lớn đã sửa thiết kế thành 2 ngủ, full đồ, có slot ô tô",
+      "anh": "iris-ban-2pn-135.jpg"
     },
     {
       "du_an": "iris-garden",
