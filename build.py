@@ -120,6 +120,7 @@ def header(active=""):
         <a href="/tien-ich/thue-phi-sang-ten/">Ước tính thuế phí sang tên</a>
         <a href="/tien-ich/huong-nha-theo-tuoi/">Xem hướng nhà theo tuổi</a>
         <a href="/ban-tin/">Bản tin chung cư sáng nay</a>
+        <a href="/cam-nang-mua-chung-cu/">Cẩm nang mua lần đầu (PDF)</a>
         <a href="/tien-ich/">Tất cả tiện ích</a></div></div>
       {a('/gia-chung-cu/', 'Giá chung cư', 'gia')}
       <div class="dd"><button class="dd-btn{' active' if active=='can' else ''}">Căn bán & thuê</button><div class="dd-menu">
@@ -159,7 +160,8 @@ def footer():
       <li><a href="/tien-ich/thue-phi-sang-ten/">Thuế phí sang tên</a></li>
       <li><a href="/tien-ich/huong-nha-theo-tuoi/">Hướng nhà theo tuổi</a></li>
       <li><a href="/ban-tin/">Bản tin sáng nay</a></li>
-      <li><a href="/gia-chung-cu/">Giá chung cư tháng này</a></li></ul></div>
+      <li><a href="/gia-chung-cu/">Giá chung cư tháng này</a></li>
+      <li><a href="/cam-nang-mua-chung-cu/">Cẩm nang mua lần đầu (PDF)</a></li></ul></div>
     <div><h4>Liên hệ</h4><ul>
       <li>Hotline/Zalo: <a href="tel:{SITE['zalo']}">{e(SITE['dien_thoai'])}</a></li>
       <li>Email: <a href="mailto:{SITE['email']}">{e(SITE['email'])}</a></li>
@@ -668,6 +670,49 @@ def build_ky_gui():
          desc="Ký gửi căn hộ chung cư Nam Từ Liêm, Cầu Giấy với Hoàng Lan: định giá miễn phí, chụp ảnh, đăng tin, dẫn khách xem và hỗ trợ giấy tờ.")
 
 
+CAM_NANG_URL = "/cam-nang-mua-chung-cu/"
+CAM_NANG_PDF = "/assets/files/cam-nang-mua-chung-cu-lan-dau-hoang-lan.pdf"
+
+
+def cam_nang_box(small=False):
+    """Khối mời tải cẩm nang PDF (trang chủ, cuối bài viết)."""
+    return f"""<div class="cn-box{' small' if small else ''}"><img src="/assets/img/cam-nang-bia.jpg" alt="Bìa cẩm nang mua chung cư lần đầu" loading="lazy">
+<div><span class="eyebrow">Tài liệu miễn phí</span><h3>Cẩm nang mua chung cư lần đầu (PDF, 9 trang)</h3>
+<p>Lộ trình 6 bước, bảng giá tham khảo tháng {GIA['thang']} và các checklist in ra mang theo khi đi xem nhà, kiểm tra pháp lý, đặt cọc.</p>
+<a class="btn" href="{CAM_NANG_URL}">Nhận cẩm nang miễn phí</a></div></div>"""
+
+
+def build_cam_nang():
+    body = f"""
+<section class="page-head"><div class="wrap"><nav class="crumbs"><a href="/">Trang chủ</a> / Cẩm nang mua chung cư</nav>
+<span class="eyebrow">Tài liệu miễn phí</span><h1>Cẩm nang mua chung cư lần đầu</h1>
+<p class="lead-text">File PDF 9 trang Hoàng Lan soạn cho người mua căn hộ đầu tiên ở Nam Từ Liêm, Cầu Giấy. Để lại tên và số Zalo để tải về.</p></div></section>
+<section class="section"><div class="wrap lead-grid">
+  <div>
+    <img class="cn-cover" src="/assets/img/cam-nang-bia.jpg" alt="Bìa cẩm nang mua chung cư lần đầu">
+    <h2>Trong cẩm nang có gì</h2>
+    <ul class="checks">
+      <li>{icon('check')} <span><b>Lộ trình 6 bước</b> từ tính tiền, chọn căn, xem nhà, pháp lý đến đặt cọc, sang tên</span></li>
+      <li>{icon('check')} <span><b>Bảng tự tính ngân sách</b> và bảng vay bao nhiêu là vừa sức</span></li>
+      <li>{icon('check')} <span><b>Bảng giá tham khảo tháng {GIA['thang']}</b> của {len(GIA['du_an'])} dự án Hoàng Lan theo dõi</span></li>
+      <li>{icon('check')} <span><b>Checklist in ra mang theo</b> khi đi xem nhà và kiểm tra pháp lý</span></li>
+      <li>{icon('check')} <span><b>8 sai lầm</b> người mua lần đầu hay gặp</span></li>
+    </ul>
+  </div>
+  <form class="form zalo-form" novalidate data-title="Nhận cẩm nang mua chung cư lần đầu" data-download="{CAM_NANG_PDF}">
+    <h3>Nhận cẩm nang miễn phí</h3>
+    <label>Họ và tên *<input name="Họ tên" required autocomplete="name"></label>
+    <label>Số điện thoại / Zalo *<input name="Điện thoại" required inputmode="tel" autocomplete="tel"></label>
+    <label>Bạn đang tìm căn khoảng bao nhiêu?<select name="Ngân sách"><option value="">Chưa rõ</option><option>Dưới 5 tỷ</option><option>5 – 7 tỷ</option><option>7 – 9 tỷ</option><option>9 – 11 tỷ</option><option>Từ 11 tỷ</option></select></label>
+    <button class="btn btn-block" type="submit">Tải cẩm nang (PDF)</button>
+    <p class="form-msg" role="status"></p>
+    <p class="muted small">Hoàng Lan chỉ dùng số điện thoại để gửi tài liệu và tư vấn khi bạn cần, không chia sẻ cho bên khác.</p>
+  </form>
+</div></section>"""
+    page(CAM_NANG_URL, "Cẩm nang mua chung cư lần đầu (PDF miễn phí)", body, active="tool",
+         desc="Tải miễn phí cẩm nang mua chung cư lần đầu của Hoàng Lan: lộ trình 6 bước, bảng giá tham khảo Nam Từ Liêm, Cầu Giấy và checklist xem nhà, pháp lý, đặt cọc.")
+
+
 def tools_cards():
     t = [("/tien-ich/tinh-lai-vay/", "calc", "Tính lãi vay mua nhà", "Số tiền trả hàng tháng theo dư nợ giảm dần hoặc trả góp đều, có lãi ưu đãi và thả nổi."),
          ("/tien-ich/thue-phi-sang-ten/", "doc", "Ước tính thuế phí sang tên", "Thuế TNCN 2%, lệ phí trước bạ 0,5%, phí công chứng — biết trước tổng chi phí."),
@@ -731,6 +776,8 @@ def build_home():
 
 {khach_home()}
 
+<section class="section alt"><div class="wrap">{cam_nang_box()}</div></section>
+
 <section class="section">
   <div class="wrap">
     <div class="sec-head"><div><span class="eyebrow">Công cụ miễn phí</span><h2>Tính trước — quyết định chắc chắn hơn</h2></div></div>
@@ -782,7 +829,7 @@ def build_posts():
   <div class="wrap post-grid">
     <aside class="toc"><b>Nội dung bài viết</b><ol>{toc}</ol></aside>
     <div class="prose">{review_info(p) if is_rv else ''}{p['html']}
-      {review_cta(p) if is_rv else '<div class="cta-box"><div><h3>Bạn cần người xem giúp căn hộ cụ thể?</h3><p>Gửi thông tin, Hoàng Lan sẽ gọi lại tư vấn miễn phí.</p></div><a class="btn" href="/#tu-van">Nhận tư vấn</a></div>'}
+      {review_cta(p) if is_rv else (cam_nang_box(True) if p["chuyen_muc"] != "kinh-nghiem-ban" else '') + '<div class="cta-box"><div><h3>Bạn cần người xem giúp căn hộ cụ thể?</h3><p>Gửi thông tin, Hoàng Lan sẽ gọi lại tư vấn miễn phí.</p></div><a class="btn" href="/#tu-van">Nhận tư vấn</a></div>'}
     </div>
   </div>
 </article>
@@ -973,7 +1020,7 @@ def build_news():
 # ---------------------------------------------------------------- SEO
 def build_seo():
     urls = ["/", "/gioi-thieu/", "/bai-viet/", "/tien-ich/", "/tien-ich/tinh-lai-vay/", "/tien-ich/thue-phi-sang-ten/",
-            "/tien-ich/huong-nha-theo-tuoi/", "/lien-he/", "/can-ho-dang-ban-cho-thue/", "/ky-gui-can-ho/", "/gia-chung-cu/"] + [gia_url(d) for d in GIA["du_an"]] + [cat_url(c["slug"]) for c in CATS] + [p["url"] for p in POSTS]
+            "/tien-ich/huong-nha-theo-tuoi/", "/lien-he/", "/can-ho-dang-ban-cho-thue/", "/ky-gui-can-ho/", "/gia-chung-cu/", "/cam-nang-mua-chung-cu/"] + [gia_url(d) for d in GIA["du_an"]] + [cat_url(c["slug"]) for c in CATS] + [p["url"] for p in POSTS]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
         "".join(f"  <url><loc>{SITE['url']}{x}</loc></url>\n" for x in urls) + "</urlset>\n"
     write("/sitemap.xml", xml)
@@ -989,7 +1036,7 @@ def main():
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
     shutil.copytree(os.path.join(SRC, "assets"), os.path.join(OUT, "assets"))
-    build_home(); build_can(); build_gia(); build_ky_gui(); build_posts(); build_listing(); build_static(); build_news(); build_seo()
+    build_home(); build_can(); build_gia(); build_ky_gui(); build_cam_nang(); build_posts(); build_listing(); build_static(); build_news(); build_seo()
     n = sum(len(f) for _, _, f in os.walk(OUT))
     print(f"Đã build {len(POSTS)} bài viết, tổng {n} file vào {OUT}")
 

@@ -334,3 +334,13 @@ table.gia-tbl{width:100%;min-width:560px;border-collapse:collapse;font-size:.93r
   .mbar a+a{background:#0068ff}.mbar .ic{width:18px;height:18px}
   body{padding-bottom:52px}
 }
+/* Cẩm nang PDF */
+.cn-box{display:flex;gap:28px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.cn-box img{width:170px;flex:none;border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.15)}
+.cn-box h3{margin:.2em 0 .4em}.cn-box p{color:var(--muted);margin:0 0 14px}
+.cn-box.small{margin-top:2.5em;padding:18px;gap:18px}.cn-box.small img{width:110px}
+.cn-cover{width:220px;border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.15);margin-bottom:18px}
+.form .small{font-size:.85em;margin-top:8px}
+@media(max-width:760px){.cn-box{flex-direction:column;align-items:flex-start}.cn-box img{width:140px}}
+.prose .cn-box img{width:110px;margin:0;border-radius:6px}.prose .cn-box h3{margin-top:.2em}
+.prose .cn-box .btn{text-decoration:none;color:#fff;font-size:1rem}.prose .cn-box p{font-size:1rem;line-height:1.55}.prose .cn-box h3{font-size:1.2rem}.prose .cn-box .eyebrow{font-size:.75rem}

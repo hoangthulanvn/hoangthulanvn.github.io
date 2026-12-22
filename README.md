@@ -55,3 +55,9 @@ Cần Python: `pip install markdown` → `python build.py` → mở thư mục `
 - Mã xác minh Search Console (cách "Thẻ HTML"): dán phần `content="..."` vào `google_site_verification` trong `src/data/site.json`. Web tự chèn thẻ vào mọi trang.
 - Sau khi hồ sơ Google Business được duyệt, dán đường link chia sẻ Google Maps của hồ sơ vào `google_maps` để Google nối web với hồ sơ.
 - Sơ đồ trang để khai báo: `https://hoangthulan.vn/sitemap.xml`.
+
+## Cẩm nang PDF mua chung cư lần đầu
+
+- Trang tải: `/cam-nang-mua-chung-cu/` (khách nhập tên + số Zalo rồi tải). File: `src/assets/files/cam-nang-mua-chung-cu-lan-dau-hoang-lan.pdf`.
+- Tạo lại PDF (ví dụ sau khi cập nhật bảng giá tháng mới): `python scripts/cam_nang_pdf.py <thư mục font>` (cần Chrome, gói `qrcode`, font Be Vietnam Pro và Lora).
+- Khi chưa có `form_endpoint`, tên và số điện thoại khách chỉ đến Hoàng Lan nếu khách bấm nhắn Zalo. Có `form_endpoint` thì mọi lượt tải đều gửi thông tin về.
