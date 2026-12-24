@@ -25,6 +25,11 @@
       "slug": "iris-garden",
       "ten": "Iris Garden",
       "dia_chi": "30 Trần Hữu Dực, Nam Từ Liêm"
+    },
+    {
+      "slug": "golden-palace",
+      "ten": "Golden Palace",
+      "dia_chi": "99 Mễ Trì, Nam Từ Liêm"
     }
   ],
   "can": [
@@ -327,6 +332,66 @@
       "gia": "13 triệu/tháng",
       "ghi_chu": "Tòa CT4, full nội thất, ban công Tây Nam, vào ở từ 26/12",
       "anh": "iris-thue-2pn-66-ct4.jpg"
+    },
+    {
+      "du_an": "golden-palace",
+      "loai": "ban",
+      "pn": 2,
+      "wc": 2,
+      "dien_tich": 86,
+      "gia": "4,9 tỷ",
+      "ghi_chu": "Nội thất cơ bản, sổ đỏ",
+      "anh": "golden-ban-2pn-86.jpg"
+    },
+    {
+      "du_an": "golden-palace",
+      "loai": "ban",
+      "pn": 3,
+      "wc": 2,
+      "dien_tich": 118,
+      "gia": "7,6 tỷ",
+      "ghi_chu": "Tầng trung, nội thất cơ bản",
+      "anh": "golden-ban-3pn-118.jpg"
+    },
+    {
+      "du_an": "golden-palace",
+      "loai": "ban",
+      "pn": 3,
+      "wc": 2,
+      "dien_tich": 127,
+      "gia": "8 tỷ",
+      "ghi_chu": "Tầng trung, full nội thất, sẵn sổ, có slot ô tô",
+      "anh": "golden-ban-3pn-127.jpg"
+    },
+    {
+      "du_an": "golden-palace",
+      "loai": "thue",
+      "pn": 2,
+      "wc": 2,
+      "dien_tich": 86,
+      "gia": "16 triệu/tháng",
+      "ghi_chu": "Tòa C, full nội thất, ban công Đông, đang trống",
+      "anh": "golden-thue-2pn-86.jpg"
+    },
+    {
+      "du_an": "golden-palace",
+      "loai": "thue",
+      "pn": 3,
+      "wc": 2,
+      "dien_tich": 117,
+      "gia": "18 triệu/tháng",
+      "ghi_chu": "Tòa B, tầng cao, nội thất cơ bản, ban công Đông Nam, đang trống",
+      "anh": "golden-thue-3pn-117.jpg"
+    },
+    {
+      "du_an": "golden-palace",
+      "loai": "thue",
+      "pn": 3,
+      "wc": 2,
+      "dien_tich": 116,
+      "gia": "20 triệu/tháng",
+      "ghi_chu": "Tòa C, full nội thất, ban công Đông Bắc, đang trống",
+      "anh": "golden-thue-3pn-116.jpg"
     }
   ]
 }

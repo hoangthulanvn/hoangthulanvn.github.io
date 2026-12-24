@@ -1,8 +1,8 @@
 {
   "thang": "12/2026",
-  "cap_nhat": "18/12/2026",
+  "cap_nhat": "24/12/2026",
   "lan_sau": "đầu tháng 01/2027",
-  "nguon": "Tin rao bán, cho thuê công khai trên batdongsan.com.vn, muaban.net, bds68.com.vn, housenow.com.vn và các căn chủ nhà gửi Hoàng Lan, lấy trong tháng 12/2026. Giá thuê Iris Garden lấy từ bảng hàng cho thuê của Hoàng Lan. Riêng giá thuê The Zei có thêm tin đăng từ cuối tháng 9/2026.",
+  "nguon": "Tin rao bán, cho thuê công khai trên batdongsan.com.vn, muaban.net, bds68.com.vn, housenow.com.vn, guland.vn và các căn chủ nhà gửi Hoàng Lan, lấy trong tháng 12/2026. Giá thuê Iris Garden và Golden Palace lấy từ bảng hàng cho thuê của Hoàng Lan. Riêng giá thuê The Zei có thêm tin đăng từ cuối tháng 9/2026.",
   "ghi_chu_cach_lay": "Chỉ tính căn hộ thường từ 2 đến 4 phòng ngủ. Không tính biệt thự, shophouse, duplex, penthouse và tin ghi giá thỏa thuận. Một căn có thể được nhiều người cùng đăng, nên số tin không phải số căn.",
   "du_an": [
     {
@@ -922,6 +922,195 @@
           135,
           3,
           20.5
+        ]
+      ]
+    },
+    {
+      "slug": "golden-palace",
+      "ten": "Golden Palace",
+      "quan": "Nam Từ Liêm",
+      "dia_chi": "99 Mễ Trì (khu K1, đường Mễ Trì), phường Từ Liêm, Hà Nội",
+      "can_ho_slug": "golden-palace",
+      "review": "/review-du-an/review-golden-palace-me-tri/",
+      "nhan_xet": "Golden Palace có căn lớn và đơn giá mềm hơn The Zei, The Nine, phần lớn tin chào khoảng 56–77 triệu/m². Căn 2 phòng ngủ 85–86 m² chào phổ biến 4,8–5,9 tỷ. Căn 3 phòng ngủ 114–118 m² chào khoảng 7,5–9 tỷ, còn căn 127–128 m² có tin chỉ 7,5–8 tỷ, nên so kỹ trước khi chọn. Giá thuê căn 2 ngủ khoảng 16–18 triệu, căn 3 ngủ khoảng 18–22 triệu mỗi tháng.",
+      "ngoai_bang": "Ngoài bảng: penthouse duplex khoảng 340 m² đang chào khoảng 20–27 tỷ.",
+      "ban": [
+        [
+          86,
+          2,
+          4.8
+        ],
+        [
+          86,
+          2,
+          4.9
+        ],
+        [
+          86,
+          2,
+          5.6
+        ],
+        [
+          86,
+          2,
+          4.5
+        ],
+        [
+          85.6,
+          2,
+          5.2
+        ],
+        [
+          86,
+          2,
+          5.9
+        ],
+        [
+          85,
+          2,
+          7.0
+        ],
+        [
+          128,
+          3,
+          8.0
+        ],
+        [
+          128,
+          3,
+          7.9
+        ],
+        [
+          128,
+          3,
+          7.5
+        ],
+        [
+          128,
+          3,
+          9.0
+        ],
+        [
+          127,
+          3,
+          8.0
+        ],
+        [
+          118,
+          3,
+          7.6
+        ],
+        [
+          118,
+          3,
+          8.2
+        ],
+        [
+          118,
+          3,
+          8.5
+        ],
+        [
+          118,
+          3,
+          7.5
+        ],
+        [
+          117,
+          3,
+          7.85
+        ],
+        [
+          117,
+          3,
+          8.5
+        ],
+        [
+          117,
+          3,
+          8.95
+        ],
+        [
+          116,
+          3,
+          8.8
+        ],
+        [
+          116,
+          3,
+          8.28
+        ],
+        [
+          114,
+          3,
+          8.0
+        ],
+        [
+          142,
+          4,
+          11.0
+        ]
+      ],
+      "thue": [
+        [
+          104.9,
+          3,
+          20
+        ],
+        [
+          85,
+          2,
+          18
+        ],
+        [
+          85.6,
+          2,
+          18
+        ],
+        [
+          117,
+          3,
+          19
+        ],
+        [
+          117,
+          3,
+          20
+        ],
+        [
+          117,
+          3,
+          18
+        ],
+        [
+          118.3,
+          3,
+          22
+        ],
+        [
+          86,
+          2,
+          17
+        ],
+        [
+          86,
+          2,
+          16
+        ],
+        [
+          116,
+          3,
+          20
+        ],
+        [
+          117,
+          3,
+          19
+        ],
+        [
+          117,
+          3,
+          20
         ]
       ]
     }
