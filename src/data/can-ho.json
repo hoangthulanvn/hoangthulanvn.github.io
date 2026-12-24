@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "21/12/2026",
+  "cap_nhat": "24/12/2026",
   "du_an": [
     {
       "slug": "the-zei",
@@ -291,32 +291,12 @@
     {
       "du_an": "iris-garden",
       "loai": "ban",
-      "pn": 3,
-      "wc": 2,
-      "dien_tich": 135,
-      "gia": "8,5 tỷ",
-      "ghi_chu": "Đang cho thuê 20,5 triệu/tháng, hợp mua đầu tư",
-      "anh": "iris-ban-3pn-135-dang-thue.jpg"
-    },
-    {
-      "du_an": "iris-garden",
-      "loai": "ban",
       "pn": 2,
       "wc": 2,
       "dien_tich": "60,7",
       "gia": "4 tỷ",
       "ghi_chu": "Nội thất chủ đầu tư, đang cho thuê",
       "anh": "iris-ban-2pn-61.jpg"
-    },
-    {
-      "du_an": "iris-garden",
-      "loai": "ban",
-      "pn": 2,
-      "wc": 2,
-      "dien_tich": 135,
-      "gia": "9 tỷ",
-      "ghi_chu": "Căn lớn đã sửa thiết kế thành 2 ngủ, full đồ, có slot ô tô",
-      "anh": "iris-ban-2pn-135.jpg"
     },
     {
       "du_an": "iris-garden",
@@ -347,16 +327,6 @@
       "gia": "13 triệu/tháng",
       "ghi_chu": "Tòa CT4, full nội thất, ban công Tây Nam, vào ở từ 26/12",
       "anh": "iris-thue-2pn-66-ct4.jpg"
-    },
-    {
-      "du_an": "iris-garden",
-      "loai": "thue",
-      "pn": 2,
-      "wc": 2,
-      "dien_tich": 62,
-      "gia": "13,5 triệu/tháng",
-      "ghi_chu": "Tòa CT4, tầng cao, full nội thất, ban công Đông Bắc",
-      "anh": "iris-thue-2pn-62.jpg"
     }
   ]
 }

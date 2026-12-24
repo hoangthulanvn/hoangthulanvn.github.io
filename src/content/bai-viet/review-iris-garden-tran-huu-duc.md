@@ -18,7 +18,7 @@ Nếu bạn muốn ở gần sân vận động Mỹ Đình, cần căn **2 phò
 
 ## Căn đang bán, cho thuê tại Iris Garden
 
-Đây là các căn mình đang có ở Iris Garden, cập nhật ngày 21/12/2026. Giá chủ nhà gửi, có thể thương lượng.
+Đây là 3 căn bán và 3 căn cho thuê giá tốt mình đang có ở Iris Garden, cập nhật ngày 24/12/2026. Giá chủ nhà gửi, có thể thương lượng.
 
 **Căn đang bán**
 
@@ -26,9 +26,7 @@ Nếu bạn muốn ở gần sân vận động Mỹ Đình, cần căn **2 phò
 |---|---|---|---|
 | 3PN 2WC | 135 m² | **8,4 tỷ** | Full nội thất, sổ đỏ, chủ thiện chí |
 | 3PN 2WC | 135,8 m² | **8,5 tỷ** | Nhà đang trống, sổ đỏ, xem nhà dễ |
-| 3PN 2WC | 135 m² | **8,5 tỷ** | Đang cho thuê 20,5 triệu/tháng, hợp mua đầu tư |
 | 2PN 2WC | 60,7 m² | **4 tỷ** | Nội thất chủ đầu tư, đang cho thuê |
-| 2PN (căn lớn sửa thiết kế) | 135 m² | **9 tỷ** | Đã sửa thành 2 ngủ rộng, full đồ, có slot ô tô |
 
 Các căn đều có sổ đỏ và hợp đồng mua bán, mình hỗ trợ khách làm hồ sơ vay ngân hàng.
 
@@ -39,7 +37,6 @@ Các căn đều có sổ đỏ và hợp đồng mua bán, mình hỗ trợ kh�
 | 3PN 2WC, tòa CT2, tầng cao | 131,8 m² | **21 triệu** | Full nội thất, ban công Đông Nam – Đông Bắc, đang trống |
 | 2PN 2WC, tòa CT3 | 66 m² | **12 triệu** | Full nội thất, ban công Đông Bắc, vào ở ngay |
 | 2PN 2WC, tòa CT4 | 66 m² | **13 triệu** | Full nội thất, ban công Tây Nam, vào ở từ 26/12 |
-| 2PN 2WC, tòa CT4, tầng cao | 62 m² | **13,5 triệu** | Full nội thất, ban công Đông Bắc |
 
 Bạn xem ảnh từng căn ở [danh sách căn đang bán, cho thuê](/can-ho-dang-ban-cho-thue/), hoặc nhắn Zalo để mình gửi thêm ảnh, video và hẹn lịch xem nhà.
 
