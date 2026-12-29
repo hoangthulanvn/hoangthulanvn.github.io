@@ -98,27 +98,27 @@ def so(x):
 def thi_truong():
     """Giá vàng, tỷ giá. Nguồn nào lỗi thì bỏ qua, không làm hỏng bản tin."""
     rows, nguon = [], []
-    try:  # SJC: giá theo đồng/lượng
-        req = urllib.request.Request("https://sjc.com.vn/GoldPrice/Services/PriceService.ashx",
-                                     data=b"method=GetCurrentGoldPricesByBranch&BranchId=1",
-                                     headers={"User-Agent": "Mozilla/5.0", "Content-Type": "application/x-www-form-urlencoded"})
-        with urllib.request.urlopen(req, timeout=20) as r:
-            data = json.load(r).get("data", [])
-        def sjc(match, ten):
-            for d in data:
-                n = (d.get("TypeName") or "").lower()
-                if all(m in n for m in match):
-                    mua, ban = so(d.get("BuyValue")), so(d.get("SellValue"))
-                    if mua and ban:
-                        k = 1e6 if mua > 1e6 else 1e3 if mua > 1e3 else 1
-                        rows.append([ten, round(mua / k, 2), round(ban / k, 2), "triệu/lượng"])
-                    return
-        sjc(["sjc", "1l"], "Vàng miếng SJC")
-        sjc(["nhẫn", "99"], "Vàng nhẫn SJC 99,99")
+    def trieu_luong(v):
+        """Đổi giá về triệu đồng/lượng, dù nguồn tính theo đồng hay nghìn đồng, theo lượng hay theo chỉ."""
+        v = so(v)
+        for k in (1e6, 1e5, 1e3, 1e2, 1):
+            if v and 50 <= v / k <= 400:
+                return round(v / k, 2)
+        return None
+
+    try:  # PNJ: giá vàng miếng SJC và vàng nhẫn bán tại PNJ
+        data = json.loads(fetch("https://edge-api.pnj.io/ecom-frontend/v1/get-gold-price?zone=00")).get("data", [])
+        print("PNJ:", [(d.get("tensp"), d.get("giamua")) for d in data][:6])
+        for d in data:
+            n = (d.get("tensp") or "").lower()
+            ten = "Vàng miếng SJC (tại PNJ)" if "sjc" in n else "Vàng nhẫn PNJ 24K" if "nhẫn" in n and ("24k" in n or "999" in n) else None
+            mua, ban = trieu_luong(d.get("giamua")), trieu_luong(d.get("giaban"))
+            if ten and mua and ban and not any(r[0] == ten for r in rows):
+                rows.append([ten, mua, ban, "triệu/lượng"])
         if rows:
-            nguon.append("SJC")
+            nguon.append("PNJ")
     except Exception as ex:
-        print("Lỗi giá SJC", ex)
+        print("Lỗi giá vàng PNJ", ex)
     try:  # Vietcombank: tỷ giá USD
         x = ET.fromstring(fetch("https://portal.vietcombank.com.vn/Usercontrols/TVPortal.TyGia/pXML.aspx"))
         for ex_ in x.iter("Exrate"):
