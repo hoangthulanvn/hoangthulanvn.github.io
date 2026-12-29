@@ -354,3 +354,4 @@ table.gia-tbl{width:100%;min-width:560px;border-collapse:collapse;font-size:.93r
 .tt-box table{width:100%;border-collapse:collapse;font-size:.92rem;margin-top:8px}.tt-box th{text-align:right;color:var(--muted);font-weight:600}
 .tt-box td{padding:7px 0;border-bottom:1px solid var(--line);text-align:right}.tt-box td:first-child,.tt-box th:first-child{text-align:left}
 .tt-box td small{display:block;color:var(--muted);font-size:.75rem}
+.tt-box td,.tt-box th{padding-left:12px;white-space:nowrap}.tt-box td:first-child{padding-left:0;white-space:normal}
