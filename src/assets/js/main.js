@@ -8,6 +8,11 @@
   const mb = $('.menu-btn'), menu = $('.menu');
   if (mb) mb.addEventListener('click', () => { const o = menu.classList.toggle('open'); mb.setAttribute('aria-expanded', o); });
 
+  // Chép link (bản tin)
+  $$('.copy-link').forEach(b => b.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(b.dataset.url); b.textContent = 'Đã chép link!'; } catch (e) { prompt('Chép link này:', b.dataset.url); }
+  }));
+
   // Lọc bài theo chuyên mục
   $$('.chips').forEach(box => {
     const grid = box.parentElement.querySelector('.filterable');

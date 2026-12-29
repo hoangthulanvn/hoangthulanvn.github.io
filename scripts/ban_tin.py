@@ -18,6 +18,9 @@ FEEDS = [
     ("VnExpress", "https://vnexpress.net/rss/bat-dong-san.rss"),
     ("CafeF", "https://cafef.vn/bat-dong-san.rss"),
     ("Dân trí", "https://dantri.com.vn/rss/bat-dong-san.rss"),
+    ("Tuổi Trẻ", "https://tuoitre.vn/rss/nha-dat.rss"),
+    ("Thanh Niên", "https://thanhnien.vn/rss/kinh-te/dia-oc.rss"),
+    ("VietnamNet", "https://vietnamnet.vn/rss/bat-dong-san.rss"),
     ("Google News", GN + urllib.parse.quote('"chung cư" Hà Nội when:1d')),
     ("Google News", GN + urllib.parse.quote('căn hộ giá bán Hà Nội when:1d')),
     ("Google News", GN + urllib.parse.quote('lãi suất vay mua nhà when:2d')),
@@ -32,10 +35,13 @@ GROUPS = [
     ("Nhà ở xã hội", ["nhà ở xã hội", "noxh"]),
     ("Sống & cải tạo căn hộ", ["nội thất", "cải tạo", "phòng cháy", "ban quản trị", "phí dịch vụ", "chung cư cũ"]),
 ]
+# Thẻ từ khóa hiện dưới mỗi tin
+THE = ["chung cư", "căn hộ", "hà nội", "giá nhà", "lãi suất", "vay mua nhà", "nhà ở xã hội", "sổ hồng", "thuế", "luật",
+       "quy hoạch", "metro", "vành đai", "hạ tầng", "dự án", "mở bán", "nguồn cung", "cho thuê", "chung cư cũ", "đấu giá"]
 MUST = ["chung cư", "căn hộ", "nhà ở", "bất động sản", "nhà đất", "lãi suất", "sổ hồng", "hà nội", "dự án"]
 BOOST = ["chung cư", "căn hộ", "hà nội"]
 # Tin nhắc tới tỉnh/thành khác mà không nhắc Hà Nội thì bỏ, vì khách của Hoàng Lan ở Hà Nội
-TINH_KHAC = ["tp.hcm", "tphcm", "tp hcm", "hồ chí minh", "sài gòn", "thủ đức", "đà nẵng", "hải phòng", "gia lai", "quy nhơn",
+TINH_KHAC = ["tp.hcm", "tphcm", "saigon", "tp hcm", "hồ chí minh", "sài gòn", "thủ đức", "đà nẵng", "hải phòng", "gia lai", "quy nhơn",
              "bình dương", "đồng nai", "khánh hòa", "nha trang", "bắc ninh", "hưng yên", "quảng ninh", "hạ long", "cần thơ",
              "long an", "bà rịa", "vũng tàu", "thanh hóa", "nghệ an", "huế", "quảng nam", "quảng ngãi", "lâm đồng", "đà lạt",
              "phan thiết", "bình thuận", "phú quốc", "kiên giang", "thái nguyên", "vĩnh phúc", "hải dương", "nam định",
@@ -75,6 +81,60 @@ def parse(src, data):
             desc = ""
         items.append({"tieu_de": title, "link": link, "tom_tat": desc[:220], "nguon": nguon, "dt": dt})
     return items
+
+
+def the_cua(t):
+    s = (t["tieu_de"] + " " + t["tom_tat"]).lower()
+    return [k for k in THE if k in s][:4]
+
+
+def so(x):
+    try:
+        return float(str(x).replace(",", ""))
+    except Exception:
+        return None
+
+
+def thi_truong():
+    """Giá vàng, tỷ giá. Nguồn nào lỗi thì bỏ qua, không làm hỏng bản tin."""
+    rows, nguon = [], []
+    try:  # SJC: giá theo đồng/lượng
+        req = urllib.request.Request("https://sjc.com.vn/GoldPrice/Services/PriceService.ashx",
+                                     data=b"method=GetCurrentGoldPricesByBranch&BranchId=1",
+                                     headers={"User-Agent": "Mozilla/5.0", "Content-Type": "application/x-www-form-urlencoded"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            data = json.load(r).get("data", [])
+        def sjc(match, ten):
+            for d in data:
+                n = (d.get("TypeName") or "").lower()
+                if all(m in n for m in match):
+                    mua, ban = so(d.get("BuyValue")), so(d.get("SellValue"))
+                    if mua and ban:
+                        k = 1e6 if mua > 1e6 else 1e3 if mua > 1e3 else 1
+                        rows.append([ten, round(mua / k, 2), round(ban / k, 2), "triệu/lượng"])
+                    return
+        sjc(["sjc", "1l"], "Vàng miếng SJC")
+        sjc(["nhẫn", "99"], "Vàng nhẫn SJC 99,99")
+        if rows:
+            nguon.append("SJC")
+    except Exception as ex:
+        print("Lỗi giá SJC", ex)
+    try:  # Vietcombank: tỷ giá USD
+        x = ET.fromstring(fetch("https://portal.vietcombank.com.vn/Usercontrols/TVPortal.TyGia/pXML.aspx"))
+        for ex_ in x.iter("Exrate"):
+            if ex_.get("CurrencyCode") == "USD":
+                rows.append(["USD Vietcombank", so(ex_.get("Buy")), so(ex_.get("Sell")), "đồng"])
+                nguon.append("Vietcombank")
+    except Exception as ex:
+        print("Lỗi tỷ giá Vietcombank", ex)
+    try:  # Vàng thế giới
+        p = so(json.loads(fetch("https://api.gold-api.com/price/XAU")).get("price"))
+        if p:
+            rows.append(["Vàng thế giới", None, round(p, 1), "USD/oz"])
+            nguon.append("gold-api.com")
+    except Exception as ex:
+        print("Lỗi giá vàng thế giới", ex)
+    return {"bang": rows, "nguon": nguon, "luc": NOW.strftime("%H:%M %d/%m")} if rows else None
 
 
 def score(t):
@@ -184,21 +244,22 @@ def main():
                for k in top):
             continue
         top.append(t)
-        if len(top) >= 20:
+        if len(top) >= 15:
             break
     for t in top:
         t["nhom"] = group_of(t)
         t["gio"] = t["dt"].strftime("%H:%M %d/%m")
-    order = [g for g, _ in GROUPS] + ["Tin khác"]
-    top.sort(key=lambda t: (order.index(t["nhom"]), -t["sc"]))
-    ideas = ideas_claude(top) or ideas_rule(sorted(top, key=lambda t: -t["sc"]))
-    tin = [{k: t[k] for k in ("tieu_de", "link", "tom_tat", "nguon", "gio", "nhom")} for t in top]
+        t["the"] = the_cua(t)
+    # top đã xếp theo điểm liên quan: 7 tin đầu là "tin đáng đọc"
+    ideas = ideas_claude(top) or ideas_rule(top)
+    tin = [{k: t[k] for k in ("tieu_de", "link", "tom_tat", "nguon", "gio", "nhom", "the")} for t in top]
     if not tin:
         print("Không có tin mới, giữ bản tin cũ.")
         return
     os.makedirs(OUT_DIR, exist_ok=True)
     day = NOW.date().isoformat()
-    json.dump({"ngay": day, "tao_luc": NOW.isoformat(timespec="minutes"), "tin": tin, "y_tuong": ideas},
+    json.dump({"ngay": day, "tao_luc": NOW.isoformat(timespec="minutes"), "tong_tin": len(seen), "xep_theo_diem": True,
+               "tin": tin, "thi_truong": thi_truong(), "y_tuong": ideas},
               open(os.path.join(OUT_DIR, f"{day}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     # chỉ giữ 60 ngày gần nhất
     for f in sorted(os.listdir(OUT_DIR))[:-60]:

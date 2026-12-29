@@ -344,3 +344,13 @@ table.gia-tbl{width:100%;min-width:560px;border-collapse:collapse;font-size:.93r
 @media(max-width:760px){.cn-box{flex-direction:column;align-items:flex-start}.cn-box img{width:140px}}
 .prose .cn-box img{width:110px;margin:0;border-radius:6px}.prose .cn-box h3{margin-top:.2em}
 .prose .cn-box .btn{text-decoration:none;color:#fff;font-size:1rem}.prose .cn-box p{font-size:1rem;line-height:1.55}.prose .cn-box h3{font-size:1.2rem}.prose .cn-box .eyebrow{font-size:.75rem}
+/* Bản tin sáng */
+.news-date{font-weight:600;color:var(--pri)}
+.share{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.news-top{counter-reset:n}.news-top li{counter-increment:n;position:relative;padding-left:44px}
+.news-top li:before{content:counter(n);position:absolute;left:0;top:12px;width:30px;height:30px;border-radius:50%;background:var(--pri);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.news-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.news-tags .tag{font-size:.75rem;background:var(--alt);border:1px solid var(--line);border-radius:20px;padding:1px 9px;color:var(--muted)}
+.tt-box{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px;margin-bottom:20px}
+.tt-box table{width:100%;border-collapse:collapse;font-size:.92rem;margin-top:8px}.tt-box th{text-align:right;color:var(--muted);font-weight:600}
+.tt-box td{padding:7px 0;border-bottom:1px solid var(--line);text-align:right}.tt-box td:first-child,.tt-box th:first-child{text-align:left}
+.tt-box td small{display:block;color:var(--muted);font-size:.75rem}

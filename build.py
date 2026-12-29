@@ -6,6 +6,7 @@ Build website tĩnh hoangthulan.vn
 """
 import json, os, re, shutil, html, datetime, glob
 import markdown
+import urllib.parse
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "src")
@@ -945,7 +946,7 @@ def build_static():
 
 
 # ---------------------------------------------------------------- bản tin
-TINH_KHAC = ["tp.hcm", "tphcm", "tp hcm", "hồ chí minh", "sài gòn", "thủ đức", "đà nẵng", "hải phòng", "gia lai", "quy nhơn",
+TINH_KHAC = ["tp.hcm", "tphcm", "saigon", "tp hcm", "hồ chí minh", "sài gòn", "thủ đức", "đà nẵng", "hải phòng", "gia lai", "quy nhơn",
              "bình dương", "đồng nai", "khánh hòa", "nha trang", "bắc ninh", "hưng yên", "quảng ninh", "hạ long", "cần thơ",
              "long an", "bà rịa", "vũng tàu", "thanh hóa", "nghệ an", "huế", "quảng nam", "quảng ngãi", "lâm đồng", "đà lạt",
              "phan thiết", "bình thuận", "phú quốc", "kiên giang", "thái nguyên", "vĩnh phúc", "hải dương", "nam định",
@@ -978,21 +979,47 @@ def build_news():
     days = [json.load(open(f, encoding="utf-8")) for f in files[:30]]
     for d in days:
         d["tin"] = loc_tin(d["tin"])
-    archive = "".join(f'<li><a href="/ban-tin/{d["ngay"]}/">Bản tin {datetime.date.fromisoformat(d["ngay"]).strftime("%d/%m/%Y")}</a> <span class="meta">{len(d["tin"])} tin</span></li>' for d in days)
+    archive = "".join(f'<li><a href="/ban-tin/{d["ngay"]}/">Bản tin {datetime.date.fromisoformat(d["ngay"]).strftime("%d/%m/%Y")}</a> <span class="meta">{len(d["tin"])} tin</span></li>' for d in days[:10])
+
+    THU = ["Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy", "Chủ Nhật"]
+
+    def news_li(t):
+        tags = "".join(f'<span class="tag">{e(x)}</span>' for x in t.get("the", []))
+        return (f'<li><a href="{e(t["link"])}" target="_blank" rel="noopener nofollow">{e(t["tieu_de"])}</a>'
+                f'<span class="meta">{e(t["nguon"])} · {e(t.get("gio", ""))}</span>'
+                f'{"<p>" + e(t["tom_tat"]) + "</p>" if t.get("tom_tat") else ""}'
+                f'{"<div class=news-tags>" + tags + "</div>" if tags else ""}</li>')
+
+    def tt_box(d):
+        tt = d.get("thi_truong")
+        if not tt:
+            return ""
+        def f(v):
+            if v is None:
+                return "–"
+            return (f"{v:,.0f}" if v >= 1000 else f"{v:,.2f}".rstrip("0").rstrip(".")).replace(",", "X").replace(".", ",").replace("X", ".")
+        rows = "".join(f"<tr><td>{e(r[0])}<small>{e(r[3])}</small></td><td>{f(r[1])}</td><td>{f(r[2])}</td></tr>" for r in tt["bang"])
+        return f"""<div class="tt-box"><span class="eyebrow">Vàng, tỷ giá</span><table><tr><th></th><th>Mua</th><th>Bán</th></tr>{rows}</table>
+<p class="meta">Nguồn: {e(", ".join(tt["nguon"]))} · lấy lúc {e(tt.get("luc", ""))}</p></div>"""
 
     def news_body(d, is_today):
-        dd = datetime.date.fromisoformat(d["ngay"]).strftime("%d/%m/%Y")
-        groups = {}
-        for t in d["tin"]:
-            groups.setdefault(t.get("nhom", "Tin khác"), []).append(t)
-        sec = ""
-        for g, items in groups.items():
-            lis = "".join(f'<li><a href="{e(t["link"])}" target="_blank" rel="noopener nofollow">{e(t["tieu_de"])}</a><span class="meta">{e(t["nguon"])} · {e(t.get("gio",""))}</span>{"<p>"+e(t["tom_tat"])+"</p>" if t.get("tom_tat") else ""}</li>' for t in items)
-            sec += f'<div class="news-group"><h2>{e(g)}</h2><ul class="news-list">{lis}</ul></div>'
-        return f"""<section class="page-head"><div class="wrap"><span class="eyebrow">Bản tin chung cư {'sáng nay' if is_today else ''}</span><h1>Bản tin ngày {dd}</h1><p>Tổng hợp tự động lúc 6h sáng từ các báo uy tín. Bấm vào tiêu đề để đọc bài gốc.</p></div></section>
+        day = datetime.date.fromisoformat(d["ngay"])
+        dd = day.strftime("%d/%m/%Y")
+        luc = d.get("tao_luc", "")[11:16]
+        loc = f' · lọc {len(d["tin"])}/{d["tong_tin"]} tin trong 36 giờ' if d.get("tong_tin") else ""
+        top, more = d["tin"][:7], d["tin"][7:]
+        sec = f'<div class="news-group"><h2>Tin đáng đọc</h2><ol class="news-list news-top">{"".join(news_li(x) for x in top)}</ol></div>'
+        if more:
+            sec += f'<div class="news-group"><h2>Thêm {len(more)} tin liên quan</h2><ul class="news-list">{"".join(news_li(x) for x in more)}</ul></div>'
+        url = f'{SITE["url"]}/ban-tin/' + ("" if is_today else f'{d["ngay"]}/')
+        share = (f'<div class="share"><button class="btn btn-ghost copy-link" data-url="{url}">Chép link gửi bạn bè</button>'
+                 f'<a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u={urllib.parse.quote(url, safe="")}">Chia sẻ Facebook</a></div>')
+        return f"""<section class="page-head"><div class="wrap"><span class="eyebrow">Bản tin sáng</span><h1>{'Bản tin chung cư Hà Nội sáng nay' if is_today else f'Bản tin chung cư ngày {dd}'}</h1>
+<p class="news-date">{THU[day.weekday()]}, {dd}{f' · cập nhật {luc}' if luc else ''}{loc}</p>
+<p>Tự động tổng hợp lúc 6h sáng từ VnExpress, CafeF, Dân trí, Tuổi Trẻ, Thanh Niên, VietnamNet, chấm điểm theo mức liên quan tới chung cư Hà Nội. Bấm vào tiêu đề để đọc bài gốc.</p>{share}</div></section>
 <section class="section"><div class="wrap news-grid"><div>{sec}</div>
-<aside class="popular"><span class="eyebrow">Các ngày trước</span><ul class="archive">{archive}</ul>
-<div class="cta-box small"><div><h3>Muốn hiểu tin này ảnh hưởng gì đến căn hộ của bạn?</h3></div><a class="btn" href="/#tu-van">Hỏi Hoàng Lan</a></div></aside></div></section>"""
+<aside class="popular">{tt_box(d)}<div class="cta-box small"><div><h3>Muốn biết tin này ảnh hưởng gì tới căn hộ bạn định mua, bán?</h3><p>Xem <a href="{GIA_URL}">giá chung cư tháng này</a> hoặc hỏi trực tiếp Hoàng Lan.</p></div><a class="btn" href="/#tu-van">Hỏi Hoàng Lan</a></div>
+<span class="eyebrow" style="margin-top:24px;display:block">Các ngày trước</span><ul class="archive">{archive}</ul></aside></div></section>"""
 
     if not days:
         body = """<section class="page-head"><div class="wrap"><span class="eyebrow">Bản tin chung cư sáng nay</span><h1>Bản tin đang được chuẩn bị</h1><p>Bản tin được tổng hợp tự động lúc 6h sáng mỗi ngày. Bạn quay lại sau nhé!</p></div></section>"""
