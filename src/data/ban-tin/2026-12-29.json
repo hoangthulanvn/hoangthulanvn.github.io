@@ -1,213 +1,238 @@
 {
  "ngay": "2026-12-29",
- "tao_luc": "2026-12-29T06:31+07:00",
+ "tao_luc": "2026-12-29T10:36+07:00",
+ "tong_tin": 219,
+ "xep_theo_diem": true,
  "tin": [
   {
-   "tieu_de": "Căn hộ 4 tỷ đồng giảm 600 triệu, người mua vẫn cân nhắc vay ngân hàng",
-   "link": "https://dantri.com.vn/bat-dong-san/can-ho-4-ty-dong-giam-600-trieu-nguoi-mua-van-can-nhac-vay-ngan-hang-20261228100819340.htm",
-   "tom_tat": "(Dân trí) - Giá chung cư giảm 5-15% trong năm 2026. Căn hộ 4 tỷ đồng giảm 600 triệu đồng, vay mua vẫn phải tính lãi thả nổi sau ưu đãi.",
-   "nguon": "Dân trí",
-   "gio": "10:33 28/12",
-   "nhom": "Giá & thị trường căn hộ"
+   "tieu_de": "Yêu cầu chủ đầu tư CT6 Kiến Hưng dự thảo phương án di dời 135 căn nhà, căn hộ trong 10 ngày",
+   "link": "https://tuoitre.vn/yeu-cau-chu-dau-tu-ct6-kien-hung-du-thao-phuong-an-di-doi-135-can-nha-can-ho-trong-10-ngay-100261224132733337.htm",
+   "tom_tat": "Chủ đầu tư dự án CT6 Kiến Hưng (Hà Nội) đề xuất dùng 38 căn hộ tại tòa CT6C để hoán đổi cho người dân thuộc diện di dời. Với những căn hộ tự ý làm thêm gác xép, chủ đầu tư cho biết sẽ không bồi thường phần diện tích phát",
+   "nguon": "Tuổi Trẻ",
+   "gio": "10:36 29/12",
+   "nhom": "Dự án & hạ tầng",
+   "the": [
+    "căn hộ",
+    "hà nội",
+    "dự án"
+   ]
   },
   {
-   "tieu_de": "Bộ Xây dựng: Giá chung cư, nhà riêng và đất nền giảm đến 20%",
-   "link": "https://cafef.vn/bo-xay-dung-gia-chung-cu-nha-rieng-va-dat-nen-giam-den-20-188261228093225073.chn",
-   "tom_tat": "Nguồn cung bất động sản năm 2026 đã có những chuyển biến tích cực, với hơn 464.000 giao dịch thành công. Theo Bộ Xây dựng, giá bất động sản bước đầu điều chỉnh giảm ở cả phân khúc chung cư, nhà ở riêng lẻ và đất nền.",
-   "nguon": "CafeF",
-   "gio": "12:20 28/12",
-   "nhom": "Giá & thị trường căn hộ"
+   "tieu_de": "Chung cư Việt: Từ 'có chỗ ở' đến sống chất lượng",
+   "link": "https://tuoitre.vn/chung-cu-viet-tu-co-cho-o-den-song-chat-luong-100261222162235024.htm",
+   "tom_tat": "Từ khu tập thể dùng chung bếp đến khu đô thị có đơn vị vận hành chuyên nghiệp, gần 40 năm phát triển chung cư cho thấy giá trị căn hộ đang dịch chuyển từ quyền sở hữu sang chất lượng sống.",
+   "nguon": "Tuổi Trẻ",
+   "gio": "10:36 29/12",
+   "nhom": "Tin khác",
+   "the": [
+    "chung cư",
+    "căn hộ"
+   ]
   },
   {
-   "tieu_de": "Nhà ở xã hội tồn kho sau 5 năm có thể được bán theo cơ chế thương mại",
-   "link": "https://vnexpress.net/nha-o-xa-hoi-ton-kho-sau-5-nam-co-the-duoc-ban-theo-co-che-thuong-mai-5161114.html",
-   "tom_tat": "Nhà ở xã hội đủ điều kiện bán nhưng chưa tiêu thụ hết, sau 5 năm kể từ ngày mở bán có thể được bán theo cơ chế nhà thương mại.",
-   "nguon": "VnExpress",
-   "gio": "16:14 28/12",
-   "nhom": "Giá & thị trường căn hộ"
-  },
-  {
-   "tieu_de": "Mitsubishi Corporation đồng hành cùng người Việt mua nhà không lo lãi suất đến năm 2031",
-   "link": "https://dantri.com.vn/bat-dong-san/mitsubishi-corporation-dong-hanh-cung-nguoi-viet-mua-nha-khong-lo-lai-suat-den-nam-2031-20261228170820221.htm",
-   "tom_tat": "(Dân trí) - Ngày 28/12, Mitsubishi Corporation công bố hai giải pháp hỗ trợ tài chính đặc biệt dành cho người mua căn hộ tại Monrei Saigon nhằm tạo điều kiện để nhiều gia đình Việt tiếp cận môi trường sống theo tiêu chuẩ",
-   "nguon": "Dân trí",
-   "gio": "17:21 28/12",
-   "nhom": "Tài chính & lãi suất"
-  },
-  {
-   "tieu_de": "Môi giới ồ ạt rao bán 'nhà 0 đồng' dịp cuối năm",
-   "link": "https://cafef.vn/moi-gioi-o-at-rao-ban-nha-0-dong-dip-cuoi-nam-188261228135903727.chn",
-   "tom_tat": "Từ nhà liền kề, shophouse đến căn hộ, nhiều bất động sản đang được rao bán với \"giá 0 đồng\", thậm chí người bán còn chấp nhận tặng lại hàng tỷ đồng vốn đã đóng. Đổi lại, người mua phải tiếp nhận khoản vay ngân hàng lên t",
-   "nguon": "CafeF",
-   "gio": "14:15 28/12",
-   "nhom": "Tài chính & lãi suất"
-  },
-  {
-   "tieu_de": "Chủ tịch HoREA Lê Hoàng Châu: Gỡ nút thắt M&A, mở \"van\" vốn bảo hiểm và hạ lãi suất để kích hoạt chu kỳ địa ốc 2027",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdjB1MC1Rc3pfcnp1V2swS0R6VmF1Y0pIaE5sZ1pWR2tRdjlsLXg3ekdjanlWX3d1aWJZT01nZFJEYlgxMDY5ZGJWbVZ6cXVmUnFMWUoyN0VtaDdjSVJ4ai1PenVTZ0dDblRUTWZ4MzQ0bEZpVnlQdnBidV84NjFzclhCektMYXN5eGxXU0xIdzkydjJUQm1QaGd4VFVRM3BZTE9jRnlQWk5tR3BlNmh0SUZlQUdweDY0dG9mVE1PUjhZeC1Nekhad3owZHRfY1ptSFY2WlBOcEF2bVJ4ejBsVDhR?oc=5",
+   "tieu_de": "Mẹ ở Hà Nội chia sẻ sau 5 năm sống ở chung cư: Có 6 cái sướng tuy nhỏ nhưng hưởng quen rồi khó bỏ",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQlBPX2FlRXdVdm56Q0k2MHdEZ2M3Y1lPSTFuMkpnUno5dThoQjJKa1AtTGREVlZoY1VKdDRRNEpuQ2Jxb2wzcWdMWjV4YnQtaGo3Qld6TzhkVWhXcDNHMG9teUdhckp1M2NySmxkS3pycHBSRDM4bnNBNVNNaHBKeXQxeDkyTFkyeEhxYjI0bC1JWVNiUnZGRzhFU2ViZXdCTmxiMnBmUHAzUmdWd1FweG1xNDhJZnRxelItSWc1dUJPSWgyQWxnN1JoX0R3bHJYamtv?oc=5",
    "tom_tat": "",
-   "nguon": "Báo Đấu thầu",
-   "gio": "16:30 28/12",
-   "nhom": "Tài chính & lãi suất"
+   "nguon": "Kenh14",
+   "gio": "10:22 29/12",
+   "nhom": "Tin khác",
+   "the": [
+    "chung cư",
+    "hà nội"
+   ]
   },
   {
-   "tieu_de": "Ba Vì xin ý kiến quy hoạch chi tiết dự án Safari gần 300ha",
-   "link": "https://dantri.com.vn/bat-dong-san/ba-vi-xin-y-kien-quy-hoach-chi-tiet-du-an-safari-gan-300ha-20261228195313067.htm",
-   "tom_tat": "(Dân trí) - UBND xã Ba Vì (Hà Nội) tổ chức hội nghị báo cáo, xin ý kiến các cơ quan, đơn vị về quy hoạch Công viên Safari Ba Vì. Địa phương cũng triển khai lấy ý kiến cộng đồng dân cư đối với đồ án quy hoạch.",
-   "nguon": "Dân trí",
-   "gio": "21:22 28/12",
-   "nhom": "Dự án & hạ tầng"
-  },
-  {
-   "tieu_de": "Vì sao nước từ nhà máy sạch, về đến chung cư, khu tập thể lại thành nước 'bẩn'?",
-   "link": "https://cafef.vn/vi-sao-nuoc-tu-nha-may-sach-ve-den-chung-cu-khu-tap-the-lai-thanh-nuoc-ban-188261228153627678.chn",
-   "tom_tat": "Bể ngầm chung cư cũ ít được thau rửa làm mất Clo dư gây tái nhiễm khuẩn, cùng đường ống đóng cặn từ trước năm 1990 khiến người dân nhiều nơi hứng cảnh nước yếu, tiềm ẩn rủi ro sức khỏe. Đồ án quy hoạch cấp nước 100 năm đ",
+   "tieu_de": "Nhà ở xã hội Tiên Dương 1 (Viglacera): Công bố 2.931 căn hộ, nhận hồ sơ từ Quý I/2027",
+   "link": "https://cafef.vn/nha-o-xa-hoi-tien-duong-1-viglacera-cong-bo-2931-can-ho-nhan-ho-so-tu-quy-i-2027-188261229073614247.chn",
+   "tom_tat": "Chủ đầu tư Vihoce Tiên Dương vừa chính thức công bố công khai toàn bộ thông tin Dự án Khu nhà ở xã hội Tiên Dương 1 tại xã Phúc Thịnh, Hà Nội (Đông Anh cũ). Với quy mô 2.931 căn hộ, dự án sẽ bắt đầu tiếp nhận hồ sơ mua, ",
    "nguon": "CafeF",
-   "gio": "16:34 28/12",
-   "nhom": "Dự án & hạ tầng"
+   "gio": "08:28 29/12",
+   "nhom": "Dự án & hạ tầng",
+   "the": [
+    "căn hộ",
+    "hà nội",
+    "nhà ở xã hội",
+    "dự án"
+   ]
   },
   {
-   "tieu_de": "Lộ diện phương án thiết kế khu căn hộ thương mại giá từ 4x triệu/m2 tại dự án 100.000 tỷ của liên danh Sunshine Group",
-   "link": "https://cafef.vn/lo-dien-phuong-an-thiet-ke-khu-can-ho-thuong-mai-gia-tu-4x-trieu-m2-tai-du-an-100000-ty-cua-lien-danh-sunshine-group-188261228133153158.chn",
-   "tom_tat": "Những hình ảnh vừa được công bố của Handico Sunshine New Ha Noi hé lộ diện mạo một khu đô thị đa mục tiêu kiểu mẫu, nơi nhà ở chất lượng cao giá hợp lý được phát triển đồng bộ với công viên, trường học, bệnh viện và khôn",
-   "nguon": "CafeF",
-   "gio": "13:32 28/12",
-   "nhom": "Dự án & hạ tầng"
-  },
-  {
-   "tieu_de": "Flamingo tham vọng xây đô thị thông minh thế hệ mới có AI, robot, xe tự lái và cả cộng đồng ô tô bay đầu tiên thế giới...ngay cạnh siêu dự án Vinhomes Cổ Loa của tỷ phú Phạm Nhật Vượng",
-   "link": "https://cafef.vn/flamingo-tham-vong-xay-do-thi-thong-minh-the-he-moi-tai-ha-noi-co-ai-robot-xe-tu-lai-va-ca-cong-dong-o-to-bay-dau-tien-the-gioi-188261228101143638.chn",
-   "tom_tat": "Không dừng ở nhà thông minh hay những tiện ích điều khiển bằng điện thoại, Flamingo đang tham vọng đưa một hệ sinh thái công nghệ quốc tế vào dự án tại Hà Nội, với AI, robot, xe tự hành, trung tâm điều hành đô thị và cả ",
-   "nguon": "CafeF",
-   "gio": "10:11 28/12",
-   "nhom": "Dự án & hạ tầng"
-  },
-  {
-   "tieu_de": "Cận cảnh hai cầu vượt trên đường Vành đai 1 Hà Nội trước ngày về đích",
-   "link": "https://cafef.vn/can-canh-hai-cau-vuot-tren-duong-vanh-dai-1-ha-noi-truoc-ngay-ve-dich-188261228092946737.chn",
-   "tom_tat": "Những ngày cuối năm 2026, công trường đường Vành đai 1 đoạn Hoàng Cầu - Voi Phục đang thi công khẩn trương. Cầu vượt Láng Hạ - Giảng Võ đã cơ bản hoàn thành kết cấu chính, dự kiến về đích ngày 31/12.",
-   "nguon": "CafeF",
-   "gio": "09:32 28/12",
-   "nhom": "Dự án & hạ tầng"
-  },
-  {
-   "tieu_de": "Cô gái 27 tuổi khoe căn hộ 100m² sau 5 tháng cải tạo: Không cần nội thất xa hoa, đẹp đến mức chẳng muốn ra khỏi nhà",
-   "link": "https://cafef.vn/co-gai-27-tuoi-khoe-can-ho-100m-sau-5-thang-cai-tao-khong-can-noi-that-xa-hoa-dep-den-muc-chang-muon-ra-khoi-nha-188261227080811925.chn",
-   "tom_tat": "Không sử dụng những món nội thất đắt đỏ hay áp dụng các xu hướng thiết kế cầu kỳ, cô gái 27 tuổi ở An Huy (Trung Quốc) vẫn khiến nhiều người xuýt xoa khi chia sẻ hình ảnh căn hộ mới của mình. Sự kết hợp giữa màu sắc, chấ",
-   "nguon": "CafeF",
-   "gio": "00:07 28/12",
-   "nhom": "Dự án & hạ tầng"
-  },
-  {
-   "tieu_de": "Bị thu hồi toàn bộ 400m2 đất ở, gia đình có được bố trí tái định cư?",
-   "link": "https://cafef.vn/bi-thu-hoi-toan-bo-400m2-dat-o-gia-dinh-co-duoc-bo-tri-tai-dinh-cu-188261228153749853.chn",
-   "tom_tat": "Bộ Nông nghiệp và Môi trường trả lời trường hợp gia đình có 2 thửa đất đủ điều kiện bồi thường đất ở, bị thu hồi toàn bộ để thực hiện dự án Khu liên hợp thể thao tỉnh nhưng không được bố trí đất tái định cư.",
-   "nguon": "CafeF",
-   "gio": "16:14 28/12",
-   "nhom": "Dự án & hạ tầng"
-  },
-  {
-   "tieu_de": "Điểm sáng bất động sản: Cú hích hạ tầng, nhà ở xã hội",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSEpOeU05ZThIY0xkczd2NzZDNllxeEthZ1o4NV9ZaUdQNHlSZTFPeWx5WWpRd3VGRXNfd1ZrZkJmZzd1Zk9Gdm5HV1ZQRm0yQ0xqakhXdlJvT0NlVFc2Z2FJZVVzOHBoSkwySERERC1WdTgxeVhmUlZpanNhNUI3eWU1X2FXbDJrdEluVzlmTzN2SEdlOHc?oc=5",
+   "tieu_de": "HoREA: Gần 40 ngàn căn hộ tồn kho nằm ở Hưng Yên và Hà Nội",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZHdMRllJNFVwVmNKMDBNcnZ1aENxelM1alc2Q0pKdmVWZVhfVFVJM2ZDQXVmelVjckVIc0gyU19VVzVBVGtpSy1aTmNTVngtT1JRTEpURU9Qc0JWcElFS0ZySG9LazVEeDdmV1pyMk0zTmdyaWtwc050ZFdna2wxM3QzcTY3VW0xRC0wLTBnTXAxMi1nSlJsRkJQd0cxaXI4UG9hdzB3?oc=5",
    "tom_tat": "",
-   "nguon": "Tạp chí Doanh nhân trẻ",
-   "gio": "15:21 28/12",
-   "nhom": "Dự án & hạ tầng"
+   "nguon": "Vietstock",
+   "gio": "08:19 29/12",
+   "nhom": "Tin khác",
+   "the": [
+    "căn hộ",
+    "hà nội"
+   ]
   },
   {
-   "tieu_de": "Siêu dự án tỷ USD đầu tiên của Tập đoàn Trump tại Việt Nam được dự báo bán biệt thự với giá 100-200 triệu đồng/m2",
-   "link": "https://cafef.vn/sieu-du-an-ty-usd-dau-tien-cua-tap-doan-trump-tai-viet-nam-duoc-du-bao-ban-biet-thu-voi-gia-100-200-trieu-dong-m2-188261228141755715.chn",
-   "tom_tat": "Dự án Trump International Hung Yen có quy mô 889 ha, trong đó chỉ khoảng 100 ha đất được quy hoạch làm sản phẩm thương mại.",
+   "tieu_de": "Ra mắt Sky Tower B - mảnh ghép cuối của dự án Masteri Sky Quarter",
+   "link": "https://tuoitre.vn/ra-mat-sky-tower-b-manh-ghep-cuoi-cua-du-an-masteri-sky-quarter-100261226162816619.htm",
+   "tom_tat": "Masterise Group chính thức giới thiệu Sky Tower B - mảnh ghép cuối cùng của dự án Masteri Sky Quarter, bộ sưu tập phong cách sống Masteri tại trung tâm Wonder City, Hà Nội.",
+   "nguon": "Tuổi Trẻ",
+   "gio": "10:36 29/12",
+   "nhom": "Dự án & hạ tầng",
+   "the": [
+    "hà nội",
+    "dự án"
+   ]
+  },
+  {
+   "tieu_de": "‘Kiên tâm khởi sắc’: Masterise Group tri ân hơn 2500 khách hàng Global Gate, Hà Nội",
+   "link": "https://tuoitre.vn/kien-tam-khoi-sac-masterise-group-tri-an-hon-2500-khach-hang-global-gate-ha-noi-100261226135717614.htm",
+   "tom_tat": "Ngày 20-12, Masterise Group tổ chức sự kiện “Kiên tâm khởi sắc” với sự tham dự của hơn 2500 khách hàng. Chương trình như một lời tri ân gửi tới khách hàng, đồng thời mở ra góc nhìn về những giá trị đang dần thành hình tạ",
+   "nguon": "Tuổi Trẻ",
+   "gio": "10:36 29/12",
+   "nhom": "Tin khác",
+   "the": [
+    "hà nội"
+   ]
+  },
+  {
+   "tieu_de": "Quản lý vận hành là ‘biến số’ quyết định giá trị chung cư sau 10 - 15 năm",
+   "link": "https://tuoitre.vn/quan-ly-van-hanh-la-bien-so-quyet-dinh-gia-tri-chung-cu-sau-10-15-nam-100261225170108014.htm",
+   "tom_tat": "Cùng một phân khúc, chất lượng xây dựng và mặt bằng giá ban đầu, nhưng sau 10 - 15 năm, hai chung cư có thể có giá trị chuyển nhượng, cho thuê rất khác nhau nhờ chất lượng quản lý, vận hành và bảo trì trong suốt quá trìn",
+   "nguon": "Tuổi Trẻ",
+   "gio": "10:36 29/12",
+   "nhom": "Tin khác",
+   "the": [
+    "chung cư",
+    "cho thuê"
+   ]
+  },
+  {
+   "tieu_de": "Hà Nội sắp mở bán hàng nghìn căn nhà ở xã hội, giá gần 30 triệu đồng/m²",
+   "link": "https://tuoitre.vn/ha-noi-sap-mo-ban-hang-nghin-can-nha-o-xa-hoi-gia-gan-30-trieu-dong-m-100261225095245695.htm",
+   "tom_tat": "Hơn 2.600 căn nhà ở xã hội tại dự án Tiên Dương 1 dự kiến tiếp nhận hồ sơ đăng ký mua từ quý 1-2027, với giá tạm tính gần 29,9 triệu đồng/m². Cùng đó, dự án nhà ở xã hội của Tập đoàn FLC tại phường Đại Mỗ cũng chuẩn bị m",
+   "nguon": "Tuổi Trẻ",
+   "gio": "10:36 29/12",
+   "nhom": "Giá & thị trường căn hộ",
+   "the": [
+    "hà nội",
+    "nhà ở xã hội",
+    "dự án",
+    "mở bán"
+   ]
+  },
+  {
+   "tieu_de": "Vì sao thương hiệu xa xỉ sẵn sàng trả từ 300-350 USD thuê mỗi m² mặt bằng ở Hà Nội và TP.HCM?",
+   "link": "https://tuoitre.vn/vi-sao-thuong-hieu-xa-xi-san-sang-tra-tu-300-350-usd-thue-moi-m-mat-bang-o-ha-noi-va-tphcm-10026122508251914.htm",
+   "tom_tat": "Một mặt bằng tầng trệt ở trung tâm TP.HCM hay Hà Nội có thể được thuê với giá 300-350 USD/m² mỗi tháng.",
+   "nguon": "Tuổi Trẻ",
+   "gio": "10:36 29/12",
+   "nhom": "Tin khác",
+   "the": [
+    "hà nội"
+   ]
+  },
+  {
+   "tieu_de": "Hà Nội hướng tới mục tiêu nước máy uống trực tiếp tại vòi từ năm 2045",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ2NhU1FSelZqYjJyVG9POHctTHJYNlQ3ZW9ZUmF3MkFVQUY1UWtxSDNQakZwVk1BLWZyYk0zZGVmWlpSRXRHZW9JYlIzZWJ2T014OEp3aFdPeFBWZnB1aFBTOUZjVDl2b29hNkZ2blYzUjktWU5pajBZSGltT2dOaUQxUjJPUVhPWjNBRVEwRV94QzNCVWZ6TnFFMXp4aUc3TlZQcGpQWGhNUQ?oc=5",
+   "tom_tat": "",
+   "nguon": "moitruong.net.vn",
+   "gio": "10:02 29/12",
+   "nhom": "Tin khác",
+   "the": [
+    "hà nội"
+   ]
+  },
+  {
+   "tieu_de": "Dòng tiền dịch chuyển mạnh sang chung cư và khu vực kết nối hạ tầng giao thông công cộng",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRkpkeFdMUmR4WG4tZDAyUU9nOXFra1VhVldSRWZPVkgwaXdIRXMwbWhfc0kyQlZ1YXFGZldzWnYwSU9pY0xxdlhMUkNqQk5EUDJJM05xTWdVbk5yazBCVi1YQnNNbGlnTVRLQzMycUV2ekNPcXAtUUZBWXJWUVFzVnBtZVV4ZGR6ekFtYUJWM3MyREdicWNHc0YtZHdYSHhqWjVJS0NsalZjXzFsNW1ucDcxWUctSWh1eDFzdG9YSFpvM0VjWkN3?oc=5",
+   "tom_tat": "",
    "nguon": "CafeF",
-   "gio": "14:32 28/12",
-   "nhom": "Dự án & hạ tầng"
+   "gio": "09:51 29/12",
+   "nhom": "Dự án & hạ tầng",
+   "the": [
+    "chung cư",
+    "hạ tầng"
+   ]
   },
   {
-   "tieu_de": "Căn hộ 80 m2 được 'làm mềm' bằng những đường cong",
-   "link": "https://vnexpress.net/can-ho-80-m2-duoc-lam-mem-bang-nhung-duong-cong-5160770.html",
-   "tom_tat": "Mong muốn không gian sống thông thoáng nhưng vẫn đủ hai phòng ngủ, gia chủ chọn thiết kế mở, kết hợp bo cong các vách ngăn và đồ nội thất.",
-   "nguon": "VnExpress",
-   "gio": "05:51 28/12",
-   "nhom": "Sống & cải tạo căn hộ"
+   "tieu_de": "Tồn kho chung cư đạt 70.609 căn: Hàng 'ế' hay vượt khả năng chi trả?",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGstR0R2d2dZNWFTdWFLak4yclI2N1lvVGcxRmhuUVU2Sjh0dTZvclNiVExoQTlnMmJLb2V3S0NuWWl2UjUzbmdVcEFXTE5rRVhQT0QtVkJDQXZ4QzQ4QUF1eEd4LWFVaTJpUy1FZkEyMlVFallrT0dKekg1Z1JoZXdFRHNmQ3VyN0ozdnlIbWN4QUNST3FHemo0cVpCd3JkU0tnV1dJdHI?oc=5",
+   "tom_tat": "",
+   "nguon": "Báo Tuổi Trẻ",
+   "gio": "09:32 29/12",
+   "nhom": "Tin khác",
+   "the": [
+    "chung cư"
+   ]
   },
   {
-   "tieu_de": "HoREA: Hơn 70.000 căn chung cư tồn kho",
-   "link": "https://vnexpress.net/horea-hon-70-000-can-chung-cu-ton-kho-5160805.html",
-   "tom_tat": "Tính đến cuối tháng 11, lượng tồn kho chung cư vượt 70.600 căn, tăng hơn 300% so với cùng kỳ, tập trung ở Hưng Yên, Hà Nội, Đà Nẵng.",
-   "nguon": "VnExpress",
-   "gio": "08:32 28/12",
-   "nhom": "Tin khác"
+   "tieu_de": "Lợi thế kép từ giá trị an cư và tiềm năng cho thuê căn hộ Destino Centro",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbTFnd1J3NzBzWDdUVXF1ekRXTEIzZmV5UXJjVDdHaTNBN0pHMjZIT1hmRDNQTzhmcm9Ka1NUcjhXVXJ1anVTVklSTWVVUmV2a2lqZko3akF5Z2ZhOHRMUnk5WVRmMDduZWlwSlkxNzhEOVpJdUotNTJJSXU1NWNPcVhNU2RBY3FnMThiSjZpZGc2M0FsMklLaG1rUQ?oc=5",
+   "tom_tat": "",
+   "nguon": "Vietnam.vn",
+   "gio": "09:22 29/12",
+   "nhom": "Tin khác",
+   "the": [
+    "căn hộ",
+    "cho thuê"
+   ]
   },
   {
-   "tieu_de": "Hé lộ những tuyến phố \"vừa ở, vừa kinh doanh\" mang đậm chất Hà Nội tại đại đô thị 465ha của liên danh Sunshine Group",
-   "link": "https://cafef.vn/he-lo-nhung-tuyen-pho-vua-o-vua-kinh-doanh-mang-dam-chat-ha-noi-tai-dai-do-thi-465ha-cua-lien-danh-sunshine-group-188261228154218202.chn",
-   "tom_tat": "Những dãy nhà phố \"vừa ở vừa kinh doanh\" mang dấu ấn kiến trúc Đông Dương giữa không gian sinh thái trải dài bên 70 ha mặt nước đang dần hé lộ diện mạo khu thấp tầng tại Handico Sunshine New Ha Noi - đại đô thị đa mục ti",
-   "nguon": "CafeF",
-   "gio": "15:42 28/12",
-   "nhom": "Tin khác"
-  },
-  {
-   "tieu_de": "Công an Hà Nội thông tin vụ cháy 1.000m2 nhà xưởng",
-   "link": "https://cafef.vn/cong-an-ha-noi-thong-tin-vu-chay-1000m2-nha-xuong-188261228093022254.chn",
-   "tom_tat": "Đám cháy xảy ra tại nhà xưởng của Công ty EDH, thuộc Cụm công nghiệp Ngọc Hồi, thiêu rụi khoảng 1.000m2, không gây thiệt hại về người.",
-   "nguon": "CafeF",
-   "gio": "10:13 28/12",
-   "nhom": "Tin khác"
-  },
-  {
-   "tieu_de": "Căn hộ nhỏ vẫn có thể rực rỡ đón Tết",
-   "link": "https://cafef.vn/can-ho-nho-van-co-the-ruc-ro-don-tet-188261228075939065.chn",
-   "tom_tat": "Diện tích hạn chế không phải là trở ngại khi trang trí nhà đón Tết. Việc lựa chọn đúng vị trí, kích thước và số lượng đồ trang trí sẽ giúp căn hộ nhỏ có thêm sắc xuân mà vẫn giữ được sự rộng rãi, thuận tiện trong sinh ho",
-   "nguon": "CafeF",
-   "gio": "08:59 28/12",
-   "nhom": "Tin khác"
+   "tieu_de": "Địa ốc 24H: Cả nước có 70.000 căn chung cư tồn kho; đề xuất NƠXH tồn kho sau 5 năm có thể bán như nhà thương mại",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWU94dEppV3NjN09Fb3g0RVlNN21uZG56R2JoM0hUTTlMNGZVdktyQXR6NklsOWtvVWpwVzduMEJDR25mSUpfRDJyd2o5eGxfV1BKeVVTcmdpenh1bmZFMms4N00xNExla25qRmxWWWM2R0Y4dXpGY1ZiMUszNUhJbnhYVldwcjNZeGYwSHZxcjQ5bEhyUDNzSl84Znp3RDVBV0ZqMEtrd1lIQTExMEg2RjB3Q1phak9IMEZWWmRhMTJlTExJX0dheXhSSHlyU0FYUkduRkFxbjNLRjJ2NkhJ?oc=5",
+   "tom_tat": "",
+   "nguon": "Báo Tiền Phong",
+   "gio": "09:19 29/12",
+   "nhom": "Tin khác",
+   "the": [
+    "chung cư"
+   ]
   }
  ],
+ "thi_truong": {
+  "bang": [
+   [
+    "USD Vietcombank",
+    25760.0,
+    26170.0,
+    "đồng"
+   ],
+   [
+    "Vàng thế giới",
+    null,
+    3606.1,
+    "USD/oz"
+   ]
+  ],
+  "nguon": [
+   "Vietcombank",
+   "gold-api.com"
+  ],
+  "luc": "10:36 29/12"
+ },
  "y_tuong": [
   {
    "dinh_dang": "TikTok 60s",
-   "tieu_de": "Giá & thị trường căn hộ: Căn hộ 4 tỷ đồng giảm 600 triệu, người mua vẫn cân nhắc vay ngân hàng",
-   "hook": "Giá chung cư lại có biến — người mua nên làm gì lúc này?",
-   "goc": "Giải thích tin bằng 3 ý: chuyện gì xảy ra, ảnh hưởng tới người mua ở thật, nên chờ hay nên mua.",
-   "cta": "Comment 'TƯ VẤN' hoặc nhắn Zalo để Hoàng Lan phân tích căn hộ của bạn.",
-   "link": "https://dantri.com.vn/bat-dong-san/can-ho-4-ty-dong-giam-600-trieu-nguoi-mua-van-can-nhac-vay-ngan-hang-20261228100819340.htm",
-   "nguon_tin": "Dân trí"
-  },
-  {
-   "dinh_dang": "Fanpage",
-   "tieu_de": "Tin khác: HoREA: Hơn 70.000 căn chung cư tồn kho",
-   "hook": "Tin nóng thị trường nhà đất sáng nay",
-   "goc": "Bài post tóm tắt 3 tin đáng chú ý, hỏi ý kiến người theo dõi.",
-   "cta": "Comment 'TƯ VẤN' hoặc nhắn Zalo để Hoàng Lan phân tích căn hộ của bạn.",
-   "link": "https://vnexpress.net/horea-hon-70-000-can-chung-cu-ton-kho-5160805.html",
-   "nguon_tin": "VnExpress"
-  },
-  {
-   "dinh_dang": "TikTok 60s",
-   "tieu_de": "Dự án & hạ tầng: Ba Vì xin ý kiến quy hoạch chi tiết dự án Safari gần 300ha",
+   "tieu_de": "Dự án & hạ tầng: Yêu cầu chủ đầu tư CT6 Kiến Hưng dự thảo phương án di dời 135 căn nhà, căn hộ trong 10 ngày",
    "hook": "Khu này sắp có hạ tầng mới — căn hộ quanh đây có đáng mua?",
    "goc": "Chỉ bản đồ, nêu ưu/nhược, nhấn mạnh 'tin hạ tầng ≠ giá tăng ngay'.",
    "cta": "Comment 'TƯ VẤN' hoặc nhắn Zalo để Hoàng Lan phân tích căn hộ của bạn.",
-   "link": "https://dantri.com.vn/bat-dong-san/ba-vi-xin-y-kien-quy-hoach-chi-tiet-du-an-safari-gan-300ha-20261228195313067.htm",
-   "nguon_tin": "Dân trí"
+   "link": "https://tuoitre.vn/yeu-cau-chu-dau-tu-ct6-kien-hung-du-thao-phuong-an-di-doi-135-can-nha-can-ho-trong-10-ngay-100261224132733337.htm",
+   "nguon_tin": "Tuổi Trẻ"
   },
   {
-   "dinh_dang": "YouTube 5–8 phút",
-   "tieu_de": "Tài chính & lãi suất: Mitsubishi Corporation đồng hành cùng người Việt mua nhà không lo lãi suất đến năm 2031",
-   "hook": "Lãi suất thay đổi — khoản vay 2 tỷ của bạn sẽ trả thêm bao nhiêu mỗi tháng?",
-   "goc": "Mở công cụ tính lãi vay trên web, demo trực tiếp 2 kịch bản lãi suất.",
+   "dinh_dang": "Fanpage",
+   "tieu_de": "Tin khác: Chung cư Việt: Từ 'có chỗ ở' đến sống chất lượng",
+   "hook": "Tin nóng thị trường nhà đất sáng nay",
+   "goc": "Bài post tóm tắt 3 tin đáng chú ý, hỏi ý kiến người theo dõi.",
    "cta": "Comment 'TƯ VẤN' hoặc nhắn Zalo để Hoàng Lan phân tích căn hộ của bạn.",
-   "link": "https://dantri.com.vn/bat-dong-san/mitsubishi-corporation-dong-hanh-cung-nguoi-viet-mua-nha-khong-lo-lai-suat-den-nam-2031-20261228170820221.htm",
-   "nguon_tin": "Dân trí"
+   "link": "https://tuoitre.vn/chung-cu-viet-tu-co-cho-o-den-song-chat-luong-100261222162235024.htm",
+   "nguon_tin": "Tuổi Trẻ"
   },
   {
-   "dinh_dang": "TikTok trước–sau",
-   "tieu_de": "Sống & cải tạo căn hộ: Căn hộ 80 m2 được 'làm mềm' bằng những đường cong",
-   "hook": "Căn hộ cũ 'lột xác' chỉ với vài hạng mục này",
-   "goc": "Dùng ảnh/video căn hộ thực tế, so sánh trước–sau.",
+   "dinh_dang": "TikTok 60s",
+   "tieu_de": "Giá & thị trường căn hộ: Hà Nội sắp mở bán hàng nghìn căn nhà ở xã hội, giá gần 30 triệu đồng/m²",
+   "hook": "Giá chung cư lại có biến — người mua nên làm gì lúc này?",
+   "goc": "Giải thích tin bằng 3 ý: chuyện gì xảy ra, ảnh hưởng tới người mua ở thật, nên chờ hay nên mua.",
    "cta": "Comment 'TƯ VẤN' hoặc nhắn Zalo để Hoàng Lan phân tích căn hộ của bạn.",
-   "link": "https://vnexpress.net/can-ho-80-m2-duoc-lam-mem-bang-nhung-duong-cong-5160770.html",
-   "nguon_tin": "VnExpress"
+   "link": "https://tuoitre.vn/ha-noi-sap-mo-ban-hang-nghin-can-nha-o-xa-hoi-gia-gan-30-trieu-dong-m-100261225095245695.htm",
+   "nguon_tin": "Tuổi Trẻ"
   }
  ]
 }
