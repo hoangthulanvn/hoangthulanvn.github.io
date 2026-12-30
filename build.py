@@ -333,6 +333,7 @@ CAN = json.load(open(os.path.join(SRC, "data/can-ho.json"), encoding="utf-8"))
 DU_AN = {d["slug"]: d for d in CAN["du_an"]}
 TEN_DA = ", ".join(d["ten"] for d in CAN["du_an"])
 CAN_URL = "/can-ho-dang-ban-cho-thue/"
+CAN_NGAY = f"Căn bán cập nhật {CAN['cap_nhat']}, căn thuê cập nhật {CAN.get('cap_nhat_thue', CAN['cap_nhat'])}"
 
 
 def can_card(c):
@@ -368,7 +369,7 @@ def can_home():
     return f"""
 <section class="section alt" id="can-ho">
   <div class="wrap">
-    <div class="sec-head"><div><span class="eyebrow">Cập nhật {CAN['cap_nhat']}</span><h2>Căn đang bán, cho thuê giá tốt</h2>
+    <div class="sec-head"><div><span class="eyebrow">{CAN_NGAY}</span><h2>Căn đang bán, cho thuê giá tốt</h2>
     <p class="muted">{e(TEN_DA)}. Giá chủ nhà gửi, có thể thương lượng.</p></div>
     <a class="link-arrow" href="{CAN_URL}">Xem cả {len(CAN['can'])} căn {icon('arrow')}</a></div>
     <div class="{ {4: 'grid4', 5: 'grid5'}.get(len(DU_AN), 'grid3') }">{''.join(can_card(c) for c in chon)}</div>
@@ -381,7 +382,7 @@ def build_can():
     thue = [c for c in CAN["can"] if c["loai"] == "thue"]
     body = f"""
 <section class="page-head"><div class="wrap">
-  <span class="eyebrow">Cập nhật {CAN['cap_nhat']}</span>
+  <span class="eyebrow">{CAN_NGAY}</span>
   <h1>Căn hộ đang bán, cho thuê giá tốt</h1>
   <p class="lead-text">Mỗi dự án {e(TEN_DA)}, Hoàng Lan chọn ra 3 căn bán và 3 căn cho thuê có giá tốt nhất, từ 2 đến 4 phòng ngủ. Giá chủ nhà gửi, có thể thương lượng. Nhắn Zalo để nhận ảnh thật, video và hẹn xem nhà.</p>
 </div></section>
@@ -392,7 +393,7 @@ def build_can():
 </div></section>
 {lead_form()}"""
     page(CAN_URL, "Căn hộ đang bán, cho thuê giá tốt: " + TEN_DA, body, active="can",
-         desc="Căn 2, 3, 4 phòng ngủ đang bán và cho thuê giá tốt tại " + TEN_DA + ". Cập nhật " + CAN["cap_nhat"] + ".")
+         desc="Căn 2, 3, 4 phòng ngủ đang bán và cho thuê giá tốt tại " + TEN_DA + ". " + CAN_NGAY + ".")
 
 
 
@@ -457,7 +458,7 @@ def bang_theo_pn(d):
         rows += (f"<tr><td><b>{pn} PN</b></td><td>{khoang([r[0] for r in b], lambda x: so(x, 1)) + ' m²' if b else '–'}</td>"
                  f"<td>{len(b)}</td><td>{khoang([r[2] for r in b], ty) if b else '–'}</td><td>{ty(mb) if mb else '–'}</td>"
                  f"<td>{trm2(med([don_gia(r) for r in b])) if b else '–'}</td><td>{khoang([r[2] for r in t], tr) if t else '–'}</td><td>{ys}</td></tr>")
-    return f"""<div class="tbl-scroll"><table class="gia-tbl"><thead><tr><th>Loại căn</th><th>Diện tích</th><th>Số tin bán</th><th>Khoảng giá chào</th>
+    return f"""<div class="tbl-scroll"><table class="gia-tbl"><thead><tr><th>Loại căn</th><th>Diện tích</th><th>Số căn bán</th><th>Khoảng giá chào</th>
 <th>Giá trung vị</th><th>Đơn giá trung vị</th><th>Giá thuê/tháng</th><th>Lợi suất thuê*</th></tr></thead><tbody>{rows}</tbody></table></div>"""
 
 
@@ -470,19 +471,23 @@ def bang_ngan_sach(ds):
             m = [r for r in d["ban"] if lo <= r[2] < hi]
             if m:
                 pns = sorted({r[1] for r in m})
-                cells += f"<td><b>{len(m)} tin</b><br><small>{f'{pns[0]}–{pns[-1]}' if len(pns) > 1 else pns[0]} PN, {khoang([r[0] for r in m], lambda x: so(x, 0))} m²</small></td>"
+                cells += f"<td><b>{len(m)} căn</b><br><small>{f'{pns[0]}–{pns[-1]}' if len(pns) > 1 else pns[0]} PN, {khoang([r[0] for r in m], lambda x: so(x, 0))} m²</small></td>"
             else:
                 cells += "<td>–</td>"
         rows += f"<tr><td><b>{lab}</b></td>{cells}</tr>"
     return f'<div class="tbl-scroll"><table class="gia-tbl"><thead><tr><th>Ngân sách</th>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
 
 
+def gia_luu_y():
+    return f"<p><b>Lưu ý:</b> {e(GIA['luu_y'])}</p>" if GIA.get("luu_y") else ""
+
+
 def gia_cach_doc():
     return f"""<h2 id="cach-doc">Cách đọc bảng giá này</h2>
 <ul>
-<li><b>Đây là giá chào, không phải giá chốt.</b> Giá chủ nhà rao thường cao hơn giá giao dịch thật, nhất là với căn mới đăng. Khi đàm phán, nhiều căn còn bớt được một phần.</li>
-<li><b>Giá trung vị</b> là mức đứng giữa khi xếp các tin từ thấp đến cao. Mình dùng trung vị thay cho trung bình để vài căn quá đắt hay quá rẻ không kéo lệch con số.</li>
-<li><b>Đơn giá</b> = giá chào chia diện tích ghi trên tin. Có tin ghi diện tích tim tường, có tin ghi thông thủy, nên chỉ dùng để so sánh tương đối.</li>
+<li><b>Đây là giá chào, không phải giá chốt.</b> Giá chủ nhà đưa ra thường cao hơn giá giao dịch thật, nhất là với căn mới rao. Khi đàm phán, nhiều căn còn bớt được một phần.</li>
+<li><b>Giá trung vị</b> là mức đứng giữa khi xếp các căn từ thấp đến cao. Mình dùng trung vị thay cho trung bình để vài căn quá đắt hay quá rẻ không kéo lệch con số.</li>
+<li><b>Đơn giá</b> = giá chào chia diện tích chủ nhà báo. Có căn ghi diện tích tim tường, có căn ghi thông thủy, nên chỉ dùng để so sánh tương đối.</li>
 <li><b>Lợi suất thuê*</b> = giá thuê trung vị nhân 12 tháng, chia giá bán trung vị cùng loại căn. Con số này chưa trừ phí quản lý, thời gian trống nhà, thuế cho thuê và hao mòn nội thất.</li>
 <li>{e(GIA['ghi_chu_cach_lay'])}</li>
 </ul>
@@ -520,7 +525,7 @@ def build_gia():
 <section class="page-head"><div class="wrap"><nav class="crumbs"><a href="/">Trang chủ</a> / Giá chung cư</nav>
 <span class="eyebrow">Cập nhật {GIA['cap_nhat']}</span>
 <h1>Giá chung cư Cầu Giấy, Nam Từ Liêm tháng {GIA['thang']}</h1>
-<p class="lead-text">Hoàng Lan tổng hợp {n_ban} tin rao bán và {n_thue} tin cho thuê tại {e(ten_ds)}, rồi tính giá trung vị theo dự án, theo số phòng ngủ và theo ngân sách. Bảng cập nhật mỗi tháng.</p></div></section>
+<p class="lead-text">Hoàng Lan tổng hợp {n_ban} căn đang bán và {n_thue} tin cho thuê tại {e(ten_ds)}, rồi tính giá trung vị theo dự án, theo số phòng ngủ và theo ngân sách. Bảng cập nhật mỗi tháng.</p></div></section>
 <section class="section"><div class="wrap post-grid">
 {gia_side_toc(toc)}
 <div class="prose">
@@ -529,14 +534,15 @@ def build_gia():
 <li>Đơn giá trung vị cao nhất: <b>{e(dat_nhat['ten'])}</b> ({trm2(tt[dat_nhat['slug']]['med_dg'])}).</li>
 <li>Giá trung vị căn 3 phòng ngủ: từ {ty(min(m3.values()))} ({e(min(m3, key=m3.get))}) đến {ty(max(m3.values()))} ({e(max(m3, key=m3.get))}).</li>
 <li>Giá thuê trung vị cả {len(ds)} dự án: 2 ngủ khoảng {tr(med([r[2] for d in ds for r in d['thue'] if r[1] == 2]))}, 3 ngủ khoảng {tr(med([r[2] for d in ds for r in d['thue'] if r[1] == 3]))} mỗi tháng.</li></ul></div>
+{gia_luu_y()}
 <h2 id="theo-du-an">Giá chào bán theo dự án</h2>
-<div class="tbl-scroll"><table class="gia-tbl"><thead><tr><th>Dự án</th><th>Số tin bán</th><th>Khoảng giá chào</th><th>Giá trung vị</th><th>Đơn giá trung vị</th><th>Giá thuê trung vị</th></tr></thead><tbody>{rows}</tbody></table></div>
+<div class="tbl-scroll"><table class="gia-tbl"><thead><tr><th>Dự án</th><th>Số căn bán</th><th>Khoảng giá chào</th><th>Giá trung vị</th><th>Đơn giá trung vị</th><th>Giá thuê trung vị</th></tr></thead><tbody>{rows}</tbody></table></div>
 <p>Bấm tên dự án để xem bảng giá chi tiết theo từng loại căn, giá thuê và các căn Hoàng Lan đang có.</p>
 <h2 id="theo-pn">Giá trung vị theo số phòng ngủ</h2>
 <div class="tbl-scroll"><table class="gia-tbl"><thead><tr><th>Loại căn</th>{head}</tr></thead><tbody>{pn_rows}</tbody></table></div>
-<p>Ô có dấu “–” là loại căn có quá ít tin để tính.</p>
+<p>Ô có dấu “–” là loại căn có quá ít căn để tính.</p>
 <h2 id="ngan-sach">Ngân sách nào mua được căn nào</h2>
-<p>Số tin rao bán đang nằm trong từng khoảng ngân sách, kèm loại căn và diện tích thường gặp:</p>
+<p>Số căn đang bán nằm trong từng khoảng ngân sách, kèm loại căn và diện tích thường gặp:</p>
 {bang_ngan_sach(ds)}
 <p>Bạn có thể dùng <a href="/tien-ich/tinh-lai-vay/">công cụ tính lãi vay</a> để biết mỗi tháng phải trả bao nhiêu nếu vay một phần, và <a href="/tien-ich/thue-phi-sang-ten/">ước tính thuế phí sang tên</a> để cộng thêm chi phí giao dịch.</p>
 {gia_cach_doc()}
@@ -565,7 +571,7 @@ def build_gia_du_an(d, t):
 <section class="page-head"><div class="wrap"><nav class="crumbs"><a href="/">Trang chủ</a> / <a href="{GIA_URL}">Giá chung cư</a> / {e(d['ten'])}</nav>
 <span class="eyebrow">Cập nhật {GIA['cap_nhat']}</span>
 <h1>Bảng giá {e(d['ten'])} tháng {GIA['thang']}</h1>
-<p class="lead-text">{e(d['dia_chi'])}. Tổng hợp {t['n_ban']} tin rao bán và {t['n_thue']} tin cho thuê căn 2–4 phòng ngủ trong tháng.</p></div></section>
+<p class="lead-text">{e(d['dia_chi'])}. Tổng hợp {t['n_ban']} căn đang bán và {t['n_thue']} tin cho thuê, loại 2–4 phòng ngủ.</p></div></section>
 <section class="section"><div class="wrap post-grid">
 {gia_side_toc(toc)}
 <div class="prose">
@@ -577,6 +583,7 @@ def build_gia_du_an(d, t):
 </div>
 <h2 id="theo-pn">Giá theo loại căn</h2>
 {bang_theo_pn(d)}
+{gia_luu_y()}
 {nb}
 <h2 id="nhan-xet">Nhận xét của Hoàng Lan</h2>
 <p>{e(d['nhan_xet'])}</p>
@@ -601,7 +608,7 @@ def gia_home():
 <section class="section">
   <div class="wrap">
     <div class="sec-head"><div><span class="eyebrow">Giá chung cư tháng {GIA['thang']}</span><h2>Giá chào bán, cho thuê đang ở mức nào?</h2>
-    <p class="muted">Tổng hợp từ tin rao công khai và căn chủ nhà gửi, cập nhật {GIA['cap_nhat']}.</p></div>
+    <p class="muted">Giá bán từ bảng hàng căn đang bán, giá thuê từ tin công khai và căn chủ nhà gửi, cập nhật {GIA['cap_nhat']}.</p></div>
     <a class="link-arrow" href="{GIA_URL}">Xem bảng giá đầy đủ {icon('arrow')}</a></div>
     <div class="tbl-scroll"><table class="gia-tbl"><thead><tr><th>Dự án</th><th>Khoảng giá chào bán</th><th>Đơn giá trung vị</th><th>Giá thuê trung vị</th></tr></thead><tbody>{rows}</tbody></table></div>
   </div>

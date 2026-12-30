@@ -2,19 +2,19 @@ tieu_de: Review chung cư The Nine 9 Phạm Văn Đồng: căn 3PN, giá bán v�
 ngay: 2026-12-16
 chuyen_muc: review-du-an
 anh: nine/the-nine-3pn-phong-ngu-view.jpg
-tom_tat: Hoàng Lan review chung cư The Nine, số 9 Phạm Văn Đồng, Cầu Giấy: vị trí, chủ đầu tư GP.Invest, quy mô, căn 2PN và 3PN thực tế, giá bán và cho thuê tháng 12/2026, ưu nhược điểm và ai nên mua.
+tom_tat: Hoàng Lan review chung cư The Nine, số 9 Phạm Văn Đồng, Cầu Giấy: vị trí, chủ đầu tư GP.Invest, quy mô, căn 2PN và 3PN thực tế, giá bán và cho thuê tháng 1/2027, ưu nhược điểm và ai nên mua.
 du_an: The Nine
 vi_tri: Số 9 Phạm Văn Đồng, Cầu Giấy, Hà Nội (trước đây thuộc phường Mai Dịch, quận Cầu Giấy)
 chu_dau_tu: Công ty CP Đầu tư Bất động sản Toàn Cầu (GP.Invest)
 quy_mo: 1 tòa 30 tầng, 3 tầng hầm; tầng 1–6 là thương mại, văn phòng và tiện ích; khoảng 350 căn hộ từ tầng 7 trở lên
 ban_giao: Bàn giao căn hộ năm 2022, đợt sổ hồng đầu tiên trao từ đầu năm 2023
 loai_can: 2PN (khoảng 77–100 m²), 3PN (khoảng 92–142 m²)
-gia_tham_khao: 2PN khoảng 7,75–9 tỷ, 3PN phổ biến 8,8–10,9 tỷ (tháng 12/2026)
-nguon: thuviennhadat.vn, vneconomy.vn, diendandoanhnghiep.vn, tin rao công khai tháng 12/2026. Thông số có thể thay đổi, bạn nên kiểm tra lại hồ sơ khi giao dịch.
+gia_tham_khao: 2PN khoảng 8,2–9,75 tỷ, 3PN phổ biến 9,5–11,7 tỷ (tháng 1/2027)
+nguon: thuviennhadat.vn, vneconomy.vn, diendandoanhnghiep.vn, bảng hàng căn đang bán của Hoàng Lan ngày 30/12/2026, tin cho thuê tháng 12/2026. Thông số có thể thay đổi, bạn nên kiểm tra lại hồ sơ khi giao dịch.
 ---
-Trên trục Phạm Văn Đồng có khá nhiều chung cư, nhưng **The Nine** là một trong số ít tòa **mới bàn giao từ 2022, đã có sổ hồng**, căn 3 phòng ngủ rộng và giá thuê cao. Bài này mình tổng hợp thông tin dự án, kèm ảnh căn hộ thực tế và giá bán, giá thuê tháng 12/2026.
+Trên trục Phạm Văn Đồng có khá nhiều chung cư, nhưng **The Nine** là một trong số ít tòa **mới bàn giao từ 2022, đã có sổ hồng**, căn 3 phòng ngủ rộng và giá thuê cao. Bài này mình tổng hợp thông tin dự án, kèm ảnh căn hộ thực tế và giá bán, giá thuê tháng 1/2027.
 
-> **Trả lời nhanh:** The Nine hợp với gia đình cần căn **3 phòng ngủ 92–110 m²** trong tầm **khoảng 9–10 tỷ**, muốn ở chung cư mới, có sổ hồng, đi làm sang Cầu Giấy, Mỹ Đình hay ra Nội Bài đều thuận. Bù lại, đơn giá không còn rẻ (trung vị khoảng **94 triệu/m²**), và giá chào giữa các căn chênh nhau khá xa nên bạn cần so kỹ trước khi trả giá.
+> **Trả lời nhanh:** The Nine hợp với gia đình cần căn **3 phòng ngủ 92–110 m²** trong tầm **khoảng 9,5–11,7 tỷ**, muốn ở chung cư mới, có sổ hồng, đi làm sang Cầu Giấy, Mỹ Đình hay ra Nội Bài đều thuận. Bù lại, đơn giá không còn rẻ (trung vị khoảng **107 triệu/m²**), và giá chào giữa các căn chênh nhau khá xa nên bạn cần so kỹ trước khi trả giá.
 
 ## Vị trí và kết nối
 
@@ -59,19 +59,19 @@ Căn 2PN ở The Nine khá ít tin rao bán, diện tích khoảng **77–100 m�
 ![Phòng ngủ căn 2PN The Nine](/assets/img/nine/the-nine-2pn-phong-ngu.jpg)
 *Phòng ngủ căn 2PN có bàn trang điểm và kệ gỗ.*
 
-## Giá chào bán và cho thuê tháng 12/2026
+## Giá chào bán và cho thuê tháng 1/2027
 
-Mình tổng hợp 22 tin rao bán và 17 tin cho thuê trong tháng:
+Mình tổng hợp 13 căn đang bán trong bảng hàng ngày 30/12/2026 và 17 tin cho thuê tháng 12/2026. Bản trước lấy giá bán từ tin rao trên mạng, nên bạn đừng so hai kỳ để kết luận giá tăng:
 
 | Loại căn | Giá chào bán | Đơn giá | Giá thuê/tháng |
 |---|---|---|---|
-| 2PN 77–100 m² | 7,75 – 9 tỷ | khoảng 90–106 tr/m² | 16 – 19 tr |
-| 3PN 92–110 m² | phổ biến 8,8 – 10,9 tỷ | khoảng 85–105 tr/m² | 23 – 27 tr |
-| 3PN 131–142 m² | 12 – 13 tỷ | khoảng 85–99 tr/m² | 23 – 28 tr |
+| 2PN 77–78 m² | 8,2 – 9,75 tỷ | khoảng 106–125 tr/m² | 16 – 19 tr |
+| 3PN 91–117 m² | 9,5 – 11,7 tỷ | khoảng 96–122 tr/m² | 23 – 27 tr |
+| 3PN 131 m² | 15 tỷ | khoảng 115 tr/m² | 23 – 28 tr |
 
-Đơn giá trung vị khoảng **94 triệu/m²**, cao hơn The Zei (khoảng 82 triệu/m²) và Sudico (khoảng 66 triệu/m²), thấp hơn Mipec Rubik 360 (hơn 100 triệu/m²). Bù lại, **giá thuê căn 3PN quanh 23–25 triệu/tháng**, cao nhất trong 5 dự án mình đang theo dõi, nên tỷ suất cho thuê căn 3PN khoảng **2,9%/năm**. Chi tiết xem ở [bảng giá The Nine tháng này](/gia-chung-cu/the-nine/).
+Đơn giá trung vị khoảng **107 triệu/m²**, cao hơn The Zei (khoảng 99,5 triệu/m²) và Sudico (khoảng 71,5 triệu/m²), thấp hơn Mipec Rubik 360 (khoảng 115 triệu/m²). Bù lại, **giá thuê căn 3PN quanh 23–25 triệu/tháng**, cao nhất trong 6 dự án mình đang theo dõi, nên tỷ suất cho thuê căn 3PN khoảng **2,5%/năm**. Chi tiết xem ở [bảng giá The Nine tháng này](/gia-chung-cu/the-nine/).
 
-Một điểm cần lưu ý: có căn 103 m² chào 9,2 tỷ, nhưng cũng có căn cùng diện tích chào 11–12,9 tỷ. Mức chênh này thường đến từ tầng, hướng, view và nội thất, nhưng cũng có phần là giá "thả thử". Đừng lấy giá cao nhất làm mốc để trả giá.
+Một điểm cần lưu ý: cùng là căn 91,5 m² nhưng có căn chào 9,5 tỷ, có căn chào 11,2 tỷ. Mức chênh này thường đến từ tình trạng sổ, tầng, hướng, view và nội thất, nhưng cũng có phần là giá "thả thử". Đừng lấy giá cao nhất làm mốc để trả giá.
 
 ## Ưu điểm
 
@@ -89,7 +89,7 @@ Một điểm cần lưu ý: có căn 103 m² chào 9,2 tỷ, nhưng cũng có c
 
 ## The Nine hợp với ai?
 
-- Gia đình cần căn **3PN 92–110 m²** ở Cầu Giấy với ngân sách **khoảng 9–10 tỷ**, muốn chung cư mới.
+- Gia đình cần căn **3PN 92–110 m²** ở Cầu Giấy với ngân sách **khoảng 9,5–11,7 tỷ**, muốn chung cư mới.
 - Người làm việc ở Cầu Giấy, Mỹ Đình hoặc hay ra sân bay Nội Bài.
 - Người mua để cho thuê dài hạn, ưu tiên căn dễ cho thuê hơn là đơn giá rẻ.
 

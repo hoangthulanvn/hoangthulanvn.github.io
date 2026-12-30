@@ -1,34 +1,34 @@
-tieu_de: Review chung cư Iris Garden 30 Trần Hữu Dực: căn bán, cho thuê giá tốt tháng 12/2026
+tieu_de: Review chung cư Iris Garden 30 Trần Hữu Dực: căn bán, cho thuê giá tốt tháng 1/2027
 ngay: 2026-12-18
 chuyen_muc: review-du-an
 anh: iris/iris-garden-3pn-phong-khach.jpg
-tom_tat: Hoàng Lan review chung cư Iris Garden (30 Trần Hữu Dực, Nam Từ Liêm): vị trí, các tòa, căn 2PN và 3PN thực tế, giá bán và giá cho thuê tháng 12/2026, các căn đang có và ai nên mua.
+tom_tat: Hoàng Lan review chung cư Iris Garden (30 Trần Hữu Dực, Nam Từ Liêm): vị trí, các tòa, căn 2PN và 3PN thực tế, giá bán và giá cho thuê tháng 1/2027, các căn đang có và ai nên mua.
 du_an: Iris Garden
 vi_tri: 30 Trần Hữu Dực (đường K2 cũ), phường Từ Liêm (trước đây là Cầu Diễn, Nam Từ Liêm), Hà Nội
 chu_dau_tu: Dự án mang thương hiệu Vimefulland; thiết kế NKB Archi, tổng thầu thi công ECOBA
 quy_mo: Khu đất khoảng 2,25 ha, mật độ xây dựng khoảng 32%, 5 tòa CT1A, CT1B, CT2, CT3, CT4 cao 25–29 tầng, 3 tầng hầm, khoảng 1.128 căn hộ
 ban_giao: Từ giữa năm 2020 (tòa CT3, CT4 bàn giao trước)
 loai_can: 2PN (khoảng 60–66 m²), 3PN (khoảng 104–138 m²), duplex penthouse khoảng 190 m²
-gia_tham_khao: 2PN khoảng 4–4,5 tỷ, 3PN khoảng 6,8–8,5 tỷ; thuê 2PN 12–13,5 triệu, 3PN 132 m² khoảng 21 triệu/tháng (tháng 12/2026)
-nguon: thuviennhadat.vn, baodautu.vn, tin rao bán công khai trên batdongsan.com.vn và quỹ căn bán, cho thuê của Hoàng Lan tháng 12/2026. Thông số có thể thay đổi, bạn nên kiểm tra lại hồ sơ khi giao dịch.
+gia_tham_khao: 2PN khoảng 4,04–5,4 tỷ, 3PN khoảng 7–10,1 tỷ; thuê 2PN 12–13,5 triệu, 3PN 132 m² khoảng 21 triệu/tháng (tháng 1/2027)
+nguon: thuviennhadat.vn, baodautu.vn, bảng hàng căn đang bán của Hoàng Lan ngày 30/12/2026 và bảng hàng cho thuê tháng 12/2026. Thông số có thể thay đổi, bạn nên kiểm tra lại hồ sơ khi giao dịch.
 ---
-Nếu bạn muốn ở gần sân vận động Mỹ Đình, cần căn **2 phòng ngủ khoảng 4 tỷ** hoặc căn **3 phòng ngủ thật rộng 135 m² khoảng 8 tỷ**, thì **Iris Garden (30 Trần Hữu Dực)** là dự án nên đưa vào danh sách đi xem. Bài này mình tổng hợp thông tin dự án, ảnh căn hộ thực tế và **các căn đang bán, cho thuê tháng 12/2026** mà mình đang có.
+Nếu bạn muốn ở gần sân vận động Mỹ Đình, cần căn **2 phòng ngủ khoảng 4–5 tỷ** hoặc căn **3 phòng ngủ thật rộng 135 m² từ khoảng 8 tỷ**, thì **Iris Garden (30 Trần Hữu Dực)** là dự án nên đưa vào danh sách đi xem. Bài này mình tổng hợp thông tin dự án, ảnh căn hộ thực tế và **các căn đang bán, cho thuê tháng 1/2027** mà mình đang có.
 
-> **Trả lời nhanh:** Iris Garden là chung cư mới bàn giao từ năm 2020, có bể bơi, gym, công viên nội khu. Đơn giá chào bán khoảng **63 triệu/m²** (trung vị), mềm hơn nhiều so với các dự án mới quanh Mỹ Đình. Căn 2PN 60–65 m² khoảng **4–4,5 tỷ**, căn 3PN 135 m² khoảng **7,3–8,5 tỷ**. Cho thuê 2PN full đồ khoảng **12–13,5 triệu/tháng**.
+> **Trả lời nhanh:** Iris Garden là chung cư mới bàn giao từ năm 2020, có bể bơi, gym, công viên nội khu. Đơn giá chào bán khoảng **72,6 triệu/m²** (trung vị), mềm hơn nhiều so với các dự án mới quanh Mỹ Đình. Căn 2PN 61 m² khoảng **4,04–5,4 tỷ**, căn 3PN 104 m² khoảng **7–8,1 tỷ**, căn 3PN 135 m² từ **7,8 tỷ**. Cho thuê 2PN full đồ khoảng **12–13,5 triệu/tháng**.
 
 ## Căn đang bán, cho thuê tại Iris Garden
 
-Đây là 3 căn bán và 3 căn cho thuê giá tốt mình đang có ở Iris Garden, cập nhật ngày 24/12/2026. Giá chủ nhà gửi, có thể thương lượng.
+Đây là 3 căn bán và 3 căn cho thuê giá tốt mình đang có ở Iris Garden. Căn bán cập nhật ngày 30/12/2026, căn thuê cập nhật ngày 24/12/2026. Giá chủ nhà gửi, có thể thương lượng.
 
 **Căn đang bán**
 
 | Căn | Diện tích | Giá | Ghi chú |
 |---|---|---|---|
-| 3PN 2WC | 135 m² | **8,4 tỷ** | Full nội thất, sổ đỏ, chủ thiện chí |
-| 3PN 2WC | 135,8 m² | **8,5 tỷ** | Nhà đang trống, sổ đỏ, xem nhà dễ |
-| 2PN 2WC | 60,7 m² | **4 tỷ** | Nội thất chủ đầu tư, đang cho thuê |
+| 3PN 2WC, tòa CT4 | 104 m² | **7 tỷ** | Full nội thất, đang trống, sổ đỏ |
+| 3PN 2WC, tòa CT1A | 135,8 m² | **7,8 tỷ** | Nhà đang trống, sổ đỏ, xem nhà dễ |
+| 2PN 2WC, tòa CT4 | 61 m² | **4,04 tỷ** | Full nội thất, đang trống, sổ đỏ đang vay ngân hàng, người mua hỗ trợ rút sổ |
 
-Các căn đều có sổ đỏ và hợp đồng mua bán, mình hỗ trợ khách làm hồ sơ vay ngân hàng.
+Mình hỗ trợ khách kiểm tra sổ và làm hồ sơ vay ngân hàng. Với căn sổ đang vay, bạn đọc thêm bài [mua bán căn hộ đang thế chấp ngân hàng](/bai-viet/ban-can-ho-dang-the-chap-ngan-hang/).
 
 **Căn cho thuê**
 
@@ -80,7 +80,7 @@ Căn 3PN ở Iris Garden có hai nhóm: loại khoảng **104 m²** và loại l
 ![Phòng ngủ thứ ba căn 3PN Iris Garden](/assets/img/iris/iris-garden-3pn-phong-ngu-2.jpg)
 *Phòng ngủ còn lại, sàn gỗ, có điều hòa và quạt trần.*
 
-## Căn 2 phòng ngủ: 2 vệ sinh, giá khoảng 4 tỷ
+## Căn 2 phòng ngủ: 2 vệ sinh, giá từ khoảng 4 tỷ
 
 Căn 2PN phổ biến **60–66 m²**, đa số có **2 vệ sinh**. Đây là loại căn dễ bán lại và dễ cho thuê nhất ở dự án.
 
@@ -93,23 +93,23 @@ Căn 2PN phổ biến **60–66 m²**, đa số có **2 vệ sinh**. Đây là l
 ![Phòng ngủ căn 2PN Iris Garden](/assets/img/iris/iris-garden-2pn-phong-ngu.jpg)
 *Phòng ngủ căn 2PN.*
 
-## Giá chào bán và cho thuê tháng 12/2026
+## Giá chào bán và cho thuê tháng 1/2027
 
-Mình tổng hợp 13 tin rao bán công khai trong tháng, các căn chủ nhà gửi bán qua mình và các căn cho thuê trong bảng hàng của mình:
+Mình tổng hợp 17 căn đang bán trong bảng hàng ngày 30/12/2026 và các căn cho thuê tháng 12/2026. Bản trước lấy một phần giá bán từ tin rao trên mạng, nên bạn đừng so hai kỳ để kết luận giá tăng:
 
 | Loại căn | Giá chào bán | Đơn giá | Giá thuê/tháng |
 |---|---|---|---|
-| 2PN 60–65 m² | 4 – 4,5 tỷ | khoảng 62–73 tr/m² | 12 – 13,5 tr |
-| 3PN 104 m² | khoảng 6,8 tỷ | khoảng 65 tr/m² | – |
-| 3PN 135 m² | 7,3 – 8,5 tỷ | khoảng 54–63 tr/m² | 20,5 – 21 tr |
-| Duplex penthouse 190 m² | khoảng 15 tỷ | khoảng 79 tr/m² | – |
+| 2PN 60,7–61 m² | 4,04 – 5,4 tỷ | khoảng 66–89 tr/m² | 12 – 13,5 tr |
+| 3PN 104 m² | 7 – 8,1 tỷ | khoảng 67–78 tr/m² | – |
+| 3PN 135 m² | 7,8 – 10,1 tỷ | khoảng 57–75 tr/m² | 20,5 – 21 tr |
+| Duplex penthouse 185 m² | 17,5 – 18,2 tỷ | khoảng 94–98 tr/m² | – |
 
-Đơn giá trung vị khoảng **63 triệu/m²**, ngang Sudico và thấp hơn hẳn The Zei (khoảng 82 triệu/m²) hay The Nine (khoảng 94 triệu/m²). Với căn 2PN mua 4,1 tỷ và cho thuê 13 triệu/tháng, tỷ suất cho thuê khoảng **3,8%/năm** trước chi phí. Chi tiết xem ở [bảng giá Iris Garden tháng này](/gia-chung-cu/iris-garden/).
+Đơn giá trung vị khoảng **72,6 triệu/m²**, ngang Sudico và thấp hơn hẳn The Zei (khoảng 99,5 triệu/m²) hay The Nine (khoảng 107 triệu/m²). Với căn 2PN mua 4,6 tỷ và cho thuê 13 triệu/tháng, tỷ suất cho thuê khoảng **3,4%/năm** trước chi phí. Chi tiết xem ở [bảng giá Iris Garden tháng này](/gia-chung-cu/iris-garden/).
 
 ## Ưu điểm
 
 - **Chung cư mới, tiện ích đủ:** bể bơi, gym, công viên nội khu, trung tâm thương mại dưới chân tòa.
-- **Giá mềm so với khu Mỹ Đình:** căn 2PN 2WC khoảng 4 tỷ, căn 3PN 135 m² khoảng 7,3–8,5 tỷ.
+- **Giá mềm so với khu Mỹ Đình:** căn 2PN 2WC từ khoảng 4 tỷ, căn 3PN 104 m² từ khoảng 7 tỷ.
 - **Gần sân vận động Mỹ Đình, Keangnam**, nhiều căn có view pháo hoa.
 - **Dễ cho thuê:** căn 2PN full đồ luôn có khách thuê là gia đình trẻ, người đi làm khu Mỹ Đình, Phạm Hùng.
 
@@ -122,8 +122,8 @@ Mình tổng hợp 13 tin rao bán công khai trong tháng, các căn chủ nhà
 
 ## Iris Garden hợp với ai?
 
-- Vợ chồng trẻ, người mua lần đầu cần căn **2PN 2WC khoảng 4 tỷ** gần Mỹ Đình.
-- Gia đình đông người muốn căn **3PN 135 m² khoảng 8 tỷ**, có thể sửa thành 4 ngủ.
+- Vợ chồng trẻ, người mua lần đầu cần căn **2PN 2WC khoảng 4–5 tỷ** gần Mỹ Đình.
+- Gia đình đông người muốn căn **3PN 135 m² khoảng 8–10 tỷ**, có thể sửa thành 4 ngủ.
 - Người mua để **cho thuê**, nhắm khách gia đình trẻ và người đi làm khu Mỹ Đình.
 - Người cần **thuê** căn 2PN full đồ khoảng 12–13,5 triệu, vào ở ngay.
 

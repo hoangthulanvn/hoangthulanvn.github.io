@@ -40,8 +40,9 @@ Muốn nhận thông tin qua email: tạo form miễn phí tại formspree.io r�
 Cần Python: `pip install markdown` → `python build.py` → mở thư mục `public/`.
 
 ## Cập nhật bảng giá chung cư hằng tháng
-- Số liệu nằm trong `src/data/gia-chung-cu.json`. Mỗi dự án có danh sách `ban` (tin bán) và `thue` (tin thuê), mỗi dòng là `[diện tích m², số phòng ngủ, giá]` — giá bán tính bằng tỷ, giá thuê tính bằng triệu/tháng.
+- Số liệu nằm trong `src/data/gia-chung-cu.json`. Trường `luu_y` là dòng lưu ý hiện trên bảng giá, để trống thì ẩn. Mỗi dự án có danh sách `ban` (căn bán) và `thue` (tin thuê), mỗi dòng là `[diện tích m², số phòng ngủ, giá]` — giá bán tính bằng tỷ, giá thuê tính bằng triệu/tháng.
 - Đầu mỗi tháng: sửa `thang`, `cap_nhat`, `lan_sau`, thay các dòng giá mới và sửa đoạn `nhan_xet` của từng dự án. Web tự tính giá trung vị, đơn giá, bảng theo ngân sách và lợi suất cho thuê.
+- Căn đang bán, cho thuê nằm trong `src/data/can-ho.json`: `cap_nhat` là ngày cập nhật căn bán, `cap_nhat_thue` là ngày cập nhật căn thuê.
 - Thêm dự án mới: copy một khối dự án, đổi `slug`, `ten`, `dia_chi`… là có trang `/gia-chung-cu/<slug>/`.
 
 ## Thanh tin cậy, nhận xét khách hàng, video

@@ -2,19 +2,19 @@ tieu_de: Review chung cư Sudico Mỹ Đình Sông Đà: rộng, giá mềm, có
 ngay: 2026-12-15
 chuyen_muc: review-du-an
 anh: sudico/hoang-lan-tai-sudico.jpg
-tom_tat: Hoàng Lan review khu chung cư Sudico (KĐT Mỹ Đình Sông Đà), trục Phạm Hùng – Trần Văn Lai: vị trí, các tòa, căn 2PN và 3PN thực tế, giá bán và cho thuê tháng 12/2026, ưu nhược điểm và ai nên mua.
+tom_tat: Hoàng Lan review khu chung cư Sudico (KĐT Mỹ Đình Sông Đà), trục Phạm Hùng – Trần Văn Lai: vị trí, các tòa, căn 2PN và 3PN thực tế, giá bán và cho thuê tháng 1/2027, ưu nhược điểm và ai nên mua.
 du_an: Sudico Mỹ Đình (KĐT Mỹ Đình Sông Đà)
 vi_tri: Trục Phạm Hùng – Trần Văn Lai – Mễ Trì, phường Từ Liêm (trước đây là Mỹ Đình 1, Nam Từ Liêm), Hà Nội
 chu_dau_tu: Công ty CP Đầu tư Phát triển Đô thị và KCN Sông Đà (Sudico, nay là SJ Group)
 quy_mo: Khu đô thị khoảng 36,9 ha, gồm các tòa chung cư CT1, CT4, CT5, CT6, CT9, khu thấp tầng và biệt thự
 ban_giao: Các tòa chung cư xây dựng khoảng 2005–2007
 loai_can: 2PN (khoảng 57–102 m²), 3PN (khoảng 97–132 m²), 4PN và căn lớn (132–216 m²)
-gia_tham_khao: 2PN từ khoảng 4,1 tỷ, 3PN phổ biến 6–7,5 tỷ (tháng 12/2026)
-nguon: xmc.com.vn, betaviet.vn, tin rao công khai tháng 12/2026. Thông số có thể thay đổi, bạn nên kiểm tra lại hồ sơ khi giao dịch.
+gia_tham_khao: 2PN từ khoảng 4,6 tỷ, 3PN phổ biến 6,2–9 tỷ (tháng 1/2027)
+nguon: xmc.com.vn, betaviet.vn, bảng hàng căn đang bán của Hoàng Lan ngày 30/12/2026, tin cho thuê tháng 12/2026. Thông số có thể thay đổi, bạn nên kiểm tra lại hồ sơ khi giao dịch.
 ---
-Nhắc tới Mỹ Đình, nhiều người nghĩ ngay tới các tòa cao tầng mới. Nhưng nếu bạn cần **một căn rộng, giá mềm, ngay cạnh Phạm Hùng**, thì khu chung cư **Sudico (Khu đô thị Mỹ Đình Sông Đà)** là cái tên rất đáng đưa vào danh sách. Bài này mình tổng hợp thông tin dự án, kèm ảnh căn hộ thực tế và giá tháng 12/2026.
+Nhắc tới Mỹ Đình, nhiều người nghĩ ngay tới các tòa cao tầng mới. Nhưng nếu bạn cần **một căn rộng, giá mềm, ngay cạnh Phạm Hùng**, thì khu chung cư **Sudico (Khu đô thị Mỹ Đình Sông Đà)** là cái tên rất đáng đưa vào danh sách. Bài này mình tổng hợp thông tin dự án, kèm ảnh căn hộ thực tế và giá tháng 1/2027.
 
-> **Trả lời nhanh:** Sudico hợp với gia đình cần căn **3 phòng ngủ rộng 100 m² trở lên** trong tầm **6–7,5 tỷ**, muốn ở khu Mỹ Đình đã hình thành đầy đủ trường học, chợ, siêu thị. Bù lại, đây là chung cư xây từ khoảng 2005–2007 nên tiện ích nội khu đơn giản hơn chung cư mới, và bạn cần kiểm tra kỹ tình trạng từng căn, từng tòa trước khi mua.
+> **Trả lời nhanh:** Sudico hợp với gia đình cần căn **3 phòng ngủ rộng 100 m² trở lên** trong tầm **6,2–9 tỷ**, muốn ở khu Mỹ Đình đã hình thành đầy đủ trường học, chợ, siêu thị. Bù lại, đây là chung cư xây từ khoảng 2005–2007 nên tiện ích nội khu đơn giản hơn chung cư mới, và bạn cần kiểm tra kỹ tình trạng từng căn, từng tòa trước khi mua.
 
 ![Sân nội khu chung cư Sudico Mỹ Đình](/assets/img/sudico/sudico-san-noi-khu.jpg)
 *Sân nội khu: nhiều cây xanh, sân chơi trẻ em nằm giữa các dãy nhà.*
@@ -66,21 +66,22 @@ Căn 2PN có loại nhỏ **57–60 m²** và loại rộng **90–102 m²**. Lo
 
 Nhiều căn ở Sudico đã được chủ cải tạo lại nội thất, nên chất lượng giữa các căn chênh nhau khá nhiều. Đây là lý do bạn nên đi xem tận nơi, đừng chỉ nhìn giá.
 
-## Giá chào bán và cho thuê tháng 12/2026
+## Giá chào bán và cho thuê tháng 1/2027
 
-Mình tổng hợp 17 tin rao bán và 14 tin cho thuê trong tháng:
+Mình tổng hợp 27 căn đang bán trong bảng hàng ngày 30/12/2026 và 14 tin cho thuê tháng 12/2026. Bản trước lấy giá bán từ tin rao trên mạng, nên bạn đừng so hai kỳ để kết luận giá tăng:
 
 | Loại căn | Giá chào bán | Đơn giá | Giá thuê/tháng |
 |---|---|---|---|
-| 2PN 57–58 m² | 4,1 – 4,6 tỷ | khoảng 71–81 tr/m² | 11 – 12 tr (căn 60 m²) |
-| 3PN 97–132 m² | phổ biến 6 – 7,5 tỷ | khoảng 58–71 tr/m² | 13,5 – 16 tr |
-| 4PN 132–187 m² | 8,7 – 11 tỷ | khoảng 59–66 tr/m² | khoảng 16 tr |
+| 2PN 57–79 m² | 4,6 – 5,4 tỷ | khoảng 68–81 tr/m² | 11 – 12 tr (căn 60 m²) |
+| 3PN 97–114 m² | 6,2 – 9,5 tỷ | khoảng 61–85 tr/m² | 13,5 – 16 tr |
+| 3PN 132–142 m² | 7,5 – 10,3 tỷ | khoảng 57–76 tr/m² | – |
+| 4PN 125–183 m² | 8,8 – 15,8 tỷ | khoảng 70–86 tr/m² | khoảng 16 tr |
 
-Đơn giá trung vị khoảng **66 triệu/m²**, thuộc nhóm thấp nhất trong 5 dự án mình đang theo dõi giá, ngang [Iris Garden](/review-du-an/review-iris-garden-tran-huu-duc/) (khoảng 63 triệu/m²), so với khoảng 82 triệu/m² ở The Zei và hơn 100 triệu/m² ở Mipec Rubik 360. Chi tiết theo từng loại căn xem ở [bảng giá Sudico tháng này](/gia-chung-cu/sudico-my-dinh/).
+Đơn giá trung vị khoảng **71,5 triệu/m²**, thấp nhất trong 6 dự án mình đang theo dõi giá, ngang [Iris Garden](/review-du-an/review-iris-garden-tran-huu-duc/) (khoảng 72,6 triệu/m²), so với khoảng 99,5 triệu/m² ở The Zei và khoảng 115 triệu/m² ở Mipec Rubik 360. Chi tiết theo từng loại căn xem ở [bảng giá Sudico tháng này](/gia-chung-cu/sudico-my-dinh/).
 
 ## Ưu điểm
 
-- **Giá mềm, diện tích rộng:** cùng 6–7 tỷ, ở Sudico bạn có căn 3PN 100 m² trở lên.
+- **Giá mềm, diện tích rộng:** với khoảng 6,2–7 tỷ, ở Sudico bạn có căn 3PN 97–112 m².
 - **Vị trí lõi Mỹ Đình**, sát Phạm Hùng, tiện ích ngoại khu đầy đủ, nhiều trường học.
 - **Khu đã ở ổn định**, cộng đồng cư dân lâu năm, sân trong rộng và nhiều cây xanh.
 - **Nhiều căn đã có sổ đỏ**, thuận lợi khi vay ngân hàng và sang tên.
@@ -94,7 +95,7 @@ Mình tổng hợp 17 tin rao bán và 14 tin cho thuê trong tháng:
 
 ## Sudico hợp với ai?
 
-- Gia đình cần căn **3PN rộng** ở Mỹ Đình với ngân sách **6–7,5 tỷ**.
+- Gia đình cần căn **3PN rộng** ở Mỹ Đình với ngân sách **6,2–9 tỷ**.
 - Người mua lần đầu muốn có căn **2PN dưới 5 tỷ** gần trung tâm Mỹ Đình.
 - Gia đình có con nhỏ, cần gần trường học và muốn khu dân cư ổn định, yên tĩnh.
 

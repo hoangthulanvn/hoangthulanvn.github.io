@@ -4,6 +4,8 @@ chuyen_muc: kinh-nghiem-mua
 anh: sudico/sudico-san-khu-do-thi.jpg
 tom_tat: Bảng giá chào bán và cho thuê chung cư Mỹ Đình tháng 12/2026 tại The Zei và Sudico Mỹ Đình Sông Đà: giá theo loại căn, đơn giá/m², lợi suất cho thuê, so với Cầu Giấy và cách đọc giá trước khi đi xem.
 ---
+> **Đã có số liệu mới:** bài này là số liệu tháng 12/2026, tổng hợp từ tin rao trên mạng. Giá tháng 1/2027 xem ở [bảng giá chung cư mới nhất](/gia-chung-cu/).
+
 Tháng nào mình cũng tổng hợp lại giá chào bán và cho thuê ở các dự án mình theo sát. Bài này tóm tắt riêng **khu Mỹ Đình** tháng 12/2026, gồm 2 dự án: **The Zei** (8 Lê Đức Thọ) và **Sudico – Khu đô thị Mỹ Đình Sông Đà** (trục Phạm Hùng – Trần Văn Lai).
 
 > **Tóm tắt nhanh:** Ở Mỹ Đình tháng này, căn **2PN** có giá chào từ khoảng **4,1 tỷ** (Sudico, 57 m²) tới **7–7,5 tỷ** (The Zei, 84–93 m²). Căn **3PN** phổ biến **6–7,5 tỷ** ở Sudico và **8,5–8,85 tỷ** ở The Zei. Đơn giá trung vị: Sudico khoảng **66 triệu/m²**, The Zei khoảng **82 triệu/m²**.

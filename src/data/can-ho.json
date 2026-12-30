@@ -1,5 +1,6 @@
 {
-  "cap_nhat": "24/12/2026",
+  "cap_nhat": "30/12/2026",
+  "cap_nhat_thue": "24/12/2026",
   "du_an": [
     {
       "slug": "the-zei",
@@ -36,32 +37,32 @@
     {
       "du_an": "the-zei",
       "loai": "ban",
-      "pn": 3,
+      "pn": 2,
       "wc": 2,
-      "dien_tich": 110,
-      "gia": "8 tỷ",
-      "ghi_chu": "Full nội thất, ban công view pháo hoa",
-      "anh": "zei-ban-3pn-110.jpg"
+      "dien_tich": 84,
+      "gia": "7,55 tỷ",
+      "ghi_chu": "Full nội thất, đang trống, sổ đỏ, giá có thương lượng",
+      "anh": "zei-ban-2pn-90.jpg"
     },
     {
       "du_an": "the-zei",
       "loai": "ban",
       "pn": 3,
       "wc": 2,
-      "dien_tich": 95,
-      "gia": "7,5 tỷ",
-      "ghi_chu": "Thiết kế 3 ngủ 2 vệ sinh, chủ thiện chí",
+      "dien_tich": 104,
+      "gia": "8,8 tỷ",
+      "ghi_chu": "Nội thất cơ bản, đang cho thuê, hợp đồng mua bán (chưa có sổ)",
       "anh": "zei-ban-3pn-95.jpg"
     },
     {
       "du_an": "the-zei",
       "loai": "ban",
-      "pn": 2,
+      "pn": 3,
       "wc": 2,
-      "dien_tich": 90,
-      "gia": "7,2 tỷ",
-      "ghi_chu": "Full nội thất, tầng đẹp, chủ cắt lỗ",
-      "anh": "zei-ban-2pn-90.jpg"
+      "dien_tich": 104,
+      "gia": "9,55 tỷ",
+      "ghi_chu": "Thiết kế dual key, full nội thất, sổ đỏ, có slot ô tô, đang cho thuê",
+      "anh": "zei-ban-3pn-110.jpg"
     },
     {
       "du_an": "the-zei",
@@ -96,11 +97,21 @@
     {
       "du_an": "the-nine",
       "loai": "ban",
+      "pn": 2,
+      "wc": 2,
+      "dien_tich": "77,5",
+      "gia": "8,2 tỷ",
+      "ghi_chu": "Full nội thất, sổ đỏ, đang cho thuê 23 triệu/tháng, giá có thương lượng",
+      "anh": "nine-ban-2pn.jpg"
+    },
+    {
+      "du_an": "the-nine",
+      "loai": "ban",
       "pn": 3,
       "wc": 2,
-      "dien_tich": 100,
-      "gia": "9 tỷ",
-      "ghi_chu": "Nội thất cơ bản, tầng đẹp, có sổ",
+      "dien_tich": 99,
+      "gia": "9,5 tỷ",
+      "ghi_chu": "Nội thất cơ bản, hợp đồng mua bán (chưa có sổ), đang cho thuê 20 triệu/tháng",
       "anh": "nine-ban-3pn-100.jpg"
     },
     {
@@ -108,20 +119,10 @@
       "loai": "ban",
       "pn": 3,
       "wc": 2,
-      "dien_tich": 108,
-      "gia": "9,8 tỷ",
-      "ghi_chu": "Full nội thất, sẵn sổ, có slot xe",
+      "dien_tich": 100,
+      "gia": "10 tỷ",
+      "ghi_chu": "Full nội thất, đang trống, sổ đỏ, xem nhà dễ",
       "anh": "nine-ban-3pn-108.jpg"
-    },
-    {
-      "du_an": "the-nine",
-      "loai": "ban",
-      "pn": 3,
-      "wc": 2,
-      "dien_tich": 131,
-      "gia": "12 tỷ",
-      "ghi_chu": "Căn góc, full nội thất mới, sổ đỏ",
-      "anh": "nine-ban-3pn-131.jpg"
     },
     {
       "du_an": "the-nine",
@@ -158,9 +159,9 @@
       "loai": "ban",
       "pn": 3,
       "wc": 2,
-      "dien_tich": 109,
-      "gia": "11 tỷ (bao phí)",
-      "ghi_chu": "Tầng trung, đủ nội thất, sẵn sổ, có slot ô tô",
+      "dien_tich": "94,4",
+      "gia": "11 tỷ",
+      "ghi_chu": "Full nội thất, sổ đỏ, chủ đang ở",
       "anh": "mipec-ban-3pn-109.jpg"
     },
     {
@@ -168,20 +169,20 @@
       "loai": "ban",
       "pn": 3,
       "wc": 2,
-      "dien_tich": 110,
-      "gia": "12 tỷ",
-      "ghi_chu": "Nội thất cơ bản, có sổ",
+      "dien_tich": "108,4",
+      "gia": "11,6 tỷ",
+      "ghi_chu": "Full nội thất, sổ đỏ, đang cho thuê",
       "anh": "mipec-ban-3pn-110.jpg"
     },
     {
       "du_an": "mipec-rubik-360",
       "loai": "ban",
-      "pn": 4,
-      "wc": 3,
-      "dien_tich": 125,
-      "gia": "14 tỷ",
-      "ghi_chu": "Căn góc, ban công Đông Nam, đủ nội thất, có sổ",
-      "anh": "mipec-ban-4pn-125.jpg"
+      "pn": 3,
+      "wc": 2,
+      "dien_tich": "110,5",
+      "gia": "12 tỷ",
+      "ghi_chu": "Full nội thất, sổ đỏ, có slot ô tô, chủ đang ở",
+      "anh": "mipec-ban-3pn-view.jpg"
     },
     {
       "du_an": "mipec-rubik-360",
@@ -219,8 +220,8 @@
       "pn": 3,
       "wc": 2,
       "dien_tich": 99,
-      "gia": "5,9 tỷ",
-      "ghi_chu": "Sẵn sổ đỏ, giá mềm nhất khu",
+      "gia": "6,2 tỷ",
+      "ghi_chu": "Tòa CT9, nội thất cơ bản, đang trống, sổ đỏ, có slot ô tô",
       "anh": "sudico-ban-3pn-99.jpg"
     },
     {
@@ -228,9 +229,9 @@
       "loai": "ban",
       "pn": 3,
       "wc": 2,
-      "dien_tich": 100,
-      "gia": "6 tỷ",
-      "ghi_chu": "Chủ cần bán, giá thật",
+      "dien_tich": 132,
+      "gia": "7,5 tỷ",
+      "ghi_chu": "Tòa CT5, căn rộng, full nội thất, sổ đỏ, chủ đang ở",
       "anh": "sudico-ban-3pn-100.jpg"
     },
     {
@@ -238,9 +239,9 @@
       "loai": "ban",
       "pn": 2,
       "wc": 1,
-      "dien_tich": 58,
-      "gia": "4,1 tỷ",
-      "ghi_chu": "Tòa CT1, sổ đỏ lâu dài, vào ở ngay",
+      "dien_tich": 57,
+      "gia": "4,6 tỷ",
+      "ghi_chu": "Tòa CT1, full nội thất, sổ đỏ, đang cho thuê",
       "anh": "sudico-ban-2pn-58.jpg"
     },
     {
@@ -278,9 +279,9 @@
       "loai": "ban",
       "pn": 3,
       "wc": 2,
-      "dien_tich": 135,
-      "gia": "8,4 tỷ",
-      "ghi_chu": "Full nội thất, sổ đỏ, chủ thiện chí",
+      "dien_tich": 104,
+      "gia": "7 tỷ",
+      "ghi_chu": "Tòa CT4, full nội thất, đang trống, sổ đỏ",
       "anh": "iris-ban-3pn-135-full.jpg"
     },
     {
@@ -289,8 +290,8 @@
       "pn": 3,
       "wc": 2,
       "dien_tich": "135,8",
-      "gia": "8,5 tỷ",
-      "ghi_chu": "Nhà đang trống, sổ đỏ, xem nhà dễ",
+      "gia": "7,8 tỷ",
+      "ghi_chu": "Tòa CT1A, đang trống, sổ đỏ, xem nhà dễ",
       "anh": "iris-ban-3pn-136-trong.jpg"
     },
     {
@@ -298,9 +299,9 @@
       "loai": "ban",
       "pn": 2,
       "wc": 2,
-      "dien_tich": "60,7",
-      "gia": "4 tỷ",
-      "ghi_chu": "Nội thất chủ đầu tư, đang cho thuê",
+      "dien_tich": 61,
+      "gia": "4,04 tỷ",
+      "ghi_chu": "Tòa CT4, full nội thất, đang trống. Sổ đỏ đang vay ngân hàng, người mua hỗ trợ rút sổ",
       "anh": "iris-ban-2pn-61.jpg"
     },
     {
@@ -338,9 +339,9 @@
       "loai": "ban",
       "pn": 2,
       "wc": 2,
-      "dien_tich": 86,
-      "gia": "4,9 tỷ",
-      "ghi_chu": "Nội thất cơ bản, sổ đỏ",
+      "dien_tich": "85,6",
+      "gia": "6,44 tỷ",
+      "ghi_chu": "Tòa C, full nội thất, đang trống, sổ đỏ",
       "anh": "golden-ban-2pn-86.jpg"
     },
     {
@@ -348,20 +349,20 @@
       "loai": "ban",
       "pn": 3,
       "wc": 2,
-      "dien_tich": 118,
-      "gia": "7,6 tỷ",
-      "ghi_chu": "Tầng trung, nội thất cơ bản",
-      "anh": "golden-ban-3pn-118.jpg"
+      "dien_tich": "127,6",
+      "gia": "8,4 tỷ",
+      "ghi_chu": "Tòa C, căn rộng, full nội thất, sổ đỏ, đang cho thuê 22 triệu/tháng",
+      "anh": "golden-ban-3pn-127.jpg"
     },
     {
       "du_an": "golden-palace",
       "loai": "ban",
       "pn": 3,
       "wc": 2,
-      "dien_tich": 127,
-      "gia": "8 tỷ",
-      "ghi_chu": "Tầng trung, full nội thất, sẵn sổ, có slot ô tô",
-      "anh": "golden-ban-3pn-127.jpg"
+      "dien_tich": "120,6",
+      "gia": "8,5 tỷ",
+      "ghi_chu": "Tòa B, full nội thất, chủ đang ở. Sổ đỏ đang vay, chủ tự rút sổ",
+      "anh": "golden-ban-3pn-118.jpg"
     },
     {
       "du_an": "golden-palace",
