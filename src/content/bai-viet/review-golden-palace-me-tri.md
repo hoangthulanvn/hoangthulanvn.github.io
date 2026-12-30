@@ -10,7 +10,7 @@ quy_mo: Khu đất 16.333 m², 3 tòa A, B, C cao 30 tầng, 4 tầng hầm, hơ
 ban_giao: Đưa vào sử dụng từ năm 2014
 loai_can: 2PN (khoảng 85–86 m²), 3PN (khoảng 105–128 m²), 4PN (khoảng 142–162 m²), penthouse duplex
 gia_tham_khao: 2PN khoảng 5,95–8,1 tỷ, 3PN khoảng 8,2–10,65 tỷ; thuê 2PN 16–18 triệu, 3PN 18–22 triệu/tháng (tháng 1/2027)
-nguon: thuviennhadat.vn, daibieunhandan.vn, bảng hàng căn đang bán của Hoàng Lan ngày 30/12/2026, tin cho thuê và bảng hàng cho thuê tháng 12/2026. Thông số có thể thay đổi, bạn nên kiểm tra lại hồ sơ khi giao dịch.
+nguon: thuviennhadat.vn, daibieunhandan.vn, bảng hàng căn đang bán của Hoàng Lan ngày 30/12/2026, bảng hàng cho thuê ngày 28/12/2026. Thông số có thể thay đổi, bạn nên kiểm tra lại hồ sơ khi giao dịch.
 ---
 Nếu bạn cần căn hộ **rộng, gần Keangnam và trục Phạm Hùng** nhưng không muốn trả mức giá của chung cư mới, thì **Golden Palace (99 Mễ Trì)** rất đáng đi xem. Căn 2 phòng ngủ ở đây đã rộng khoảng 86 m², căn 3 phòng ngủ từ 105 đến 128 m². Bài này mình tổng hợp thông tin dự án, ảnh căn hộ thực tế và **các căn bán, cho thuê đáng xem tháng 1/2027**.
 
@@ -18,15 +18,15 @@ Nếu bạn cần căn hộ **rộng, gần Keangnam và trục Phạm Hùng** n
 
 ## Căn đang bán, cho thuê tại Golden Palace
 
-Căn bán cập nhật ngày 30/12/2026, căn thuê cập nhật ngày 24/12/2026. Giá có thể thương lượng.
+Căn bán cập nhật ngày 30/12/2026, căn thuê cập nhật ngày 28/12/2026. Giá có thể thương lượng.
 
 **Căn cho thuê** (từ bảng hàng cho thuê của mình)
 
 | Căn | Diện tích | Giá thuê/tháng | Ghi chú |
 |---|---|---|---|
-| 2PN 2WC, tòa C | 86 m² | **16 triệu** | Full nội thất, ban công Đông, đang trống, ưu tiên gia đình thuê lâu dài |
+| 2PN 2WC, tòa C | 85,6 m² | **17 triệu** | Full nội thất, ban công Nam, đang trống |
 | 3PN 2WC, tòa B, tầng cao | 117 m² | **18 triệu** | Nội thất cơ bản, ban công Đông Nam, đang trống |
-| 3PN 2WC, tòa C | 116 m² | **20 triệu** | Full nội thất, ban công Đông Bắc, đang trống |
+| 3PN 2WC, tòa C | 117 m² | **19 triệu** | Full nội thất, đang trống |
 
 **Căn đang bán** (từ bảng hàng căn đang bán của mình, sẽ xác nhận lại với chủ nhà trước khi hẹn bạn đi xem)
 
@@ -92,17 +92,17 @@ Căn 2PN ở Golden Palace khoảng **85–86 m²**, 2 vệ sinh. Với diện t
 
 ## Giá chào bán và cho thuê tháng 1/2027
 
-Mình tổng hợp 36 căn đang bán trong bảng hàng ngày 30/12/2026 và 12 căn cho thuê tháng 12/2026. Bản trước lấy giá bán từ tin rao trên mạng, nên bạn đừng so hai kỳ để kết luận giá tăng:
+Mình tổng hợp 36 căn đang bán trong bảng hàng ngày 30/12/2026 và 12 căn cho thuê trong bảng hàng ngày 28/12/2026. Bản trước lấy giá bán từ tin rao trên mạng, nên bạn đừng so hai kỳ để kết luận giá tăng:
 
 | Loại căn | Giá chào bán | Đơn giá | Giá thuê/tháng |
 |---|---|---|---|
 | 2PN 86–88 m² | 5,95 – 8,1 tỷ | khoảng 69–92 tr/m² | 16 – 18 tr |
-| 3PN 105 m² | 8,55 tỷ | khoảng 81 tr/m² | 20 tr |
+| 3PN 105 m² | 8,55 tỷ | khoảng 81 tr/m² | – |
 | 3PN 116–121 m² | 8,2 – 10,65 tỷ | khoảng 70–90 tr/m² | 18 – 22 tr |
 | 3PN 128–141 m² | 8,4 – 11,5 tỷ | khoảng 66–90 tr/m² | – |
 | 4PN 141–162 m² | 10,65 – 14,8 tỷ | khoảng 75–99 tr/m² | – |
 
-Đây là giá chào, không phải giá chốt. Cùng là căn 3PN khoảng 128 m² nhưng có căn chào 8,4 tỷ, có căn tới 11,5 tỷ, nên bạn cần hỏi kỹ nội thất và tình trạng sổ. Với căn 2PN mua 6,6 tỷ và cho thuê 17,5 triệu/tháng, tỷ suất cho thuê khoảng **3,2%/năm** trước chi phí. Chi tiết xem ở [bảng giá Golden Palace tháng này](/gia-chung-cu/golden-palace/).
+Đây là giá chào, không phải giá chốt. Cùng là căn 3PN khoảng 128 m² nhưng có căn chào 8,4 tỷ, có căn tới 11,5 tỷ, nên bạn cần hỏi kỹ nội thất và tình trạng sổ. Với căn 2PN mua 6,6 tỷ và cho thuê 17 triệu/tháng, tỷ suất cho thuê khoảng **3,1%/năm** trước chi phí. Chi tiết xem ở [bảng giá Golden Palace tháng này](/gia-chung-cu/golden-palace/).
 
 ## Ưu điểm
 

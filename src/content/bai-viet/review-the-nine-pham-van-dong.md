@@ -10,7 +10,7 @@ quy_mo: 1 tòa 30 tầng, 3 tầng hầm; tầng 1–6 là thương mại, văn 
 ban_giao: Bàn giao căn hộ năm 2022, đợt sổ hồng đầu tiên trao từ đầu năm 2023
 loai_can: 2PN (khoảng 77–100 m²), 3PN (khoảng 92–142 m²)
 gia_tham_khao: 2PN khoảng 8,2–9,75 tỷ, 3PN phổ biến 9,5–11,7 tỷ (tháng 1/2027)
-nguon: thuviennhadat.vn, vneconomy.vn, diendandoanhnghiep.vn, bảng hàng căn đang bán của Hoàng Lan ngày 30/12/2026, tin cho thuê tháng 12/2026. Thông số có thể thay đổi, bạn nên kiểm tra lại hồ sơ khi giao dịch.
+nguon: thuviennhadat.vn, vneconomy.vn, diendandoanhnghiep.vn, bảng hàng căn đang bán của Hoàng Lan ngày 30/12/2026, bảng hàng cho thuê ngày 28/12/2026. Thông số có thể thay đổi, bạn nên kiểm tra lại hồ sơ khi giao dịch.
 ---
 Trên trục Phạm Văn Đồng có khá nhiều chung cư, nhưng **The Nine** là một trong số ít tòa **mới bàn giao từ 2022, đã có sổ hồng**, căn 3 phòng ngủ rộng và giá thuê cao. Bài này mình tổng hợp thông tin dự án, kèm ảnh căn hộ thực tế và giá bán, giá thuê tháng 1/2027.
 
@@ -61,15 +61,15 @@ Căn 2PN ở The Nine khá ít tin rao bán, diện tích khoảng **77–100 m�
 
 ## Giá chào bán và cho thuê tháng 1/2027
 
-Mình tổng hợp 13 căn đang bán trong bảng hàng ngày 30/12/2026 và 17 tin cho thuê tháng 12/2026. Bản trước lấy giá bán từ tin rao trên mạng, nên bạn đừng so hai kỳ để kết luận giá tăng:
+Mình tổng hợp 13 căn đang bán trong bảng hàng ngày 30/12/2026 và 4 căn cho thuê trong bảng hàng ngày 28/12/2026. Bản trước lấy giá bán từ tin rao trên mạng, nên bạn đừng so hai kỳ để kết luận giá tăng:
 
 | Loại căn | Giá chào bán | Đơn giá | Giá thuê/tháng |
 |---|---|---|---|
-| 2PN 77–78 m² | 8,2 – 9,75 tỷ | khoảng 106–125 tr/m² | 16 – 19 tr |
-| 3PN 91–117 m² | 9,5 – 11,7 tỷ | khoảng 96–122 tr/m² | 23 – 27 tr |
-| 3PN 131 m² | 15 tỷ | khoảng 115 tr/m² | 23 – 28 tr |
+| 2PN 77–78 m² | 8,2 – 9,75 tỷ | khoảng 106–125 tr/m² | 23 tr (căn 88–90 m²) |
+| 3PN 91–117 m² | 9,5 – 11,7 tỷ | khoảng 96–122 tr/m² | 25 tr |
+| 3PN 131 m² | 15 tỷ | khoảng 115 tr/m² | – |
 
-Đơn giá trung vị khoảng **107 triệu/m²**, cao hơn The Zei (khoảng 99,5 triệu/m²) và Sudico (khoảng 71,5 triệu/m²), thấp hơn Mipec Rubik 360 (khoảng 115 triệu/m²). Bù lại, **giá thuê căn 3PN quanh 23–25 triệu/tháng**, cao nhất trong 6 dự án mình đang theo dõi, nên tỷ suất cho thuê căn 3PN khoảng **2,5%/năm**. Chi tiết xem ở [bảng giá The Nine tháng này](/gia-chung-cu/the-nine/).
+Đơn giá trung vị khoảng **107 triệu/m²**, cao hơn The Zei (khoảng 99,5 triệu/m²) và Sudico (khoảng 71,5 triệu/m²), thấp hơn Mipec Rubik 360 (khoảng 115 triệu/m²). Bù lại, **giá thuê căn 3PN quanh 25 triệu/tháng**, thuộc nhóm cao nhất trong 6 dự án mình đang theo dõi, tỷ suất cho thuê căn 3PN khoảng **2,7%/năm**. Chi tiết xem ở [bảng giá The Nine tháng này](/gia-chung-cu/the-nine/).
 
 Một điểm cần lưu ý: cùng là căn 91,5 m² nhưng có căn chào 9,5 tỷ, có căn chào 11,2 tỷ. Mức chênh này thường đến từ tình trạng sổ, tầng, hướng, view và nội thất, nhưng cũng có phần là giá "thả thử". Đừng lấy giá cao nhất làm mốc để trả giá.
 

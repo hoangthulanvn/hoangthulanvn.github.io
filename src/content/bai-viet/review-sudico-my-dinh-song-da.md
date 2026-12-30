@@ -10,7 +10,7 @@ quy_mo: Khu đô thị khoảng 36,9 ha, gồm các tòa chung cư CT1, CT4, CT5
 ban_giao: Các tòa chung cư xây dựng khoảng 2005–2007
 loai_can: 2PN (khoảng 57–102 m²), 3PN (khoảng 97–132 m²), 4PN và căn lớn (132–216 m²)
 gia_tham_khao: 2PN từ khoảng 4,6 tỷ, 3PN phổ biến 6,2–9 tỷ (tháng 1/2027)
-nguon: xmc.com.vn, betaviet.vn, bảng hàng căn đang bán của Hoàng Lan ngày 30/12/2026, tin cho thuê tháng 12/2026. Thông số có thể thay đổi, bạn nên kiểm tra lại hồ sơ khi giao dịch.
+nguon: xmc.com.vn, betaviet.vn, bảng hàng căn đang bán của Hoàng Lan ngày 30/12/2026, bảng hàng cho thuê ngày 28/12/2026. Thông số có thể thay đổi, bạn nên kiểm tra lại hồ sơ khi giao dịch.
 ---
 Nhắc tới Mỹ Đình, nhiều người nghĩ ngay tới các tòa cao tầng mới. Nhưng nếu bạn cần **một căn rộng, giá mềm, ngay cạnh Phạm Hùng**, thì khu chung cư **Sudico (Khu đô thị Mỹ Đình Sông Đà)** là cái tên rất đáng đưa vào danh sách. Bài này mình tổng hợp thông tin dự án, kèm ảnh căn hộ thực tế và giá tháng 1/2027.
 
@@ -68,14 +68,14 @@ Nhiều căn ở Sudico đã được chủ cải tạo lại nội thất, nên
 
 ## Giá chào bán và cho thuê tháng 1/2027
 
-Mình tổng hợp 27 căn đang bán trong bảng hàng ngày 30/12/2026 và 14 tin cho thuê tháng 12/2026. Bản trước lấy giá bán từ tin rao trên mạng, nên bạn đừng so hai kỳ để kết luận giá tăng:
+Mình tổng hợp 27 căn đang bán trong bảng hàng ngày 30/12/2026 và 12 căn cho thuê trong bảng hàng ngày 28/12/2026. Bản trước lấy giá bán từ tin rao trên mạng, nên bạn đừng so hai kỳ để kết luận giá tăng:
 
 | Loại căn | Giá chào bán | Đơn giá | Giá thuê/tháng |
 |---|---|---|---|
-| 2PN 57–79 m² | 4,6 – 5,4 tỷ | khoảng 68–81 tr/m² | 11 – 12 tr (căn 60 m²) |
-| 3PN 97–114 m² | 6,2 – 9,5 tỷ | khoảng 61–85 tr/m² | 13,5 – 16 tr |
+| 2PN 57–79 m² | 4,6 – 5,4 tỷ | khoảng 68–81 tr/m² | 12 – 14 tr |
+| 3PN 97–114 m² | 6,2 – 9,5 tỷ | khoảng 61–85 tr/m² | phổ biến 12 – 16 tr |
 | 3PN 132–142 m² | 7,5 – 10,3 tỷ | khoảng 57–76 tr/m² | – |
-| 4PN 125–183 m² | 8,8 – 15,8 tỷ | khoảng 70–86 tr/m² | khoảng 16 tr |
+| 4PN 125–183 m² | 8,8 – 15,8 tỷ | khoảng 70–86 tr/m² | 19 tr (căn 142 m²) |
 
 Đơn giá trung vị khoảng **71,5 triệu/m²**, thấp nhất trong 6 dự án mình đang theo dõi giá, ngang [Iris Garden](/review-du-an/review-iris-garden-tran-huu-duc/) (khoảng 72,6 triệu/m²), so với khoảng 99,5 triệu/m² ở The Zei và khoảng 115 triệu/m² ở Mipec Rubik 360. Chi tiết theo từng loại căn xem ở [bảng giá Sudico tháng này](/gia-chung-cu/sudico-my-dinh/).
 

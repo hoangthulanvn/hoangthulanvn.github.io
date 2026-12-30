@@ -10,11 +10,11 @@ quy_mo: Tòa căn hộ 42 tầng nổi, 4 tầng hầm, 4 tầng thương mại;
 ban_giao: Bàn giao từ quý 3/2021
 loai_can: 2PN (khoảng 84–93 m²), 3PN (khoảng 95–110 m²), duplex, penthouse
 gia_tham_khao: 2PN chào từ khoảng 7,55 tỷ, 3PN từ khoảng 8,7 tỷ, trung vị 10,55 tỷ (tháng 1/2027)
-nguon: tienphong.vn (18/05/2019), vneconomy.vn (14/12/2021), thuviennhadat.vn, bảng hàng căn đang bán của Hoàng Lan ngày 30/12/2026, tin cho thuê tháng 12/2026. Thông số có thể thay đổi, bạn nên kiểm tra lại hồ sơ khi giao dịch.
+nguon: tienphong.vn (18/05/2019), vneconomy.vn (14/12/2021), thuviennhadat.vn, bảng hàng căn đang bán của Hoàng Lan ngày 30/12/2026, bảng hàng cho thuê ngày 28/12/2026. Thông số có thể thay đổi, bạn nên kiểm tra lại hồ sơ khi giao dịch.
 ---
 Trong ba dự án mình theo sát nhất ở khu Cầu Giấy, Mỹ Đình, **The Zei** là cái tên khách hỏi nhiều nhất mấy tháng gần đây. Lý do khá dễ hiểu: cùng là căn hộ cao cấp ở lõi Mỹ Đình, nhưng đơn giá chào bán đang mềm hơn các dự án phía Cầu Giấy. Bài này mình tổng hợp những gì bạn cần biết trước khi đi xem.
 
-> **Trả lời nhanh:** The Zei hợp với gia đình muốn ở **khu Mỹ Đình**, cần căn **2–3 phòng ngủ** trong tầm **7,5–11 tỷ**, thích tòa nhà có nhiều tiện ích nội khu và đã có cư dân ở ổn định. Điểm cần cân nhắc là mật độ căn khá đông và trục Lê Đức Thọ đông xe giờ cao điểm. Nếu mua để cho thuê, lợi suất chỉ quanh 2,3% một năm trước chi phí, nên hãy tính kỹ.
+> **Trả lời nhanh:** The Zei hợp với gia đình muốn ở **khu Mỹ Đình**, cần căn **2–3 phòng ngủ** trong tầm **7,5–11 tỷ**, thích tòa nhà có nhiều tiện ích nội khu và đã có cư dân ở ổn định. Điểm cần cân nhắc là mật độ căn khá đông và trục Lê Đức Thọ đông xe giờ cao điểm. Nếu mua để cho thuê, lợi suất chỉ quanh 2,3–2,8% một năm trước chi phí, nên hãy tính kỹ.
 
 ## Vị trí và kết nối
 
@@ -57,7 +57,7 @@ Mình tổng hợp 29 căn 2–3 phòng ngủ đang bán trong bảng hàng ngà
 | 2PN 84–94 m² | 7,55 – 10,75 tỷ, trung vị 8,6 tỷ | khoảng 90–116 tr/m² |
 | 3PN 103–108 m² | 8,7 – 12,5 tỷ, trung vị 10,55 tỷ | khoảng 84–121 tr/m² |
 
-Giá thuê: căn 2 ngủ phổ biến **15–18 triệu/tháng**, căn 3 ngủ **18–22 triệu/tháng** tùy nội thất. Chi tiết theo từng loại căn và lợi suất cho thuê, bạn xem ở [bảng giá The Zei tháng này](/gia-chung-cu/the-zei/).
+Giá thuê: theo bảng hàng ngày 28/12/2026, căn 2 ngủ **16–19 triệu/tháng**, căn 3 ngủ 107 m² **23–28 triệu/tháng** tùy nội thất. Chi tiết theo từng loại căn và lợi suất cho thuê, bạn xem ở [bảng giá The Zei tháng này](/gia-chung-cu/the-zei/).
 
 Đây là **giá chào**, chưa phải giá chốt. Riêng căn 3PN 104 m² đã chào từ 8,7 đến 11 tỷ. Căn giá thấp thường chưa có sổ hoặc sổ đang vay ngân hàng, nên bạn hỏi rõ pháp lý trước rồi mới so giá.
 
@@ -72,7 +72,7 @@ Giá thuê: căn 2 ngủ phổ biến **15–18 triệu/tháng**, căn 3 ngủ *
 
 - **Mật độ căn đông**, thang máy giờ cao điểm có thể phải chờ. Bạn nên đi thử vào sáng sớm và chiều tối.
 - **Trục Lê Đức Thọ đông xe** giờ tan tầm.
-- **Lợi suất cho thuê thấp**, khoảng 2,3% một năm trước chi phí, hợp mua để ở hơn mua để cho thuê.
+- **Lợi suất cho thuê thấp**, khoảng 2,3–2,8% một năm trước chi phí, hợp mua để ở hơn mua để cho thuê.
 - **Kiểm tra sổ hồng từng căn**: căn đã có sổ hay chưa, đang thế chấp ngân hàng hay không. Nếu căn đang thế chấp, bạn đọc thêm bài [bán, mua căn hộ đang thế chấp ngân hàng](/bai-viet/ban-can-ho-dang-the-chap-ngan-hang/).
 
 ## The Zei hợp với ai?

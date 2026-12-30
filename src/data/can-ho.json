@@ -1,6 +1,6 @@
 {
   "cap_nhat": "30/12/2026",
-  "cap_nhat_thue": "24/12/2026",
+  "cap_nhat_thue": "28/12/2026",
   "du_an": [
     {
       "slug": "the-zei",
@@ -67,21 +67,11 @@
     {
       "du_an": "the-zei",
       "loai": "thue",
-      "pn": 3,
-      "wc": 2,
-      "dien_tich": 110,
-      "gia": "15 triệu/tháng",
-      "ghi_chu": "Full nội thất, hướng Đông Nam, có slot ô tô",
-      "anh": "zei-thue-3pn-110.jpg"
-    },
-    {
-      "du_an": "the-zei",
-      "loai": "thue",
       "pn": 2,
       "wc": 2,
-      "dien_tich": 92,
-      "gia": "15 triệu/tháng",
-      "ghi_chu": "Có slot ô tô",
+      "dien_tich": 84,
+      "gia": "16 triệu/tháng",
+      "ghi_chu": "Không nội thất, đang trống, có slot ô tô",
       "anh": "zei-thue-2pn-92.jpg"
     },
     {
@@ -89,9 +79,19 @@
       "loai": "thue",
       "pn": 3,
       "wc": 2,
-      "dien_tich": 104,
-      "gia": "18 triệu/tháng",
-      "ghi_chu": "Chính chủ, thời hạn thuê linh hoạt",
+      "dien_tich": 107,
+      "gia": "23 triệu/tháng",
+      "ghi_chu": "Full nội thất, ban công Tây Bắc, đang trống",
+      "anh": "zei-thue-3pn-110.jpg"
+    },
+    {
+      "du_an": "the-zei",
+      "loai": "thue",
+      "pn": 3,
+      "wc": 2,
+      "dien_tich": 107,
+      "gia": "25 triệu/tháng",
+      "ghi_chu": "Tầng cao, full nội thất, vào ở ngay",
       "anh": "zei-thue-3pn-104.jpg"
     },
     {
@@ -129,30 +129,30 @@
       "loai": "thue",
       "pn": 2,
       "wc": 2,
-      "dien_tich": 89,
-      "gia": "16 triệu/tháng",
-      "ghi_chu": "Vào ở ngay",
+      "dien_tich": 88,
+      "gia": "23 triệu/tháng",
+      "ghi_chu": "Full nội thất, vào ở từ 10/1/2027",
       "anh": "nine-thue-2pn-89.jpg"
     },
     {
       "du_an": "the-nine",
       "loai": "thue",
-      "pn": 3,
+      "pn": 2,
       "wc": 2,
-      "dien_tich": 108,
+      "dien_tich": 90,
       "gia": "23 triệu/tháng",
-      "ghi_chu": "Full nội thất, ban công Đông Nam",
-      "anh": "nine-thue-3pn-108.jpg"
+      "ghi_chu": "Full nội thất (trừ đồ điện tử), vào ở ngay, nhận thuê ngắn hạn 6 tháng, giá có thương lượng",
+      "anh": "nine-thue-2pn-ngu.jpg"
     },
     {
       "du_an": "the-nine",
       "loai": "thue",
       "pn": 3,
       "wc": 2,
-      "dien_tich": 100,
-      "gia": "23 triệu/tháng",
-      "ghi_chu": "Chính chủ, full đồ",
-      "anh": "nine-thue-3pn-100.jpg"
+      "dien_tich": 107,
+      "gia": "25 triệu/tháng",
+      "ghi_chu": "Full nội thất, vào ở ngay",
+      "anh": "nine-thue-3pn-108.jpg"
     },
     {
       "du_an": "mipec-rubik-360",
@@ -189,29 +189,29 @@
       "loai": "thue",
       "pn": 3,
       "wc": 2,
-      "dien_tich": 108,
-      "gia": "22 triệu/tháng",
-      "ghi_chu": "Full đồ cao cấp, điều hòa âm trần",
-      "anh": "mipec-thue-3pn-108-full.jpg"
+      "dien_tich": 110,
+      "gia": "21 triệu/tháng",
+      "ghi_chu": "Nội thất cơ bản, vào ở ngay",
+      "anh": "mipec-thue-3pn-108.jpg"
     },
     {
       "du_an": "mipec-rubik-360",
       "loai": "thue",
       "pn": 3,
       "wc": 2,
-      "dien_tich": 108,
-      "gia": "20 triệu/tháng",
-      "ghi_chu": "Nhà trống, tự bày đồ theo ý",
-      "anh": "mipec-thue-3pn-108.jpg"
+      "dien_tich": 110,
+      "gia": "28 triệu/tháng",
+      "ghi_chu": "Tầng cao, full nội thất, vào ở ngay",
+      "anh": "mipec-thue-3pn-108-full.jpg"
     },
     {
       "du_an": "mipec-rubik-360",
       "loai": "thue",
       "pn": 4,
       "wc": 3,
-      "dien_tich": 125,
-      "gia": "25 triệu/tháng",
-      "ghi_chu": "Full nội thất, 3 vệ sinh",
+      "dien_tich": "123,8",
+      "gia": "30 triệu/tháng",
+      "ghi_chu": "Tầng cao, full nội thất, vào ở ngay, có thể thuê 6 tháng",
       "anh": "mipec-thue-4pn-125.jpg"
     },
     {
@@ -249,29 +249,29 @@
       "loai": "thue",
       "pn": 3,
       "wc": 2,
-      "dien_tich": 126,
-      "gia": "14 triệu/tháng",
-      "ghi_chu": "Tòa CT5, nội thất đẹp",
-      "anh": "sudico-thue-3pn-126.jpg"
+      "dien_tich": 103,
+      "gia": "12 triệu/tháng",
+      "ghi_chu": "Tòa CT5, nhà trống không nội thất, vào ở ngay",
+      "anh": "sudico-thue-3pn-115.jpg"
     },
     {
       "du_an": "sudico-my-dinh",
       "loai": "thue",
       "pn": 3,
       "wc": 2,
-      "dien_tich": 115,
+      "dien_tich": 90,
       "gia": "14 triệu/tháng",
-      "ghi_chu": "Full đồ, có slot ô tô",
-      "anh": "sudico-thue-3pn-115.jpg"
+      "ghi_chu": "Tòa CT4, full nội thất, vào ở ngay",
+      "anh": "sudico-thue-3pn-126.jpg"
     },
     {
       "du_an": "sudico-my-dinh",
       "loai": "thue",
       "pn": 2,
       "wc": 1,
-      "dien_tich": 90,
+      "dien_tich": 57,
       "gia": "12 triệu/tháng",
-      "ghi_chu": "Tòa CT4, full nội thất",
+      "ghi_chu": "Tòa CT5, full nội thất, đang trống",
       "anh": "sudico-thue-2pn-90.jpg"
     },
     {
@@ -307,32 +307,32 @@
     {
       "du_an": "iris-garden",
       "loai": "thue",
-      "pn": 3,
+      "pn": 2,
       "wc": 2,
-      "dien_tich": 132,
-      "gia": "21 triệu/tháng",
-      "ghi_chu": "Tòa CT2, tầng cao, full nội thất, ban công Đông Nam – Đông Bắc, đang trống",
-      "anh": "iris-thue-3pn-132.jpg"
+      "dien_tich": 66,
+      "gia": "13 triệu/tháng",
+      "ghi_chu": "Tòa CT4, full nội thất, ban công Tây Nam, vào ở ngay",
+      "anh": "iris-thue-2pn-66-ct4.jpg"
     },
     {
       "du_an": "iris-garden",
       "loai": "thue",
       "pn": 2,
       "wc": 2,
-      "dien_tich": 66,
-      "gia": "12 triệu/tháng",
-      "ghi_chu": "Tòa CT3, full nội thất, ban công Đông Bắc, vào ở ngay",
+      "dien_tich": 62,
+      "gia": "13,5 triệu/tháng",
+      "ghi_chu": "Tòa CT4, full nội thất, ban công Đông Bắc, vào ở ngay",
       "anh": "iris-thue-2pn-66-ct3.jpg"
     },
     {
       "du_an": "iris-garden",
       "loai": "thue",
-      "pn": 2,
+      "pn": 3,
       "wc": 2,
-      "dien_tich": 66,
-      "gia": "13 triệu/tháng",
-      "ghi_chu": "Tòa CT4, full nội thất, ban công Tây Nam, vào ở từ 26/12",
-      "anh": "iris-thue-2pn-66-ct4.jpg"
+      "dien_tich": 135,
+      "gia": "16 triệu/tháng",
+      "ghi_chu": "Tòa CT1A, nội thất chủ đầu tư, đang trống",
+      "anh": "iris-thue-3pn-132.jpg"
     },
     {
       "du_an": "golden-palace",
@@ -369,9 +369,9 @@
       "loai": "thue",
       "pn": 2,
       "wc": 2,
-      "dien_tich": 86,
-      "gia": "16 triệu/tháng",
-      "ghi_chu": "Tòa C, full nội thất, ban công Đông, đang trống",
+      "dien_tich": "85,6",
+      "gia": "17 triệu/tháng",
+      "ghi_chu": "Tòa C, full nội thất, ban công Nam, đang trống",
       "anh": "golden-thue-2pn-86.jpg"
     },
     {
@@ -381,7 +381,7 @@
       "wc": 2,
       "dien_tich": 117,
       "gia": "18 triệu/tháng",
-      "ghi_chu": "Tòa B, tầng cao, nội thất cơ bản, ban công Đông Nam, đang trống",
+      "ghi_chu": "Tòa B, tầng cao, nội thất cơ bản, đang trống",
       "anh": "golden-thue-3pn-117.jpg"
     },
     {
@@ -389,9 +389,9 @@
       "loai": "thue",
       "pn": 3,
       "wc": 2,
-      "dien_tich": 116,
-      "gia": "20 triệu/tháng",
-      "ghi_chu": "Tòa C, full nội thất, ban công Đông Bắc, đang trống",
+      "dien_tich": 117,
+      "gia": "19 triệu/tháng",
+      "ghi_chu": "Tòa C, full nội thất, đang trống",
       "anh": "golden-thue-3pn-116.jpg"
     }
   ]

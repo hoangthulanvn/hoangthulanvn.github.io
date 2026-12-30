@@ -2,7 +2,7 @@
   "thang": "1/2027",
   "cap_nhat": "30/12/2026",
   "lan_sau": "đầu tháng 2/2027",
-  "nguon": "Giá bán lấy từ bảng hàng căn đang bán mà Hoàng Lan tư vấn, xem ngày 30/12/2026. Giá thuê lấy từ tin cho thuê công khai trên batdongsan.com.vn, muaban.net, bds68.com.vn, housenow.com.vn, guland.vn và bảng hàng cho thuê của Hoàng Lan trong tháng 12/2026. Riêng giá thuê The Zei có thêm tin đăng từ cuối tháng 9/2026.",
+  "nguon": "Bảng hàng căn đang bán và cho thuê mà Hoàng Lan tư vấn. Giá bán xem ngày 30/12/2026, giá thuê theo bảng hàng ngày 28/12/2026.",
   "ghi_chu_cach_lay": "Chỉ tính căn hộ thường từ 2 đến 4 phòng ngủ. Không tính biệt thự, shophouse, duplex, penthouse, căn làm văn phòng và căn đã sửa số phòng ngủ.",
   "du_an": [
     {
@@ -12,7 +12,7 @@
       "dia_chi": "8 Lê Đức Thọ, Mỹ Đình 2, Nam Từ Liêm",
       "can_ho_slug": "the-zei",
       "review": "/review-du-an/review-the-zei-my-dinh/",
-      "nhan_xet": "Giá chào bán ở The Zei trải khá rộng. Căn 2 phòng ngủ 84 m² chào từ 7,55 tỷ, căn 89–94 m² phần lớn 8–10,75 tỷ. Căn 3 phòng ngủ 103–108 m² chào từ 8,7 đến 12,5 tỷ, đứng giữa khoảng 10,55 tỷ. Mức thấp thường là căn chưa có sổ hoặc sổ đang vay ngân hàng, nên cần hỏi kỹ pháp lý trước khi so giá. Giá thuê căn 2 ngủ phổ biến 15–18 triệu, người mua để cho thuê cần tính kỹ dòng tiền.",
+      "nhan_xet": "Giá chào bán ở The Zei trải khá rộng. Căn 2 phòng ngủ 84 m² chào từ 7,55 tỷ, căn 89–94 m² phần lớn 8–10,75 tỷ. Căn 3 phòng ngủ 103–108 m² chào từ 8,7 đến 12,5 tỷ, đứng giữa khoảng 10,55 tỷ. Mức thấp thường là căn chưa có sổ hoặc sổ đang vay ngân hàng, nên cần hỏi kỹ pháp lý trước khi so giá. Giá thuê căn 2 ngủ 16–19 triệu, căn 3 ngủ 107 m² khoảng 23–28 triệu, người mua để cho thuê cần tính kỹ dòng tiền.",
       "ngoai_bang": "Ngoài bảng: duplex 184–186 m² đang chào 18–25,75 tỷ, penthouse duplex khoảng 192 m² chào 26,5 tỷ.",
       "ban": [
         [83.5, 2, 7.65],
@@ -46,26 +46,14 @@
         [108.0, 3, 11.3]
       ],
       "thue": [
-        [107, 3, 18.5],
-        [89, 2, 16.5],
-        [103, 3, 22],
-        [108, 3, 22],
-        [93, 2, 17],
-        [89, 2, 18],
-        [107, 3, 20],
-        [89, 2, 15],
-        [107, 3, 20],
-        [108, 3, 20],
-        [89, 2, 17],
-        [84, 2, 15],
-        [94, 2, 18],
-        [84, 2, 16],
-        [102.1, 3, 25],
-        [89, 2, 18],
-        [89, 2, 16],
-        [110, 3, 15],
-        [92, 2, 15],
-        [104, 3, 18]
+        [84.1, 2, 16],
+        [84.1, 2, 16.5],
+        [89.2, 2, 18],
+        [91.9, 2, 19],
+        [92, 2, 16.5],
+        [107, 3, 23],
+        [107, 3, 25],
+        [107, 3, 28]
       ]
     },
     {
@@ -75,7 +63,7 @@
       "dia_chi": "9 Phạm Văn Đồng, Cầu Giấy",
       "can_ho_slug": "the-nine",
       "review": "/review-du-an/review-the-nine-pham-van-dong/",
-      "nhan_xet": "The Nine đang có ít căn bán, nên mỗi căn lệch giá một chút là thấy rõ. Căn 2 phòng ngủ 77–78 m² chào 8,2–9,75 tỷ. Căn 3 phòng ngủ 91–100 m² chào 9,5–11,2 tỷ, căn 107–117 m² khoảng 11,5–11,7 tỷ. Căn dưới 10 tỷ có căn chưa ra sổ, nên hỏi rõ trước khi trả giá. Giá thuê 3 ngủ phổ biến 23–25 triệu, cao nhất trong các dự án Hoàng Lan theo dõi.",
+      "nhan_xet": "The Nine đang có ít căn bán, nên mỗi căn lệch giá một chút là thấy rõ. Căn 2 phòng ngủ 77–78 m² chào 8,2–9,75 tỷ. Căn 3 phòng ngủ 91–100 m² chào 9,5–11,2 tỷ, căn 107–117 m² khoảng 11,5–11,7 tỷ. Căn dưới 10 tỷ có căn chưa ra sổ, nên hỏi rõ trước khi trả giá. Căn cho thuê cũng ít: căn 2 ngủ 88–90 m² chào 23 triệu, căn 3 ngủ 107 m² chào 25 triệu, thuộc nhóm cao nhất trong các dự án Hoàng Lan theo dõi.",
       "ngoai_bang": "",
       "ban": [
         [77.3, 2, 9.1],
@@ -93,23 +81,10 @@
         [131.0, 3, 15.0]
       ],
       "thue": [
-        [100, 3, 23],
-        [88, 2, 18],
-        [88, 2, 19],
-        [100, 3, 25],
-        [89, 2, 16],
-        [120, 3, 22],
-        [80, 2, 17],
-        [142, 3, 25],
-        [88, 2, 19],
-        [131, 3, 23],
-        [100, 3, 25],
-        [106, 3, 27],
-        [88, 2, 17],
-        [131, 3, 28],
-        [100, 3, 23],
-        [117, 3, 23],
-        [108, 3, 23]
+        [88, 2, 23],
+        [90, 2, 23],
+        [107, 3, 25],
+        [162, 4, 39]
       ]
     },
     {
@@ -119,7 +94,7 @@
       "dia_chi": "122–124 Xuân Thủy, Cầu Giấy",
       "can_ho_slug": "mipec-rubik-360",
       "review": "/review-du-an/review-mipec-rubik-360-xuan-thuy/",
-      "nhan_xet": "Mipec Rubik 360 có đơn giá cao nhất trong 6 dự án. Căn 2 phòng ngủ nhỏ 53–54 m² chào 5,5–6,3 tỷ, là cửa vào Cầu Giấy với ngân sách vừa phải. Căn 2 ngủ 70–78 m² chào 7,3–9,5 tỷ. Căn 3 phòng ngủ 94–111 m² khá sát nhau, từ 11 đến 12,9 tỷ. Căn 4 phòng ngủ rất hiếm, hiện chỉ có 1 căn 124 m² chào 16,5 tỷ.",
+      "nhan_xet": "Mipec Rubik 360 có đơn giá cao nhất trong 6 dự án. Căn 2 phòng ngủ nhỏ 53–54 m² chào 5,5–6,3 tỷ, là cửa vào Cầu Giấy với ngân sách vừa phải. Căn 2 ngủ 70–78 m² chào 7,3–9,5 tỷ. Căn 3 phòng ngủ 94–111 m² khá sát nhau, từ 11 đến 12,9 tỷ. Căn 4 phòng ngủ rất hiếm, hiện chỉ có 1 căn 124 m² chào 16,5 tỷ. Giá thuê căn 2 ngủ 16–21 triệu, căn 3 ngủ 21–28 triệu.",
       "ngoai_bang": "",
       "ban": [
         [53.4, 2, 6.3],
@@ -160,27 +135,14 @@
         [123.8, 4, 16.5]
       ],
       "thue": [
-        [85, 2, 19],
-        [70, 2, 17.5],
-        [77, 2, 18],
-        [54, 2, 15.5],
-        [70, 2, 17],
-        [54, 2, 16.5],
-        [110, 3, 25],
-        [85, 2, 18],
-        [124.8, 4, 28],
-        [125, 4, 24.5],
-        [108, 3, 22],
-        [80, 2, 18],
-        [53.3, 2, 14],
-        [80, 2, 14],
-        [130, 4, 25],
-        [77, 2, 16],
-        [83, 2, 18],
-        [80, 2, 16],
-        [85, 2, 17],
-        [108, 3, 20],
-        [125, 4, 25]
+        [70, 2, 16],
+        [70, 2, 20],
+        [75, 2, 20],
+        [76, 2, 18.5],
+        [84, 2, 21],
+        [110, 3, 21],
+        [110, 3, 28],
+        [123.8, 4, 30]
       ]
     },
     {
@@ -190,7 +152,7 @@
       "dia_chi": "Khu đô thị Mỹ Đình Sông Đà – Sudico, Phạm Hùng – Trần Văn Lai, Nam Từ Liêm",
       "can_ho_slug": "sudico-my-dinh",
       "review": "/review-du-an/review-sudico-my-dinh-song-da/",
-      "nhan_xet": "Sudico là khu chung cư đã ở lâu năm nên đơn giá thuộc nhóm thấp nhất trong các dự án mình theo dõi, ngang Iris Garden. Căn 3 phòng ngủ 97–114 m² chào 6,2–9,5 tỷ, chênh nhau nhiều do nội thất và tòa, có căn 132 m² chỉ 7,5 tỷ. Căn 2 phòng ngủ 57 m² chào 4,6 tỷ, hợp với người mua lần đầu. Giá thuê căn 3 ngủ phổ biến 14–16 triệu.",
+      "nhan_xet": "Sudico là khu chung cư đã ở lâu năm nên đơn giá thuộc nhóm thấp nhất trong các dự án mình theo dõi, ngang Iris Garden. Căn 3 phòng ngủ 97–114 m² chào 6,2–9,5 tỷ, chênh nhau nhiều do nội thất và tòa, có căn 132 m² chỉ 7,5 tỷ. Căn 2 phòng ngủ 57 m² chào 4,6 tỷ, hợp với người mua lần đầu. Giá thuê căn 2 ngủ 12–14 triệu, căn 3 ngủ 90–105 m² phổ biến 12–16 triệu.",
       "ngoai_bang": "",
       "ban": [
         [57.0, 2, 4.6],
@@ -222,20 +184,18 @@
         [183.0, 4, 15.8]
       ],
       "thue": [
-        [110, 3, 14],
-        [60, 2, 11],
+        [57, 2, 12],
+        [60, 2, 12.5],
+        [65, 2, 14],
+        [78, 2, 13],
+        [90, 3, 14],
+        [100, 3, 25],
+        [103, 3, 12],
         [105, 3, 16],
-        [126, 3, 14],
-        [90, 2, 12],
-        [110, 3, 13.5],
-        [115, 3, 14],
-        [110, 3, 14],
-        [150, 4, 16],
-        [102, 2, 15],
-        [115, 3, 15],
-        [105, 3, 14],
-        [60, 2, 12],
-        [217, 3, 25]
+        [105, 3, 16],
+        [229, 3, 25],
+        [142, 4, 19],
+        [229, 4, 25]
       ]
     },
     {
@@ -245,7 +205,7 @@
       "dia_chi": "30 Trần Hữu Dực (đường K2 cũ), phường Từ Liêm, Hà Nội",
       "can_ho_slug": "iris-garden",
       "review": "/review-du-an/review-iris-garden-tran-huu-duc/",
-      "nhan_xet": "Iris Garden có đơn giá mềm so với chung cư mới quanh Mỹ Đình, khoảng 57–89 triệu/m². Căn 2 phòng ngủ 61 m² chào từ 4,04 đến 5,4 tỷ, hợp với vợ chồng trẻ và người mua lần đầu. Căn 3 phòng ngủ 104 m² chào 7–8,1 tỷ. Căn lớn 135 m² chào từ 7,8 đến 10,1 tỷ, căn giá thấp có đơn giá rẻ nhất dự án, đáng xem với gia đình đông người. Giá thuê căn 2 ngủ full đồ khoảng 12–13,5 triệu, căn 3 ngủ 132–135 m² khoảng 20,5–21 triệu mỗi tháng.",
+      "nhan_xet": "Iris Garden có đơn giá mềm so với chung cư mới quanh Mỹ Đình, khoảng 57–89 triệu/m². Căn 2 phòng ngủ 61 m² chào từ 4,04 đến 5,4 tỷ, hợp với vợ chồng trẻ và người mua lần đầu. Căn 3 phòng ngủ 104 m² chào 7–8,1 tỷ. Căn lớn 135 m² chào từ 7,8 đến 10,1 tỷ, căn giá thấp có đơn giá rẻ nhất dự án, đáng xem với gia đình đông người. Giá thuê căn 2 ngủ full đồ khoảng 13–13,5 triệu, căn 3 ngủ 104–135 m² khoảng 16–21 triệu mỗi tháng tùy nội thất.",
       "ngoai_bang": "Ngoài bảng: penthouse duplex khoảng 185 m² đang chào 17,5–18,2 tỷ.",
       "ban": [
         [60.7, 2, 4.16],
@@ -267,11 +227,11 @@
         [135.8, 3, 7.8]
       ],
       "thue": [
-        [131.8, 3, 21],
-        [66, 2, 12],
         [62, 2, 13.5],
         [66, 2, 13],
-        [135, 3, 20.5]
+        [104, 3, 16.5],
+        [131.8, 3, 21],
+        [135, 3, 16]
       ]
     },
     {
@@ -322,20 +282,20 @@
         [162.0, 4, 14.8]
       ],
       "thue": [
-        [104.9, 3, 20],
         [85, 2, 18],
-        [85.6, 2, 18],
-        [117, 3, 19],
-        [117, 3, 20],
-        [117, 3, 18],
-        [118.3, 3, 22],
+        [85.62, 2, 16],
+        [85.62, 2, 17],
+        [85.62, 2, 17],
         [86, 2, 17],
-        [86, 2, 16],
-        [116, 3, 20],
+        [116.08, 3, 20],
         [117, 3, 19],
-        [117, 3, 20]
+        [117.06, 3, 18],
+        [117.06, 3, 19],
+        [117.06, 3, 20],
+        [117.06, 3, 20],
+        [118.32, 3, 22]
       ]
     }
   ],
-  "luu_y": "Từ kỳ này, giá bán lấy từ bảng hàng căn đang bán thay cho tin rao trên mạng như tháng 12/2026, nên con số cao hơn kỳ trước. Phần chênh lệch chủ yếu do đổi nguồn số liệu, không có nghĩa là giá thị trường tăng chừng đó trong một tháng."
+  "luu_y": "Từ kỳ này, giá bán và giá thuê lấy từ bảng hàng thay cho tin rao trên mạng như tháng 12/2026, nên nhiều con số cao hơn kỳ trước. Phần chênh lệch chủ yếu do đổi nguồn số liệu, không có nghĩa là giá thị trường tăng chừng đó trong một tháng."
 }

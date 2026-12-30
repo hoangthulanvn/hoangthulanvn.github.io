@@ -166,7 +166,7 @@ tr:nth-child(even) td{{background:#F6FAF7}}
 {box(["Đi làm, đưa đón con mỗi ngày mất bao lâu thì chấp nhận được?", "Cần gần trường, bệnh viện, chợ, siêu thị đến mức nào?", "Cần mấy phòng ngủ cho bây giờ, và cho 5 năm tới?", "Muốn vào ở ngay, hay chấp nhận chờ dự án xây xong?"])}
 <h3>Bảng giá tham khảo tháng {thang}</h3>
 <table><tr><th>Dự án</th><th>2PN giá chào</th><th>3PN giá chào</th><th>Đơn giá trung vị</th><th>2PN thuê/tháng</th><th>3PN thuê/tháng</th></tr>{gia_rows()}</table>
-<p><small>Nguồn: giá bán từ bảng hàng căn đang bán của Hoàng Lan ngày {GIA["cap_nhat"]}, giá thuê từ tin công khai và căn chủ nhà gửi. Giá chào thường cao hơn giá chốt. Bảng đầy đủ theo diện tích, số căn, lợi suất cho thuê: {url.replace('https://', '')}/gia-chung-cu.</small></p>
+<p><small>Nguồn: bảng hàng căn đang bán, cho thuê Hoàng Lan tư vấn, cập nhật {GIA["cap_nhat"]}. Giá chào thường cao hơn giá chốt. Bảng đầy đủ theo diện tích, số căn, lợi suất cho thuê: {url.replace('https://', '')}/gia-chung-cu.</small></p>
 <div class="two">
 <div class="avoid"><h3>Chung cư đã ở lâu năm</h3><ul><li>Giá/m² mềm hơn, căn thường rộng hơn</li><li>Khu đã đông dân, tiện ích xung quanh đầy đủ</li><li>Cần kiểm tra kỹ thang máy, ống nước, chống thấm</li><li>Thường phải dự trù tiền sửa sang</li></ul></div>
 <div class="avoid"><h3>Chung cư mới bàn giao</h3><ul><li>Nội thất, kỹ thuật mới, tiện ích trong tòa</li><li>Giá/m² cao hơn, phí dịch vụ thường cao hơn</li><li>Kiểm tra tình trạng cấp sổ của tòa</li><li>Mua từ chủ đầu tư khi đang xây: cọc không quá 5%</li></ul></div>

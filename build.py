@@ -525,7 +525,7 @@ def build_gia():
 <section class="page-head"><div class="wrap"><nav class="crumbs"><a href="/">Trang chủ</a> / Giá chung cư</nav>
 <span class="eyebrow">Cập nhật {GIA['cap_nhat']}</span>
 <h1>Giá chung cư Cầu Giấy, Nam Từ Liêm tháng {GIA['thang']}</h1>
-<p class="lead-text">Hoàng Lan tổng hợp {n_ban} căn đang bán và {n_thue} tin cho thuê tại {e(ten_ds)}, rồi tính giá trung vị theo dự án, theo số phòng ngủ và theo ngân sách. Bảng cập nhật mỗi tháng.</p></div></section>
+<p class="lead-text">Hoàng Lan tổng hợp {n_ban} căn đang bán và {n_thue} căn cho thuê tại {e(ten_ds)}, rồi tính giá trung vị theo dự án, theo số phòng ngủ và theo ngân sách. Bảng cập nhật mỗi tháng.</p></div></section>
 <section class="section"><div class="wrap post-grid">
 {gia_side_toc(toc)}
 <div class="prose">
@@ -571,7 +571,7 @@ def build_gia_du_an(d, t):
 <section class="page-head"><div class="wrap"><nav class="crumbs"><a href="/">Trang chủ</a> / <a href="{GIA_URL}">Giá chung cư</a> / {e(d['ten'])}</nav>
 <span class="eyebrow">Cập nhật {GIA['cap_nhat']}</span>
 <h1>Bảng giá {e(d['ten'])} tháng {GIA['thang']}</h1>
-<p class="lead-text">{e(d['dia_chi'])}. Tổng hợp {t['n_ban']} căn đang bán và {t['n_thue']} tin cho thuê, loại 2–4 phòng ngủ.</p></div></section>
+<p class="lead-text">{e(d['dia_chi'])}. Tổng hợp {t['n_ban']} căn đang bán và {t['n_thue']} căn cho thuê, loại 2–4 phòng ngủ.</p></div></section>
 <section class="section"><div class="wrap post-grid">
 {gia_side_toc(toc)}
 <div class="prose">
@@ -608,7 +608,7 @@ def gia_home():
 <section class="section">
   <div class="wrap">
     <div class="sec-head"><div><span class="eyebrow">Giá chung cư tháng {GIA['thang']}</span><h2>Giá chào bán, cho thuê đang ở mức nào?</h2>
-    <p class="muted">Giá bán từ bảng hàng căn đang bán, giá thuê từ tin công khai và căn chủ nhà gửi, cập nhật {GIA['cap_nhat']}.</p></div>
+    <p class="muted">Tổng hợp từ bảng hàng căn đang bán, cho thuê Hoàng Lan tư vấn, cập nhật {GIA['cap_nhat']}.</p></div>
     <a class="link-arrow" href="{GIA_URL}">Xem bảng giá đầy đủ {icon('arrow')}</a></div>
     <div class="tbl-scroll"><table class="gia-tbl"><thead><tr><th>Dự án</th><th>Khoảng giá chào bán</th><th>Đơn giá trung vị</th><th>Giá thuê trung vị</th></tr></thead><tbody>{rows}</tbody></table></div>
   </div>
