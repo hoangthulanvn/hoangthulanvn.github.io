@@ -1,0 +1,258 @@
+{
+ "ngay": "2027-01-01",
+ "tao_luc": "2027-01-01T10:32+07:00",
+ "tong_tin": 218,
+ "xep_theo_diem": true,
+ "tin": [
+  {
+   "tieu_de": "Hà Nội: 12 người Thái Lan thuê chung cư để tư vấn cá độ bóng đá, cờ bạc trực tuyến",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX1BzTEdTYUFaTGNDckZaVktlSG9QZmNLM3pPZ29ZanRWT3BHakNOWmVEd0hMNFo5Z09xZXBJR0VwRXh2My1OSkhGT2V4ajM1SGNGbDZObFpHb2F5Z204MDVuMk9NdEJXak5sWTk3Q3ZsVnBTR3N1Zl9EVUVFdXpGeUg0NkVxVm56QlpFMHhWclZaOW41cEx6RnZyLUVGRWtIY1AwVG5Rd2NhRjdKTWUzQzViSzZGMGFIbnc?oc=5",
+   "tom_tat": "",
+   "nguon": "SOHA",
+   "gio": "09:02 01/01",
+   "nhom": "Tin khác",
+   "the": [
+    "chung cư",
+    "hà nội"
+   ]
+  },
+  {
+   "tieu_de": "Tổng Công ty 36 sắp xây tổ hợp căn hộ, khách sạn 5 sao hơn 5.000 tỷ trên khu đất vàng tại Hà Nội",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSjRaU3dWZTA2RURpcnA1U0tISlhSckxMeWZMY2JDTG1FRHdXdk8xay1iR0kxR2pyb0pXQXJSWko5Qk8xbllrNkYxcHljUnA5NEdUMlJEVEhsY1A0RFVpdDFQa1IwQ2oyOFVZMjJlaVNndF94X0JhS1dNT2lMOGxKR0pLSnkxQlM2X0NOTF84SWpOdVpIMjNEUEliSEdBeFNEbktWYno1WTU5NDk1MUxLVzdsdVlJY2VoOERTc0hMMWZ6MDB6YWJibFdKRQ?oc=5",
+   "tom_tat": "",
+   "nguon": "Người Quan Sát",
+   "gio": "08:00 01/01",
+   "nhom": "Tin khác",
+   "the": [
+    "căn hộ",
+    "hà nội"
+   ]
+  },
+  {
+   "tieu_de": "Kiểm tra căn hộ chung cư ở Hà Nội, phát hiện hơn 500 công ty \"ma\": Hé lộ bí mật phía sau 80.000 hóa đơn",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaXFoakFsTHlHeFFvbjVqV2NmUHM3SEtzQ1pKZ3BJc0hKWWZrNDAteWQxZ3VtVkdNc2tFcTk5bUtIajN4cXF1MWlWaDJneF9zR3ItTW93LUxqTkJzQU56WVUtWXJEOXlPblp6U3kwLUg5LWh3Sm91Mjh6M0FGclRXWVZ3LVppSFhKbWREaEd1OXV6eERCaEhXNWhnRmhNa1pqdTBpUWR1d0F6dDkwbEtBbjNVUVRkYS1vSFFjYkdkSmYzb2RwRHVxVGY5Y1VGVnZKM24wMmNB?oc=5",
+   "tom_tat": "",
+   "nguon": "Kenh14",
+   "gio": "12:00 31/12",
+   "nhom": "Tin khác",
+   "the": [
+    "chung cư",
+    "căn hộ",
+    "hà nội"
+   ]
+  },
+  {
+   "tieu_de": "Giải cứu kịp thời người phụ nữ ở vị trí nguy hiểm trên ban công tầng 5 chung cư ở Hà Nội",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdENFeE1XQkg3RnVzdDdKd3QyMVJsTHZvSlJGWWdjN0NCajV5eVpUX2ZDbWJReENjVUU2V3M2dUFNSTRPQVc3MWd1b0xxc3paMUF3TXhEc1FVbl9zaC1jQkJGaTR4c1FHcENzYTJ0c19sOVVEN2pBOTd5Zy16Y3VDMFU1cTZUUzNEWEptMVNDVHJRTGNSNjRPOVl1SWtaSzQ4bXlaZVRUbUV3SWNQcE1uZXUwdlVhMTNVamtUYzNZSmdwanVH?oc=5",
+   "tom_tat": "",
+   "nguon": "VTV.vn",
+   "gio": "20:27 31/12",
+   "nhom": "Tin khác",
+   "the": [
+    "chung cư",
+    "hà nội"
+   ]
+  },
+  {
+   "tieu_de": "Hà Nội cần bổ sung khoảng 3.720 căn hộ tái định cư trong năm 2027",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS0xCcWtiYzBSanJsUWY2MXhYdnBuZFZtZEc0dU8tVkNqdjdwbGlxb0dPSF9Ia0wyY0l0S0pXSWx6OXdESXhLU25QWjBXUHJYZ2VEVURnWGVmeVIwcE1iSk1vNVZzUHUxZWlDdTBVTE1CSWRvelB6NG1BRi1YQmVDWkkwMUFhMTZPSjdNOHZQUTZwcW80UEpZbHZEazNCMWZpQnFPZlV3cjR1QzZvM2c?oc=5",
+   "tom_tat": "",
+   "nguon": "Báo Xây dựng",
+   "gio": "18:37 31/12",
+   "nhom": "Tin khác",
+   "the": [
+    "căn hộ",
+    "hà nội"
+   ]
+  },
+  {
+   "tieu_de": "Kịp thời cứu hộ người phụ nữ tại chung cư phường Tây Mỗ, Hà Nội",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVENiUTBnWHRpdVBMMWlNM0Y1U2dCRjdQZUFlTy1CLTI5VWlXUVlueUF1dGxVVVg4U1BQOTdObWxfb3RaaEVaSE45MFVFNlp2R20wTS1HYnVKekhINHJ6ZkpZOHE3UVFndjR1Z0Q1LVpCWXJEWVRHc0E1a1EzOFpjdlBwMldDMFA3SVNoazZR?oc=5",
+   "tom_tat": "",
+   "nguon": "Vietnam.vn",
+   "gio": "18:18 31/12",
+   "nhom": "Tin khác",
+   "the": [
+    "chung cư",
+    "hà nội"
+   ]
+  },
+  {
+   "tieu_de": "Người mua nâng chuẩn lựa chọn chung cư, ‘soi’ kỹ năng lực nhà phát triển",
+   "link": "https://tuoitre.vn/nguoi-mua-nang-chuan-lua-chon-chung-cu-soi-ky-nang-luc-nha-phat-trien-10026123116240809.htm",
+   "tom_tat": "Theo chuyên gia, người mua ngày càng quan tâm đến nhiều yếu tố bên cạnh giá bán. Trong đó, năng lực của nhà phát triển, từ quy hoạch, triển khai, pháp lý đến bàn giao và vận hành là yếu tố quyết định giá trị bất động sản",
+   "nguon": "Tuổi Trẻ",
+   "gio": "10:32 01/01",
+   "nhom": "Pháp lý & chính sách",
+   "the": [
+    "chung cư",
+    "quy hoạch"
+   ]
+  },
+  {
+   "tieu_de": "Hà Nội dự kiến xây dựng nơi lưu giữ tro cốt cao tầng và dưới lòng đất",
+   "link": "https://tuoitre.vn/ha-noi-du-kien-xay-dung-noi-luu-giu-tro-cot-cao-tang-va-duoi-long-dat-100261230150414495.htm",
+   "tom_tat": "Hà Nội dự kiến phát triển mô hình lưu giữ tro cốt cao tầng, dưới lòng đất, xây mới hai cơ sở hỏa táng và mở rộng nghĩa trang Yên Kỳ lên 620ha, nhằm đáp ứng nhu cầu an táng của người dân.",
+   "nguon": "Tuổi Trẻ",
+   "gio": "10:32 01/01",
+   "nhom": "Dự án & hạ tầng",
+   "the": [
+    "hà nội"
+   ]
+  },
+  {
+   "tieu_de": "Bài toán chung cư cuối năm: Tái cơ cấu để khơi thông dòng tiền",
+   "link": "https://tuoitre.vn/bai-toan-chung-cu-cuoi-nam-tai-co-cau-de-khoi-thong-dong-tien-100261229091635274.htm",
+   "tom_tat": "Tồn kho chung cư tại các dự án nhà ở thương mại lên tới 70.609 căn, trị giá gần 299.000 tỉ đồng, tăng hơn 300% so với cùng kỳ năm trước.",
+   "nguon": "Tuổi Trẻ",
+   "gio": "10:32 01/01",
+   "nhom": "Dự án & hạ tầng",
+   "the": [
+    "chung cư",
+    "dự án"
+   ]
+  },
+  {
+   "tieu_de": "Ra mắt Sky Tower B - mảnh ghép cuối của dự án Masteri Sky Quarter",
+   "link": "https://tuoitre.vn/ra-mat-sky-tower-b-manh-ghep-cuoi-cua-du-an-masteri-sky-quarter-100261226162816619.htm",
+   "tom_tat": "Masterise Group chính thức giới thiệu Sky Tower B - mảnh ghép cuối cùng của dự án Masteri Sky Quarter, bộ sưu tập phong cách sống Masteri tại trung tâm Wonder City, Hà Nội.",
+   "nguon": "Tuổi Trẻ",
+   "gio": "10:32 01/01",
+   "nhom": "Dự án & hạ tầng",
+   "the": [
+    "hà nội",
+    "dự án"
+   ]
+  },
+  {
+   "tieu_de": "‘Kiên tâm khởi sắc’: Masterise Group tri ân hơn 2500 khách hàng Global Gate, Hà Nội",
+   "link": "https://tuoitre.vn/kien-tam-khoi-sac-masterise-group-tri-an-hon-2500-khach-hang-global-gate-ha-noi-100261226135717614.htm",
+   "tom_tat": "Ngày 20-12, Masterise Group tổ chức sự kiện “Kiên tâm khởi sắc” với sự tham dự của hơn 2500 khách hàng. Chương trình như một lời tri ân gửi tới khách hàng, đồng thời mở ra góc nhìn về những giá trị đang dần thành hình tạ",
+   "nguon": "Tuổi Trẻ",
+   "gio": "10:32 01/01",
+   "nhom": "Tin khác",
+   "the": [
+    "hà nội"
+   ]
+  },
+  {
+   "tieu_de": "Quản lý vận hành là ‘biến số’ quyết định giá trị chung cư sau 10 - 15 năm",
+   "link": "https://tuoitre.vn/quan-ly-van-hanh-la-bien-so-quyet-dinh-gia-tri-chung-cu-sau-10-15-nam-100261225170108014.htm",
+   "tom_tat": "Cùng một phân khúc, chất lượng xây dựng và mặt bằng giá ban đầu, nhưng sau 10 - 15 năm, hai chung cư có thể có giá trị chuyển nhượng, cho thuê rất khác nhau nhờ chất lượng quản lý, vận hành và bảo trì trong suốt quá trìn",
+   "nguon": "Tuổi Trẻ",
+   "gio": "10:32 01/01",
+   "nhom": "Tin khác",
+   "the": [
+    "chung cư",
+    "cho thuê"
+   ]
+  },
+  {
+   "tieu_de": "Thót tim cảnh cô gái đu ngoài ban công tầng 5 chung cư ở Hà Nội",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeTNOM3hDOVliZllJYUdVaGkzcXhaZlNndGtENjFYdF9LUzFQQWF3NGtaZTFjRVVsZ3hCdHU0WVE3eFNuWkVZWlJQV1lsRVRSZ0xBNGRMSnZUODhSMS05ZnRoNVRRWGxoaGJKQmVwX2NneTVuVGRqaGJHd1ZmM21KeXFfQjRFbXNqUVlRdEhzOUhMZUtqbF9xZkFCNlplQncwQVJJdXkySGp2OWhSVnpHbnhtTkN3WjByTzA0Qi0waw?oc=5",
+   "tom_tat": "",
+   "nguon": "Tin tức 24h",
+   "gio": "16:02 31/12",
+   "nhom": "Tin khác",
+   "the": [
+    "chung cư",
+    "hà nội"
+   ]
+  },
+  {
+   "tieu_de": "10 sự kiện, dấu ấn nổi bật của Thủ đô Hà Nội năm 2026",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSk5aTlFpcEZRd2Ewc2xIQldBR3BLVGtoRDB1clhleXlEaE1FSEpRUDNseTlsR3JuUDdNcXRGVWFMdUJQLVU1X0Q4dHNfU2VhUUd1MTFCbGRzUUNINmlhWU13Wk54cGQybDFFOFZpbkxvZGxuRDJIRjlicHM1b1R0bHV2ZDVuMVFmZkNsaUJCVGRLb2ZuYjhMZkt3?oc=5",
+   "tom_tat": "",
+   "nguon": "CafeBiz",
+   "gio": "09:50 01/01",
+   "nhom": "Tin khác",
+   "the": [
+    "hà nội"
+   ]
+  },
+  {
+   "tieu_de": "Hà Nội sắp tiếp nhận hồ sơ mua 1.559 căn nhà ở xã hội Tiên Dương 1, giá dự kiến gần 30 triệu đồng/m2",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQmQ3Mi0ydHl4YlNsNVVuZ3VGdklENGh3ZU5aWmU2TmhqSkNZUXlNTmVvZ1NLRlM3OEZZVkQySWRtVmFjYm9WZUpDSUgwWG5XaDdHR0Fla29EVXJQbkNDYTlZQW80eVQ3X3A5ZGF6cS1WNGlhWUN3Q0thQmwtT1VLMGU4NWw3ellPbGtkb2gxdEVOVER2eUxwbFZlYU5FYWlBRFFpdGstT3c2QW40RzRSelVVMndVbHg2ajlMcHNydTQzSURENDZJSzd2SENyS0lEem9Z?oc=5",
+   "tom_tat": "",
+   "nguon": "CafeLand",
+   "gio": "09:30 01/01",
+   "nhom": "Nhà ở xã hội",
+   "the": [
+    "hà nội",
+    "nhà ở xã hội"
+   ]
+  }
+ ],
+ "thi_truong": {
+  "bang": [
+   [
+    "Vàng miếng SJC (tại PNJ)",
+    129.1,
+    133.1,
+    "triệu/lượng"
+   ],
+   [
+    "Vàng nhẫn PNJ 24K",
+    126.0,
+    130.5,
+    "triệu/lượng"
+   ],
+   [
+    "USD Vietcombank",
+    25790.0,
+    26200.0,
+    "đồng"
+   ],
+   [
+    "Vàng thế giới",
+    null,
+    3577.6,
+    "USD/oz"
+   ]
+  ],
+  "nguon": [
+   "PNJ",
+   "Vietcombank",
+   "gold-api.com"
+  ],
+  "luc": "10:32 01/01"
+ },
+ "y_tuong": [
+  {
+   "dinh_dang": "Fanpage",
+   "tieu_de": "Tin khác: Hà Nội: 12 người Thái Lan thuê chung cư để tư vấn cá độ bóng đá, cờ bạc trực tuyến",
+   "hook": "Tin nóng thị trường nhà đất sáng nay",
+   "goc": "Bài post tóm tắt 3 tin đáng chú ý, hỏi ý kiến người theo dõi.",
+   "cta": "Comment 'TƯ VẤN' hoặc nhắn Zalo để Hoàng Lan phân tích căn hộ của bạn.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX1BzTEdTYUFaTGNDckZaVktlSG9QZmNLM3pPZ29ZanRWT3BHakNOWmVEd0hMNFo5Z09xZXBJR0VwRXh2My1OSkhGT2V4ajM1SGNGbDZObFpHb2F5Z204MDVuMk9NdEJXak5sWTk3Q3ZsVnBTR3N1Zl9EVUVFdXpGeUg0NkVxVm56QlpFMHhWclZaOW41cEx6RnZyLUVGRWtIY1AwVG5Rd2NhRjdKTWUzQzViSzZGMGFIbnc?oc=5",
+   "nguon_tin": "SOHA"
+  },
+  {
+   "dinh_dang": "TikTok / Reels 60s",
+   "tieu_de": "Pháp lý & chính sách: Người mua nâng chuẩn lựa chọn chung cư, ‘soi’ kỹ năng lực nhà phát triển",
+   "hook": "Quy định mới này có thể khiến bạn mất tiền nếu không biết!",
+   "goc": "Tóm tắt quy định bằng ví dụ con số cụ thể, kết bằng 1 lời khuyên hành động.",
+   "cta": "Comment 'TƯ VẤN' hoặc nhắn Zalo để Hoàng Lan phân tích căn hộ của bạn.",
+   "link": "https://tuoitre.vn/nguoi-mua-nang-chuan-lua-chon-chung-cu-soi-ky-nang-luc-nha-phat-trien-10026123116240809.htm",
+   "nguon_tin": "Tuổi Trẻ"
+  },
+  {
+   "dinh_dang": "TikTok 60s",
+   "tieu_de": "Dự án & hạ tầng: Hà Nội dự kiến xây dựng nơi lưu giữ tro cốt cao tầng và dưới lòng đất",
+   "hook": "Khu này sắp có hạ tầng mới — căn hộ quanh đây có đáng mua?",
+   "goc": "Chỉ bản đồ, nêu ưu/nhược, nhấn mạnh 'tin hạ tầng ≠ giá tăng ngay'.",
+   "cta": "Comment 'TƯ VẤN' hoặc nhắn Zalo để Hoàng Lan phân tích căn hộ của bạn.",
+   "link": "https://tuoitre.vn/ha-noi-du-kien-xay-dung-noi-luu-giu-tro-cot-cao-tang-va-duoi-long-dat-100261230150414495.htm",
+   "nguon_tin": "Tuổi Trẻ"
+  },
+  {
+   "dinh_dang": "Reels 45s",
+   "tieu_de": "Nhà ở xã hội: Hà Nội sắp tiếp nhận hồ sơ mua 1.559 căn nhà ở xã hội Tiên Dương 1, giá dự kiến gần 30 triệu đồng/m2",
+   "hook": "Bạn có đủ điều kiện mua nhà ở xã hội không? Check trong 30 giây",
+   "goc": "Checklist điều kiện, kêu gọi comment để được tư vấn.",
+   "cta": "Comment 'TƯ VẤN' hoặc nhắn Zalo để Hoàng Lan phân tích căn hộ của bạn.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQmQ3Mi0ydHl4YlNsNVVuZ3VGdklENGh3ZU5aWmU2TmhqSkNZUXlNTmVvZ1NLRlM3OEZZVkQySWRtVmFjYm9WZUpDSUgwWG5XaDdHR0Fla29EVXJQbkNDYTlZQW80eVQ3X3A5ZGF6cS1WNGlhWUN3Q0thQmwtT1VLMGU4NWw3ellPbGtkb2gxdEVOVER2eUxwbFZlYU5FYWlBRFFpdGstT3c2QW40RzRSelVVMndVbHg2ajlMcHNydTQzSURENDZJSzd2SENyS0lEem9Z?oc=5",
+   "nguon_tin": "CafeLand"
+  }
+ ]
+}
